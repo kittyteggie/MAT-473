@@ -63,7 +63,7 @@ fn test_slash_show_and_import_attachment_registered() -> Result {
 #[tokio::test]
 async fn test_slash_commands_register_with_valid_parameters() -> Result {
     let (bot, r) = all()?;
-    assert_eq!(bot.commands().count(), 63);
+    assert_eq!(bot.commands().count(), 65);
     assert_eq!(bot.slash_json(), SLASH.as_slice());
     assert_eq!(bot.slash_json().len(), 12);
     assert_eq!(bot.slash_json()[0]["options"].as_array().unwrap().len(), 12);

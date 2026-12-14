@@ -293,6 +293,11 @@ impl Cog {
             }
             return None;
         }
+        // Antes de la cola: saturada, borraría también los números. Una edición
+        // sí entra, porque puede corregir un mensaje que aún se está procesando.
+        if !edit && !bot && complete(m) && self.counts(g, c, m) {
+            return None;
+        }
         let mut q = self.events.queue.lock();
         if let Some(job) = q.working.get_mut(&mid) {
             if edit {
@@ -473,6 +478,7 @@ impl Cog {
                 }
             } else if !deleted
                 && !(edited && first && stale(&m) && ctx.raw.get("edited_timestamp").is_some())
+                && !self.counts(g, c, &m)
                 && let Some(u) = id(&m["author"]["id"])
                 && let Some(found) = lock.or_else(|| {
                     targets
@@ -576,6 +582,7 @@ impl Cog {
             for room in guild.channels() {
                 let Some(c) = id(&room["id"]) else { continue };
                 if !matches!(room["type"].as_u64(), Some(0 | 2 | 5 | 10..=13))
+                    || self.excluded(bot, guild.id, c)
                     || (missed.is_none() && id(&room["last_message_id"]).is_some_and(|m| m <= last))
                     || !bot
                         .bot_permissions(guild.id, c)

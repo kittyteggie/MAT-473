@@ -1,6 +1,7 @@
 //! uwulock.py y uwumedia.py: instalación, reacciones y nombres de hilo.
 mod admin;
 mod audit;
+mod channels;
 mod events;
 mod links;
 mod media;
@@ -13,11 +14,11 @@ mod text;
 mod video;
 mod webhook;
 
-use parking_lot::{Mutex, RwLock};
+use parking_lot::Mutex;
 use py::space;
 use regex::Regex;
 use std::{
-    collections::{HashMap, HashSet},
+    collections::HashMap,
     sync::{
         Arc, LazyLock,
         atomic::{AtomicU64, Ordering},
@@ -40,36 +41,9 @@ struct Cog {
     media: media::Media,
     events: events::Events,
     threads: Mutex<HashMap<u64, (String, tokio::time::Instant)>>,
-    pub(super) excluded: RwLock<HashMap<u64, HashSet<u64>>>,
+    delisted: channels::Channels,
+    numbers: channels::Channels,
     me: AtomicU64,
-}
-impl Cog {
-    async fn load_exclusion(&self, guild: u64) -> Result {
-        let store = self.app.store.clone();
-        let channels = tokio::task::spawn_blocking(move || {
-            store.setting(guild, "uwu_delist", "")
-        })
-        .await??
-        .split(',')
-        .filter_map(|s| s.parse::<u64>().ok())
-        .collect();
-        self.excluded.write().insert(guild, channels);
-        Ok(())
-    }
-
-    async fn load_exclusions(&self, bot: &tagbot_discord::Bot) -> Result {
-        for guild in bot.cache().guilds() {
-            self.load_exclusion(guild.id).await?;
-        }
-        Ok(())
-    }
-
-    fn is_excluded(&self, guild: u64, channel: u64) -> bool {
-        self.excluded
-            .read()
-            .get(&guild)
-            .is_some_and(|channels| channels.contains(&channel))
-    }
 }
 fn cog(ctx: &Context) -> Result<&Arc<Cog>> {
     ctx.bot.state::<Arc<Cog>>()
@@ -82,7 +56,8 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
         media: Default::default(),
         events: Default::default(),
         threads: Default::default(),
-        excluded: Default::default(),
+        delisted: channels::Channels::load(&state.store, "uwu_delist")?,
+        numbers: channels::Channels::load(&state.store, "uwu_detext")?,
         me: AtomicU64::new(0),
     });
     b.state::<Arc<dyn Sealer>>(service.clone());
@@ -100,17 +75,16 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
         b.command(Command::port(name, admin::change)?)
     }
     b.command(Command::port("uwulocks", admin::locks)?);
-    b.command(Command::port("uwudelist", admin::delist)?);
+    for name in ["uwudelist", "uwudetext"] {
+        b.command(Command::port(name, admin::channels)?)
+    }
     for (event, edit) in [("MESSAGE_CREATE", false), ("MESSAGE_UPDATE", true)] {
         let service = service.clone();
         b.listen_reserved(
             event,
             move |bot, m| {
-                if id(&m["guild_id"]).is_some() {
-                    if id(&m["guild_id"])
-                        .zip(id(&m["channel_id"]))
-                        .is_some_and(|(g, c)| service.is_excluded(g, c))
-                    {
+                if let Some(g) = id(&m["guild_id"]) {
+                    if service.excluded(bot, g, id(&m["channel_id"])?) {
                         return None;
                     }
                     return service.admit(m, edit, false).map(|ticket| (ticket, None));
@@ -120,8 +94,9 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
                 if service.app.locks.is_empty() {
                     return None;
                 }
-                let g = bot.cache().channel_guild(id(&m["channel_id"])?)?;
-                if id(&m["channel_id"]).is_some_and(|c| service.is_excluded(g, c)) {
+                let c = id(&m["channel_id"])?;
+                let g = bot.cache().channel_guild(c)?;
+                if service.excluded(bot, g, c) {
                     return None;
                 }
                 let mut full = m.clone();
@@ -152,15 +127,7 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
             id(&ctx.raw["user"]["id"]).unwrap_or_default(),
             Ordering::Relaxed,
         );
-        cog.load_exclusions(&ctx.bot).await?;
         cog.sweep(&ctx.bot, true).await
-    });
-    b.listen("GUILD_CREATE", |ctx| async move {
-        let service = cog(&ctx)?;
-        if let Some(g) = id(&ctx.raw["id"]) {
-            service.load_exclusion(&ctx.bot, g).await?;
-        }
-        Ok(())
     });
     let locks = state.locks.clone();
     b.listen_if(
@@ -178,6 +145,11 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
     Ok(())
 }
 async fn reaction(ctx: Context) -> Result {
+    if let Some(g) = ctx.guild_id()
+        && cog(&ctx)?.excluded(&ctx.bot, g, ctx.channel_id())
+    {
+        return Ok(());
+    }
     static LETTERS: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r"^[🇦-🇿🅰🅱🅾🅿Ⓜℹ🆎🔠-🔤]\uFE0F?$").expect("patrón fijo"));
     let e = &ctx.raw["emoji"];
@@ -221,6 +193,9 @@ async fn thread(ctx: Context) -> Result {
         return Ok(());
     };
     let service = cog(&ctx)?;
+    if service.excluded(&ctx.bot, g, t) {
+        return Ok(());
+    }
     if ctx.before.as_ref().is_some_and(|v| v["name"] == name)
         || service
             .threads

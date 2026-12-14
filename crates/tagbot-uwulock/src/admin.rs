@@ -205,45 +205,48 @@ pub async fn locks(ctx: Context) -> Result {
     reply(&ctx, e).await
 }
 
-pub async fn delist(ctx: Context) -> Result {
-    let Some(guild) = ctx.guild_id() else {
+pub async fn channels(ctx: Context) -> Result {
+    let Some(g) = ctx.guild_id() else {
         return Ok(());
     };
-    let state = app(&ctx)?.clone();
+    let state = app(&ctx)?;
     if !state.is_bot_admin(ctx.user_id())? {
         return Ok(());
     }
-    let channel = &ctx.args["channel"];
-    let channel_id = id(&channel["id"]).ok_or(Error::Input)?;
+    let name = ctx.command.as_ref().ok_or(Error::Input)?.meta.name.as_str();
+    let numbers = name == "uwudetext";
     let service = cog(&ctx)?.clone();
+    let Some(c) = id(&ctx.args["channel"]["id"]) else {
+        let channels = if numbers {
+            service.numbers.of(g)
+        } else {
+            service.delisted.of(g)
+        };
+        let mut e = notice(&if channels.is_empty() {
+            "Ningún canal.".into()
+        } else {
+            let lines = channels.iter().map(|c| format!("<#{c}>"));
+            lines.take(50).collect::<Vec<_>>().join("\n")
+        });
+        e["title"] = json!(format!("{name} ({})", channels.len()));
+        return reply(&ctx, e).await;
+    };
     let store = state.store.clone();
-    let added = tokio::task::spawn_blocking(move || -> tagbot_core::StoreResult<bool> {
-        let mut excluded = service.excluded.write();
-        let raw = store.setting(guild, "uwu_delist", "")?;
-        let mut channels = raw
-            .split(',')
-            .filter_map(|s| s.parse::<u64>().ok())
-            .collect::<std::collections::HashSet<_>>();
-        if !channels.insert(channel_id) {
-            excluded.insert(guild, channels);
-            return Ok(false);
-        }
-        let mut ordered = channels.iter().copied().collect::<Vec<_>>();
-        ordered.sort_unstable();
-        let value = ordered.iter().map(u64::to_string).collect::<Vec<_>>().join(",");
-        store.set_setting(guild, "uwu_delist", &value)?;
-        excluded.insert(guild, channels);
-        Ok(true)
+    let added = tokio::task::spawn_blocking(move || {
+        let list = if numbers {
+            &service.numbers
+        } else {
+            &service.delisted
+        };
+        list.toggle(&store, g, c)
     })
     .await??;
-    let channel_name = s(&channel["name"]);
-    let message = if added {
-        success(
-            "uwudelist",
-            &format!("El uwulock no se aplicará en <#{channel_id}> ({channel_name})."),
-        )
-    } else {
-        notice(&format!("<#{channel_id}> ya estaba en la lista de uwudelist."))
+    tracing::info!("{name} en {c} de {g} por {}: {added}", ctx.user_id());
+    let detail = match (numbers, added) {
+        (false, true) => format!("El uwulock no se aplica en <#{c}>."),
+        (false, false) => format!("El uwulock vuelve a aplicarse en <#{c}>."),
+        (true, true) => format!("Los números del 1 al 500 no se tocan en <#{c}>."),
+        (true, false) => format!("El uwulock vuelve a cambiar los números en <#{c}>."),
     };
-    reply(&ctx, message).await
+    reply(&ctx, success(name, &detail)).await
 }

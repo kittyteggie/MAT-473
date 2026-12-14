@@ -67,6 +67,13 @@ impl Cog {
         files: bool,
     ) -> Result<Vec<Out>> {
         let guild = ctx.guild_id().ok_or(Error::GuildOnly)?;
+        let target = match delivery {
+            Delivery::Channel(c) | Delivery::Edit(c, _) => c,
+            _ => ctx.channel_id(),
+        };
+        if self.excluded(&ctx.bot, guild, target) {
+            return Ok(vec![out]);
+        }
         let p = Person {
             guild,
             user: ctx.user_id(),

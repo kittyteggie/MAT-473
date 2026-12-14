@@ -1,8 +1,14 @@
 # Uwulock en el montaje de TagBot 2.0
 
-Usar `tagbot_uwulock::install(&mut builder, &state)?` una vez sobre el builder de App. Registra los tres comandos ocultos, los listeners y `Arc<dyn tagbot_app::ports::Sealer>`. No hay que crear otra instancia del índice ni instalar otro gancho de envío.
+Usar `tagbot_uwulock::install(&mut builder, &state)?` una vez sobre el builder de App. Registra los cinco comandos ocultos, los listeners y `Arc<dyn tagbot_app::ports::Sealer>`. No hay que crear otra instancia del índice ni instalar otro gancho de envío.
 
 [Revisión de paridad, pruebas y riesgos pendientes](REVIEW.md)
+
+## Canales con trato aparte
+
+- `,uwudelist [canal]` saca un canal y sus hilos de uwulock: mensajes, ediciones, otros bots, reacciones, barrido y respuestas del bot. Repetirlo lo devuelve. Sin canal, enseña la lista.
+- `,uwudetext [canal]` deja pasar sólo los mensajes que son un número del 1 al 500 en cifras ASCII, sin ceros delante ni nada más en el mensaje. Todo lo demás, incluida la edición de un número a otra cosa, sigue el camino normal. No incluye los hilos ni lo que digan otros bots.
+- Las listas están en `guild_settings` (`uwu_delist`, `uwu_detext`) y se cargan en `install`, antes de conectar.
 
 ## Orden y recuperación
 

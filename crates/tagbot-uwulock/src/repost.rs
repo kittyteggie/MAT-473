@@ -90,45 +90,46 @@ fn changed_media(m: &Value, patch: &Value) -> bool {
     .iter()
     .any(|k| patch.get(*k).is_some_and(|v| v != &m[*k]))
 }
-fn forced(m: &Value) -> bool {
+pub(super) fn known_field(k: &str) -> bool {
+    matches!(
+        k,
+        "id" | "channel_id"
+            | "guild_id"
+            | "type"
+            | "author"
+            | "member"
+            | "content"
+            | "timestamp"
+            | "edited_timestamp"
+            | "tts"
+            | "mention_everyone"
+            | "mentions"
+            | "mention_roles"
+            | "mention_channels"
+            | "attachments"
+            | "embeds"
+            | "reactions"
+            | "nonce"
+            | "pinned"
+            | "webhook_id"
+            | "application_id"
+            | "message_reference"
+            | "flags"
+            | "message_snapshots"
+            | "referenced_message"
+            | "thread"
+            | "components"
+            | "sticker_items"
+            | "stickers"
+            | "position"
+            | "poll"
+    )
+}
+pub(super) fn forced(m: &Value) -> bool {
     // Una instantánea o un componente desconocido no prueba que el mensaje esté limpio.
-    m.as_object().is_none_or(|obj| {
-        obj.keys().any(|k| {
-            !matches!(
-                k.as_str(),
-                "id" | "channel_id"
-                    | "guild_id"
-                    | "type"
-                    | "author"
-                    | "member"
-                    | "content"
-                    | "timestamp"
-                    | "edited_timestamp"
-                    | "tts"
-                    | "mention_everyone"
-                    | "mentions"
-                    | "mention_roles"
-                    | "mention_channels"
-                    | "attachments"
-                    | "embeds"
-                    | "reactions"
-                    | "nonce"
-                    | "pinned"
-                    | "webhook_id"
-                    | "application_id"
-                    | "message_reference"
-                    | "flags"
-                    | "message_snapshots"
-                    | "referenced_message"
-                    | "thread"
-                    | "components"
-                    | "sticker_items"
-                    | "stickers"
-                    | "position"
-                    | "poll"
-            )
-        })
-    }) || !m["content"].is_string()
+    m.as_object()
+        .is_none_or(|obj| obj.keys().any(|k| !known_field(k)))
+        || !m["content"].is_string()
         || !m["attachments"].is_array()
         || !list(&m["message_snapshots"]).is_empty()
         || !list(&m["attachments"]).is_empty()

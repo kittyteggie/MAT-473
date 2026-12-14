@@ -100,6 +100,7 @@ async fn test_commands_are_hidden_prefix_commands() {
         "uwuunlock",
         "uwulocks",
         "uwudelist",
+        "uwudetext",
         "unlock",
         "uwunlock",
         "unuwu",
@@ -109,19 +110,150 @@ async fn test_commands_are_hidden_prefix_commands() {
     assert!(r.bot.slash_json().is_empty());
 }
 
+fn owner(mid: u64, text: &str) -> Value {
+    let mut m = msg(mid, text);
+    m["author"] = user(OWNER, "owner");
+    m
+}
+fn edited(mid: u64, text: &str) -> Value {
+    let mut m = msg(mid, text);
+    m["edited_timestamp"] = json!(Utc::now());
+    m
+}
 #[tokio::test]
-async fn uwudelist_excludes_channel_and_persists() {
+async fn uwudelist_excludes_channel_until_repeated() {
     let r = Rig::new().await;
-    r.app.put_lock(200, USER, OWNER, None, "uwu", false).unwrap();
-    let mut command = msg(900, ",uwudelist general");
-    command["author"] = user(OWNER, "owner");
-    let calls = r.send(command).await;
+    let mut stranger = msg(899, ",uwudelist general");
+    stranger["author"] = user(42, "Ana");
+    assert!(r.send(stranger).await.is_empty());
+    let calls = r.send(owner(900, ",uwudelist general")).await;
     assert_eq!(embed(&calls)["title"], "✅ uwudelist");
     assert_eq!(r.app.store.setting(200, "uwu_delist", "").unwrap(), "300");
+    assert!(r.send(msg(901, "mensaje normal")).await.is_empty());
+    r.bot.dispatch(UPDATE, edited(901, "otra cosa")).await;
+    assert!(r.rest.take().is_empty());
+    let calls = r.send(owner(902, ",uwudelist")).await;
+    assert_eq!(embed(&calls)["title"], "uwudelist (1)");
+    assert_eq!(embed(&calls)["description"], "<#300>");
 
-    let calls = r.send(msg(901, "mensaje normal")).await;
-    assert!(!deleted(&calls, 901));
-    assert!(posts(&calls).is_empty());
+    r.send(owner(903, ",uwudelist general")).await;
+    assert_eq!(r.app.store.setting(200, "uwu_delist", "x").unwrap(), "");
+    assert!(deleted(&r.send(msg(904, "mensaje normal")).await, 904));
+}
+#[tokio::test]
+async fn uwudelist_covers_threads_and_bot_replies() {
+    let r = Rig::with(config(), |b| {
+        b.command(
+            Command::port("about", |ctx| async move {
+                ctx.reply("perro verde").await?;
+                Ok(())
+            })
+            .unwrap(),
+        );
+    })
+    .await;
+    r.bot
+        .dispatch(
+            "THREAD_CREATE",
+            json!({"id":"301","guild_id":"200","parent_id":"300","type":11,"name":"hilo","owner_id":"42"}),
+        )
+        .await;
+    r.rest.take();
+    let mut inside = msg(910, "mensaje normal");
+    inside["channel_id"] = json!("301");
+    let gone = |calls: &[Call]| calls.iter().any(|c| c.method == Method::Delete);
+    assert!(gone(&r.send(inside.clone()).await));
+    r.send(owner(911, ",uwudelist general")).await;
+    inside["id"] = json!("912");
+    assert!(r.send(inside).await.is_empty());
+    let calls = r.send(msg(913, ",about")).await;
+    assert_eq!(calls.len(), 1);
+    assert_eq!(calls[0].data()["content"], "perro verde");
+}
+// Tras reiniciar, el barrido repasa lo que llegó con el bot apagado.
+async fn swept_after_restart(command: &str, text: &str) -> bool {
+    let r = Rig::new().await;
+    r.send(owner(1, command)).await;
+    let app = r.app.clone();
+    app.store.set_state("uwu_seen", "5").unwrap();
+    let mut b = app.builder();
+    tagbot_uwulock::install(&mut b, &app).unwrap();
+    let (bot, rest) = b.test().unwrap();
+    let mut late = msg(9, text);
+    late["timestamp"] = json!(Utc::now() + TimeDelta::seconds(1));
+    rest.reply("channels/300/messages?limit=100&after=5", Ok(json!([late])));
+    rest.reply(CHANNEL, Ok(json!([hook(900)])));
+    bot.submit("READY", json!({"user":user(999,"bot")}));
+    bot.submit("GUILD_CREATE", channel_guild());
+    bot.idle().await;
+    deleted(&rest.take(), 9)
+}
+#[tokio::test]
+async fn channel_lists_survive_a_restart_and_apply_to_the_sweep() {
+    assert!(swept_after_restart(",uwulocks", "hola").await);
+    assert!(!swept_after_restart(",uwudelist general", "hola").await);
+    assert!(swept_after_restart(",uwudetext general", "hola").await);
+    assert!(!swept_after_restart(",uwudetext general", "41").await);
+}
+#[tokio::test]
+async fn uwudetext_leaves_only_plain_numbers_alone() {
+    let r = Rig::new().await;
+    assert!(deleted(&r.send(msg(920, "5")).await, 920));
+    let calls = r.send(owner(921, ",uwudetext general")).await;
+    assert_eq!(embed(&calls)["title"], "✅ uwudetext");
+    for (n, text) in [(930, "1"), (931, "42"), (932, "500")] {
+        let mut m = msg(n, text);
+        m["channel_type"] = json!(0);
+        assert!(r.send(m).await.is_empty(), "{text}");
+    }
+    let mut reply = msg(933, "43");
+    reply["type"] = json!(19);
+    reply["message_reference"] = json!({"type":0,"channel_id":"300","message_id":"932"});
+    assert!(r.send(reply).await.is_empty());
+
+    for (n, text) in [
+        "0", "501", "1000", "007", "-5", "+5", "5.", "5 6", "5 hola", "5\n6", "٥", "５", "**5**",
+        "hola",
+    ]
+    .into_iter()
+    .enumerate()
+    {
+        let mid = 940 + n as u64;
+        assert!(deleted(&r.send(msg(mid, text)).await, mid), "{text}");
+    }
+    for (n, (key, value)) in [
+        ("embeds", json!([{"type":"rich","description":"hola"}])),
+        ("poll", json!({"question":{"text":"hola"},"answers":[]})),
+        (
+            "sticker_items",
+            json!([{"id":"1","name":"hola","format_type":3}]),
+        ),
+        (
+            "message_reference",
+            json!({"type":1,"channel_id":"300","message_id":"1"}),
+        ),
+        ("message_snapshots", json!([{"message":{"content":"hola"}}])),
+        ("campo_nuevo", json!("hola")),
+    ]
+    .into_iter()
+    .enumerate()
+    {
+        let mid = 960 + n as u64;
+        let mut m = msg(mid, "5");
+        m[key] = value;
+        assert!(deleted(&r.send(m).await, mid), "{key}");
+    }
+    let file = r.attachment("hola.txt", b"hola".to_vec(), "text/plain");
+    assert!(deleted(&r.attached(970, "5", vec![file]).await, 970));
+
+    // El número ya publicado no sirve para colar otra cosa con una edición.
+    r.bot.dispatch(UPDATE, edited(931, "44")).await;
+    assert!(!deleted(&r.rest.take(), 931));
+    r.bot.dispatch(UPDATE, edited(931, "hola")).await;
+    assert!(deleted(&r.rest.take(), 931));
+
+    r.send(owner(980, ",uwudetext general")).await;
+    assert!(deleted(&r.send(msg(981, "5")).await, 981));
 }
 #[tokio::test]
 async fn test_edited_messages() {

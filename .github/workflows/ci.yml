@@ -26,11 +26,12 @@ jobs:
       - name: ffmpeg, ImageMagick y fuentes
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ffmpeg imagemagick fonts-dejavu-core fonts-noto-color-emoji cmake
+          sudo apt-get install -y --no-install-recommends ffmpeg imagemagick cmake \
+            fonts-dejavu-core fonts-dejavu-extra fonts-liberation-sans-narrow fonts-noto-color-emoji
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt, clippy
       - uses: Swatinem/rust-cache@v2
       - run: cargo fmt --all --check
       - run: cargo clippy --workspace --all-targets --locked -- -D warnings
-      - run: cargo test --workspace --locked
+      - run: cargo test --workspace --locked --no-fail-fast

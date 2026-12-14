@@ -22,7 +22,9 @@ cargo build --release -p tagbot-bot                     # el binario de producci
 ```
 
 `YTDLP=<ruta>` activa las pruebas con yt-dlp real; sin él se omiten solas. `ffmpeg` e ImageMagick
-tienen que estar instalados para las pruebas de medios.
+tienen que estar instalados para las pruebas de medios. La prueba que compara el texto dibujado con
+Pillow necesita las fuentes con las que se grabó (en Debian: `fonts-dejavu-extra` y
+`fonts-liberation-sans-narrow`); sin ellas se omite.
 
 No pongas el directorio de compilación en `/tmp`: en muchas máquinas es memoria RAM y se llena.
 

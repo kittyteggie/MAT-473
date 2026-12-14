@@ -31,3 +31,8 @@ Quien cierre uno, que lo borre de aquí.
 - **decidido por el dueño (2026-12-14)**: `,memory` con prefijo publica la ficha en el canal,
   como en Python; `{user:<id>}` sigue admitiendo personas de fuera del servidor (la prueba
   `explicit_user_lookup_stays_in_the_invoking_guild` queda ignorada a propósito).
+- **media / registro**: cuando `ffprobe` falla al medir un formato remoto, la línea «Falló ffprobe»
+  incluye parte de la URL del CDN con sus parámetros firmados. Recortarla al host.
+- **visto en producción (2026-12-14)**: `,dl` de un vídeo vertical real (8,8 s, 1,9 MB), `,imagine`,
+  rachas y la copia diaria funcionan. Siguen sin verse con uso real `,agent`, la web con sesión
+  y una reconexión.

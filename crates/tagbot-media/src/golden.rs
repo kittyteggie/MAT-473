@@ -221,6 +221,21 @@ fn thumbnail(image: &image::RgbaImage) -> Vec<f64> {
 }
 #[test]
 fn pillow_layout_and_perceptual_difference() {
+    // Las medidas se grabaron con estas dos fuentes (paquetes fonts-dejavu-extra y
+    // fonts-liberation-sans-narrow). Con otras, el ajuste de líneas no es comparable.
+    let recorded = [
+        ("caption", "DejaVuSansCondensed-Bold.ttf"),
+        ("meme", "LiberationSansNarrow-Bold.ttf"),
+    ];
+    for (style, file) in recorded {
+        let found = text::font_path(style)
+            .and_then(|path| path.file_name())
+            .and_then(|name| name.to_str());
+        if found != Some(file) {
+            eprintln!("omitida: falta {file} (se encontró {found:?})");
+            return;
+        }
+    }
     let mut max_mae = 0f64;
     let mut max_width = 0f64;
     let mut sum = 0f64;

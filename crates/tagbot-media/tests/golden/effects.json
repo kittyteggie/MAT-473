@@ -1,0 +1,18 @@
+[
+["speed",["audio","gif","video"],"0.25-4"],
+["reverse",["audio","gif","video"],""],
+["trim",["audio","gif","video"],"inicio [fin]"],
+["loop",["gif","video"],"2-20"],
+["volume",["audio","video"],"0-10 o ±dB"],
+["bassboost",["audio","video"],"1-40"],
+["earrape",["audio","video"],""],
+["nightcore",["audio","gif","video"],""],
+["slowed",["audio","gif","video"],""],
+["mute",["video"],""],
+["rotate",["gif","image","video"],"grados"],
+["resize",["gif","image","video"],"512 · 512x512 · 50% · 2x"],
+["deepfry",["gif","image","video"],"0.5-3"],
+["caption",["gif","image","video"],"texto"],
+["meme",["gif","image","video"],"arriba | abajo"],
+["magik",["gif","image"],"1-10"]
+]

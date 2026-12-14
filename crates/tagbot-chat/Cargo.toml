@@ -1,0 +1,46 @@
+[package]
+name = "tagbot-chat"
+description = "Chat con IA en Discord (chat/cog.py, service.py, live.py, tools.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tagbot-ai.workspace = true
+tagbot-imaging.workspace = true
+tagbot-net.workspace = true
+
+tagbot-engine.workspace = true
+base64.workspace = true
+chrono.workspace = true
+parking_lot.workspace = true
+regex.workspace = true
+reqwest.workspace = true
+sha2.workspace = true
+hex.workspace = true
+uuid.workspace = true
+indexmap = "2"
+unicase = "2"
+
+[dev-dependencies]
+anyhow.workspace = true
+axum.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+criterion = "0.8"
+image.workspace = true
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt"] }
+
+[[bench]]
+name = "trigger"
+harness = false
+
+[lints]
+workspace = true

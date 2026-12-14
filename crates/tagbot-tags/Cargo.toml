@@ -1,0 +1,39 @@
+[package]
+name = "tagbot-tags"
+description = "Tags: comandos, fichas, feed, guess y votos (tags.py, tagviews.py, feed.py, guess.py, votes.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tagbot-engine.workspace = true
+tagbot-net.workspace = true
+chrono.workspace = true
+chrono-tz.workspace = true
+regex.workspace = true
+parking_lot.workspace = true
+rand = "0.10"
+unicase = "2"
+url.workspace = true
+
+[dev-dependencies]
+reqwest.workspace = true
+tagbot-imaging.workspace = true
+anyhow.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+criterion = "0.8"
+
+[[bench]]
+name = "dispatch"
+harness = false
+
+[lints]
+workspace = true

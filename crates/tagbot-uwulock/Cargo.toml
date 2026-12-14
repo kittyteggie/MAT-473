@@ -1,0 +1,48 @@
+[package]
+name = "tagbot-uwulock"
+description = "uwulock: sellado de mensajes, reposts y medios (uwulock.py, uwumedia.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tagbot-uwu.workspace = true
+tagbot-imaging.workspace = true
+tagbot-net.workspace = true
+tagbot-media.workspace = true
+
+tagbot-ai.workspace = true
+image.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+parking_lot.workspace = true
+regex.workspace = true
+tempfile.workspace = true
+url.workspace = true
+indexmap = "2"
+unicase = "2.10"
+unicode-general-category = "1.1"
+percent-encoding = "2"
+mime_guess = "2"
+fast_image_resize = { version = "6.2", features = ["image"] }
+jpeg-encoder = { version = "0.7", features = ["simd"] }
+
+[dev-dependencies]
+axum.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+criterion = { version = "0.7", default-features = false }
+
+[lints]
+workspace = true
+
+[[bench]]
+name = "prefilter"
+harness = false

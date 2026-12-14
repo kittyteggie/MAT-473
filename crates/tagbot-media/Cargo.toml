@@ -1,0 +1,37 @@
+[package]
+name = "tagbot-media"
+description = "ffmpeg/ImageMagick/yt-dlp: efectos, conversión, descargas (media.py, ytpick.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-core.workspace = true
+tokio.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+tracing.workspace = true
+tagbot-py.workspace = true
+reqwest.workspace = true
+futures.workspace = true
+nix = { version = "0.31", features = ["feature", "signal"] }
+rustybuzz = "0.20"
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+unicode-bidi = "0.3"
+fast_image_resize = "6"
+parking_lot.workspace = true
+unicode-general-category = "1"
+
+[dev-dependencies]
+tempfile.workspace = true
+criterion = { version = "0.7", default-features = false }
+
+[[bench]]
+name = "media"
+harness = false
+
+[lints]
+workspace = true

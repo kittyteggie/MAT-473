@@ -1,0 +1,17 @@
+[package]
+name = "tagbot-py"
+description = "Semántica de Python que el port necesita reproducir bit a bit (random, repr de float)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+sha2.workspace = true
+
+[dev-dependencies]
+pretty_assertions.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

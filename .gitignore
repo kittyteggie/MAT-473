@@ -1,0 +1,10 @@
+/target
+/target-*
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+/data/
+/extra-corpus/
+/python-ref/

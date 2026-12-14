@@ -1,0 +1,54 @@
+[package]
+name = "tagbot-site"
+description = "mika.onl: índice, render, servidor web y comando web (web/*.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+tempfile.workspace = true
+futures.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tagbot-web.workspace = true
+tagbot-engine.workspace = true
+tagbot-net.workspace = true
+tagbot-ai.workspace = true
+axum.workspace = true
+
+tagbot-py.workspace = true
+reqwest.workspace = true
+sha2.workspace = true
+url.workspace = true
+regex.workspace = true
+parking_lot.workspace = true
+chrono.workspace = true
+tokio-util.workspace = true
+base64.workspace = true
+anyhow.workspace = true
+getrandom = { version = "0.4", features = ["std"] }
+percent-encoding = "2"
+flate2 = "1"
+unicase = "=2.10.0"
+tower-http = { version = "0.6", features = ["fs"] }
+
+[build-dependencies]
+flate2 = "1"
+sha2.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+tower = {version="0.5", features=["util"]}
+criterion = { version = "0.7", default-features = false }
+
+[[bench]]
+name = "site"
+harness = false
+
+[lints]
+workspace = true

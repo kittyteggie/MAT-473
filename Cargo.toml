@@ -1,0 +1,88 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "2.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+readme = "README.md"
+keywords = ["discord", "bot", "tags"]
+
+# Versiones compartidas. Cada crate las usa con `dep.workspace = true`.
+# Las dependencias que solo usa un crate van en su propio Cargo.toml.
+[workspace.dependencies]
+tagbot-py = { path = "crates/tagbot-py" }
+tagbot-core = { path = "crates/tagbot-core" }
+tagbot-uwu = { path = "crates/tagbot-uwu" }
+tagbot-engine = { path = "crates/tagbot-engine" }
+tagbot-media = { path = "crates/tagbot-media" }
+tagbot-imaging = { path = "crates/tagbot-imaging" }
+tagbot-ai = { path = "crates/tagbot-ai" }
+tagbot-agentapi = { path = "crates/tagbot-agentapi" }
+tagbot-net = { path = "crates/tagbot-net" }
+tagbot-web = { path = "crates/tagbot-web" }
+tagbot-discord = { path = "crates/tagbot-discord" }
+tagbot-app = { path = "crates/tagbot-app" }
+tagbot-tags = { path = "crates/tagbot-tags" }
+tagbot-chat = { path = "crates/tagbot-chat" }
+tagbot-uwulock = { path = "crates/tagbot-uwulock" }
+tagbot-site = { path = "crates/tagbot-site" }
+tagbot-visual = { path = "crates/tagbot-visual" }
+tagbot-agent = { path = "crates/tagbot-agent" }
+tagbot-community = { path = "crates/tagbot-community" }
+tagbot-bot = { path = "crates/tagbot-bot" }
+
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["full"] }
+futures = "0.3"
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+parking_lot = "0.12"
+regex = "1"
+fancy-regex = "0.21"
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = "0.10"
+rusqlite = { version = "0.44", features = ["bundled", "backup"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "http2", "json", "query", "form", "stream", "gzip", "brotli", "multipart", "charset"] }
+url = "2"
+base64 = "0.22"
+sha2 = "0.11"
+hex = "0.4"
+uuid = { version = "1", features = ["v4", "v7"] }
+unicode-normalization = "0.1"
+image = "0.25"
+axum = { version = "0.8", features = ["multipart", "macros"] }
+twilight-gateway = { version = "0.18", default-features = false, features = ["rustls-platform-verifier", "zstd", "simd-json"] }
+twilight-http = { version = "0.18", default-features = false, features = ["rustls-platform-verifier", "decompression", "simd-json"] }
+twilight-model = "0.18"
+twilight-cache-inmemory = { version = "0.18", features = ["permission-calculator"] }
+twilight-util = { version = "0.18", features = ["builder", "permission-calculator", "snowflake", "link"] }
+twilight-mention = "0.18"
+tempfile = "3"
+pretty_assertions = "1"
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+# Las dependencias (imágenes, regex, sqlite) optimizadas también en pruebas.
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = "line-tables-only"
+strip = "none"
+panic = "unwind"
+
+[workspace.lints.cargo]
+unused_workspace_dependencies = "allow"

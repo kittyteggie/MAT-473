@@ -1,0 +1,135 @@
+Rust release, 500 events per case, 0 ms per REST request
+open=6.26084ms verified+assembled=21.338794ms fake READY=21.495941ms workers=12 latency=0ns
+idle VmRSS:	   40612 kB
+wire=648 bytes, Value strings=49 containers=4 heap lower bound=3958 bytes
+Value parse + drop           n=10000 mean=      2.46 p50=      2.45 p95=      2.57 max=     10.47 us
+borrowed partial + drop      n=10000 mean=      0.52 p50=      0.52 p95=      0.54 max=      3.97 us
+ignored (0 calls)            n=  500 mean=      3.26 p50=      3.24 p95=      3.42 max=      5.62 us
+text (500 calls)             n=  500 mean=     27.31 p50=     26.46 p95=     33.29 max=    110.66 us
+attachment (500 calls)       n=  500 mean=     58.63 p50=     53.29 p95=     86.15 max=    216.52 us
+vote (1000 calls)            n=  500 mean=     29.15 p50=     27.64 p95=     40.23 max=     80.71 us
+locked (1000 calls)          n=  500 mean=     27.08 p50=     24.65 p95=     40.76 max=     98.29 us
+mixed (65 calls)             n=  500 mean=      6.91 p50=      3.37 p95=     27.97 max=    246.15 us
+after replay VmRSS:	   63448 kB
+random&seed=5 cold=5.524117ms
+random&seed=5                n=   50 mean=    116.84 p50=     91.41 p95=    244.62 max=    327.59 us
+new cold=1.309271ms
+new                          n=   50 mean=   1388.49 p50=   1307.10 p95=   1785.99 max=   2116.50 us
+top cold=1.393389ms
+top                          n=   50 mean=   1413.61 p50=   1299.72 p95=   1924.70 max=   2010.77 us
+search&q=row cold=1.296921ms
+search&q=row                 n=   50 mean=   1288.01 p50=   1237.95 p95=   1747.01 max=   1802.47 us
+new&render=1 cold=6.187132ms
+new&render=1                 n=   50 mean=   1761.53 p50=   1782.39 p95=   2385.47 max=   2446.76 us
+new (index) cold=474.559µs
+new (index)                  n=   50 mean=    125.71 p50=     97.01 p95=    233.09 max=    241.50 us
+after feeds VmRSS:	   96744 kB
+100 concurrent text, simulated 25 ms each = 29.095581ms
+10k ignored with parser, id update = 34.48326ms
+before 64 MiB cache VmRSS:	  105032 kB
+after 64 MiB cache VmRSS:	  172624 kB
+WAL indexed get              n= 1000 mean=      2.72 p50=      2.70 p95=      2.75 max=     10.16 us
+WAL scan                     n=   25 mean=    983.09 p50=    980.21 p95=    997.96 max=   1041.05 us
+shared during scans          n=   51 mean=    860.48 p50=    849.70 p95=    898.42 max=   1773.91 us
+separate during scans        n=  321 mean=      2.65 p50=      2.44 p95=      2.70 max=     12.08 us
+
+Python, 500 events per case, 0 ms per REST request
+discord.py 2.7.1 setup=0.005047s idle VmRSS:	  123040 kB
+ignored (0 calls)          n=  500 mean=    38.94 p50=    34.12 p95=    39.31 max=  1949.74 us
+text (500 calls)           n=  500 mean=   242.43 p50=   227.84 p95=   286.98 max=  1364.52 us
+attachment (500 calls)     n=  500 mean=   340.67 p50=   326.21 p95=   444.19 max=  1045.11 us
+vote (1000 calls)          n=  500 mean=    38.06 p50=    35.98 p95=    40.95 max=   433.14 us
+locked (1000 calls)        n=  500 mean=   242.12 p50=   236.30 p95=   258.19 max=   602.19 us
+mixed (65 calls)           n=  500 mean=    65.90 p50=    38.19 p95=   281.15 max=  1619.60 us
+after replay VmRSS:	  126420 kB
+random&seed=5 cold=18659.78us
+random&seed=5              n=   50 mean=   796.59 p50=   785.16 p95=   858.16 max=   998.70 us
+new cold=2388.12us
+new                        n=   50 mean=  2204.76 p50=  2200.51 p95=  2250.55 max=  2356.68 us
+top cold=1966.15us
+top                        n=   50 mean=  1783.36 p50=  1773.07 p95=  1839.48 max=  1895.18 us
+search&q=row cold=2495.62us
+search&q=row               n=   50 mean=  2302.53 p50=  2300.35 p95=  2449.47 max=  2504.06 us
+new&render=1 cold=4755.68us
+new&render=1               n=   50 mean=  2528.47 p50=  2520.56 p95=  2655.59 max=  2793.99 us
+after feeds VmRSS:	  128792 kB
+
+Rust release, 100 events per case, 25 ms per REST request
+open=6.73074ms verified+assembled=21.603798ms fake READY=74.296443ms workers=12 latency=25ms
+idle VmRSS:	   38400 kB
+wire=648 bytes, Value strings=49 containers=4 heap lower bound=3958 bytes
+Value parse + drop           n=10000 mean=      2.57 p50=      2.45 p95=      4.18 max=     28.06 us
+borrowed partial + drop      n=10000 mean=      0.52 p50=      0.52 p95=      0.54 max=      5.62 us
+ignored (0 calls)            n=  100 mean=      3.30 p50=      3.28 p95=      3.53 max=      3.63 us
+text (100 calls)             n=  100 mean=  26284.34 p50=  26326.03 p95=  26634.48 max=  26682.90 us
+attachment (100 calls)       n=  100 mean=  26442.31 p50=  26490.92 p95=  26886.74 max=  27533.28 us
+vote (200 calls)             n=  100 mean=  52487.89 p50=  52487.24 p95=  52822.92 max=  53002.53 us
+locked (200 calls)           n=  100 mean=  52373.21 p50=  52417.06 p95=  52771.55 max=  52963.16 us
+mixed (13 calls)             n=  100 mean=   3413.42 p50=      6.02 p95=  26487.25 max=  52475.42 us
+after replay VmRSS:	   53548 kB
+random&seed=5 cold=6.496924ms
+random&seed=5                n=   50 mean=    102.93 p50=    108.21 p95=    132.97 max=    191.66 us
+new cold=1.81578ms
+new                          n=   50 mean=   1857.60 p50=   1857.65 p95=   2175.42 max=   2201.13 us
+top cold=1.319021ms
+top                          n=   50 mean=   2060.34 p50=   2026.06 p95=   2706.23 max=   2961.31 us
+search&q=row cold=1.583804ms
+search&q=row                 n=   50 mean=   1526.23 p50=   1251.69 p95=   2136.38 max=   5390.77 us
+new&render=1 cold=6.460466ms
+new&render=1                 n=   50 mean=   1914.75 p50=   1949.50 p95=   2621.23 max=   2774.56 us
+new (index) cold=417.07µs
+new (index)                  n=   50 mean=    192.05 p50=    182.63 p95=    288.13 max=    300.06 us
+after feeds VmRSS:	   93412 kB
+WAL indexed get              n= 1000 mean=      2.76 p50=      2.75 p95=      2.81 max=      5.68 us
+WAL scan                     n=   25 mean=   1006.62 p50=   1002.15 p95=   1025.18 max=   1049.90 us
+shared during scans          n=   51 mean=    868.15 p50=    864.90 p95=    908.64 max=   1553.35 us
+separate during scans        n=  326 mean=      2.89 p50=      2.53 p95=      5.55 max=     19.96 us
+
+Python, 100 events per case, 25 ms per REST request
+discord.py 2.7.1 setup=0.055951s idle VmRSS:	  122956 kB
+ignored (0 calls)          n=  100 mean=    55.33 p50=    34.06 p95=    41.37 max=  2069.48 us
+text (100 calls)           n=  100 mean= 26053.48 p50= 26013.12 p95= 26333.45 max= 26482.32 us
+attachment (100 calls)     n=  100 mean= 26268.82 p50= 26211.17 p95= 26560.72 max= 26840.57 us
+vote (200 calls)           n=  100 mean= 50617.57 p50= 50548.18 p95= 50935.44 max= 51056.37 us
+locked (200 calls)         n=  100 mean= 51184.93 p50= 51115.42 p95= 51536.73 max= 51850.16 us
+mixed (13 calls)           n=  100 mean=  3389.20 p50=    37.52 p95= 26232.42 max= 51106.14 us
+after replay VmRSS:	  124900 kB
+random&seed=5 cold=15175.95us
+random&seed=5              n=   50 mean=   791.35 p50=   779.60 p95=   844.25 max=  1015.77 us
+new cold=2386.75us
+new                        n=   50 mean=  2195.64 p50=  2190.57 p95=  2250.88 max=  2407.43 us
+top cold=1907.54us
+top                        n=   50 mean=  1759.85 p50=  1747.36 p95=  1867.45 max=  1890.06 us
+search&q=row cold=2335.92us
+search&q=row               n=   50 mean=  2228.27 p50=  2214.07 p95=  2332.97 max=  2484.51 us
+new&render=1 cold=4838.17us
+new&render=1               n=   50 mean=  2492.28 p50=  2477.18 p95=  2590.50 max=  2948.52 us
+after feeds VmRSS:	  127528 kB
+
+Fresh launches, 0 ms, first series
+50.66 ms  open=16.296508ms verified+assembled=38.224211ms fake READY=38.971354ms workers=12 latency=0ns
+887.48 ms  discord.py 2.7.1 setup=0.005153s idle VmRSS:	  123196 kB
+26.83 ms  open=7.143202ms verified+assembled=22.773284ms fake READY=22.94707ms workers=12 latency=0ns
+895.88 ms  discord.py 2.7.1 setup=0.005203s idle VmRSS:	  122968 kB
+28.72 ms  open=8.622938ms verified+assembled=24.471706ms fake READY=24.653682ms workers=12 latency=0ns
+882.50 ms  discord.py 2.7.1 setup=0.005130s idle VmRSS:	  123076 kB
+26.61 ms  open=6.884588ms verified+assembled=22.810444ms fake READY=22.956991ms workers=12 latency=0ns
+894.94 ms  discord.py 2.7.1 setup=0.005124s idle VmRSS:	  122972 kB
+25.98 ms  open=6.289539ms verified+assembled=22.128827ms fake READY=22.323003ms workers=12 latency=0ns
+879.67 ms  discord.py 2.7.1 setup=0.005190s idle VmRSS:	  123084 kB
+Rust n=5 median=26.83 ms
+Python n=5 median=887.48 ms
+
+Fresh launches, 0 ms, repeat with final harness
+24.98 ms  open=6.29287ms verified+assembled=21.131779ms fake READY=21.259616ms workers=12 latency=0ns
+1271.97 ms  discord.py 2.7.1 setup=0.004953s idle VmRSS:	  122532 kB
+26.14 ms  open=6.902626ms verified+assembled=22.549857ms fake READY=22.696504ms workers=12 latency=0ns
+860.62 ms  discord.py 2.7.1 setup=0.005007s idle VmRSS:	  123116 kB
+25.53 ms  open=6.26064ms verified+assembled=21.810534ms fake READY=21.947971ms workers=12 latency=0ns
+838.19 ms  discord.py 2.7.1 setup=0.005015s idle VmRSS:	  123048 kB
+25.38 ms  open=6.634301ms verified+assembled=21.749704ms fake READY=21.92945ms workers=12 latency=0ns
+835.73 ms  discord.py 2.7.1 setup=0.005040s idle VmRSS:	  122828 kB
+25.52 ms  open=6.391507ms verified+assembled=21.577778ms fake READY=21.745594ms workers=12 latency=0ns
+840.10 ms  discord.py 2.7.1 setup=0.004980s idle VmRSS:	  122896 kB
+Rust n=5 median=25.52 ms
+Python n=5 median=840.10 ms

@@ -1,0 +1,194 @@
+[
+  [
+    "",
+    "``",
+    "`,tag `",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo completar el comando"
+    }
+  ],
+  [
+    "`hola`",
+    "`´hola´`",
+    "`,tag ´hola´`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\`hola\\`»"
+    }
+  ],
+  [
+    "שלום",
+    "`שלום`",
+    "`,tag שלום`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «שלום»"
+    }
+  ],
+  [
+    "@everyone **texto**",
+    "`@everyone **texto**`",
+    "`,tag \"@everyone **texto**\"`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «@​everyone \\*\\*texto\\*\\*»"
+    }
+  ],
+  [
+    "<@123456789012345678>",
+    "`<@123456789012345678>`",
+    "`,tag <@123456789012345678>`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «<@​123456789012345678>»"
+    }
+  ],
+  [
+    "a\nb",
+    "`a\nb`",
+    "`,tag \"a\nb\"`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «a\nb»"
+    }
+  ],
+  [
+    "😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍",
+    "`😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍…`",
+    "`,tag 😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍…`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍…»"
+    }
+  ],
+  [
+    "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ",
+    "`a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a …`",
+    "`,tag \"a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a …`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a …»"
+    }
+  ],
+  [
+    "https://a.b/_a_b",
+    "`https://a.b/_a_b`",
+    "`,tag https://a.b/_a_b`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «https://a.b/_a_b»"
+    }
+  ],
+  [
+    "# hola",
+    "`# hola`",
+    "`,tag \"# hola\"`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\# hola»"
+    }
+  ],
+  [
+    "> hola",
+    "`> hola`",
+    "`,tag \"> hola\"`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\> hola»"
+    }
+  ],
+  [
+    "- uno",
+    "`- uno`",
+    "`,tag \"- uno\"`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\- uno»"
+    }
+  ],
+  [
+    "~~`\\",
+    "`~~´\\`",
+    "`,tag ~~´\\`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\~\\~\\`\\\\»"
+    }
+  ],
+  [
+    "[a](b)",
+    "`[a](b)`",
+    "`,tag [a](b)`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «\\[a](b)»"
+    }
+  ],
+  [
+    "@here",
+    "`@here`",
+    "`,tag @here`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «@​here»"
+    }
+  ],
+  [
+    "é",
+    "`é`",
+    "`,tag é`",
+    {
+      "flags": 0,
+      "color": 15548997,
+      "type": "rich",
+      "description": "mal",
+      "title": "⚠️ No se pudo mostrar «é»"
+    }
+  ]
+]

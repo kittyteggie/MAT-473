@@ -1,0 +1,319 @@
+[
+  {
+    "type": "web_search"
+  },
+  {
+    "type": "code_interpreter",
+    "container": {
+      "type": "auto"
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "fetch_url",
+      "description": "Lee un enlace concreto y devuelve su texto: webs, noticias, Wikipedia y también redes sociales (posts y perfiles de X/Twitter, Bluesky, Instagram, Threads, Reddit, TikTok, vídeos de YouTube) e imágenes o GIF (Tenor, Giphy). Te enseña las fotos o el GIF del enlace.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL http(s) completa."
+          },
+          "max_chars": {
+            "type": "integer",
+            "description": "500–12000 (def. 6000)."
+          }
+        },
+        "required": [
+          "url"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calculator",
+      "description": "Calcula una expresión exacta: + - * / // % **, sqrt, sin, cos, log, round, min, max, factorial, gcd, lcm, comb, perm, mean, sum; pi y e.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "expression"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "convert_units",
+      "description": "Convierte unidades: longitud, masa, volumen, área, velocidad, tiempo, datos (MB, GiB…), energía, presión, potencia, ángulos y temperatura (C, F, K). No monedas.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "number"
+          },
+          "from": {
+            "type": "string",
+            "description": "km, lb, °F, GiB, km/h…"
+          },
+          "to": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value",
+          "from",
+          "to"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "current_time",
+      "description": "Fecha y hora actuales en una zona horaria IANA.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "timezone": {
+            "type": "string",
+            "description": "Def. UTC."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "date_math",
+      "description": "Días entre dos fechas (start y end) o fecha ± días (start y days).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "string",
+            "description": "AAAA-MM-DD u «hoy»."
+          },
+          "end": {
+            "type": "string",
+            "description": "AAAA-MM-DD."
+          },
+          "days": {
+            "type": "integer",
+            "description": "Negativo = restar."
+          }
+        },
+        "required": [
+          "start"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "random_pick",
+      "description": "Azar real: tirar dados, lanzar una moneda, elegir entre opciones, un número al azar o barajar una lista. Úsalo siempre que pidan algo al azar.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "dice",
+              "coin",
+              "choice",
+              "number",
+              "shuffle"
+            ]
+          },
+          "dice": {
+            "type": "string",
+            "description": "Notación de dados: 2d6+3."
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "count": {
+            "type": "integer",
+            "description": "Cuántas opciones elegir (def. 1)."
+          },
+          "min": {
+            "type": "integer"
+          },
+          "max": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "read_channel",
+      "description": "Lee más mensajes de un canal del servidor que el contexto no trae: resumir la charla, «qué dijo X», buscar algo que se habló. Por defecto, el canal actual.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "description": "Mensajes a devolver, 1–100 (def. 40)."
+          },
+          "user": {
+            "type": "string",
+            "description": "Solo los de esta persona (nombre)."
+          },
+          "contains": {
+            "type": "string",
+            "description": "Solo los que contengan este texto."
+          },
+          "channel": {
+            "type": "string",
+            "description": "Otro canal (#nombre o mención)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "server_info",
+      "description": "Datos del servidor de Discord: miembros, fecha de creación, dueño, mejoras, canales, roles, emojis y el tema del canal actual.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "user_info",
+      "description": "Perfil público de un miembro del servidor: nombre, cuándo entró, antigüedad de la cuenta y roles. «yo» = quien te escribe.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "user": {
+            "type": "string",
+            "description": "Nombre, @mención, ID o «yo»."
+          }
+        },
+        "required": [
+          "user"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "bot_help",
+      "description": "Los comandos de este bot y cómo se usan: tags, IA, imágenes, vídeos y efectos, rachas, puntos, tienda y ajustes. Úsala cuando pregunten cómo se hace algo con el bot o si tiene un comando para algo.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_tags",
+      "description": "Busca tags de este servidor por nombre o contenido.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_tag",
+      "description": "Contenido completo (sin ejecutar) y datos de un tag concreto de este servidor.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "tag_rankings",
+      "description": "Tags del servidor: los más usados, los mejor o peor votados, o estadísticas generales.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "most_used",
+              "best_rated",
+              "worst_rated",
+              "stats"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "generate_image",
+      "description": "Genera una imagen y la adjunta a tu respuesta; con edit=true modifica las imágenes que vienen con el mensaje. Solo si piden una imagen expresamente; una por mensaje.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "Descripción detallada."
+          },
+          "edit": {
+            "type": "boolean",
+            "description": "Editar las imágenes adjuntas."
+          }
+        },
+        "required": [
+          "prompt"
+        ]
+      }
+    }
+  }
+]

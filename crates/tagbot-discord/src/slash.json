@@ -1,0 +1,416 @@
+[
+  {
+    "name": "tag",
+    "description": "Sistema de tags",
+    "type": 1,
+    "options": [
+      {
+        "name": "show",
+        "description": "Muestra un tag con sus argumentos",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true,
+            "autocomplete": true
+          },
+          {
+            "type": 3,
+            "name": "arguments",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "create",
+        "description": "Crea un tag",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true
+          },
+          {
+            "type": 11,
+            "name": "attachment",
+            "description": "…",
+            "required": false
+          },
+          {
+            "type": 3,
+            "name": "content",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "edit",
+        "description": "Edita uno de tus tags",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true,
+            "autocomplete": true
+          },
+          {
+            "type": 11,
+            "name": "attachment",
+            "description": "…",
+            "required": false
+          },
+          {
+            "type": 3,
+            "name": "content",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "remove",
+        "description": "Elimina un tag",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true,
+            "autocomplete": true
+          }
+        ]
+      },
+      {
+        "name": "raw",
+        "description": "Muestra el contenido sin interpretar",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true,
+            "autocomplete": true
+          }
+        ]
+      },
+      {
+        "name": "info",
+        "description": "La ficha de un tag y todo lo que puedes hacer con él",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true,
+            "autocomplete": true
+          }
+        ]
+      },
+      {
+        "name": "list",
+        "description": "Los tags del servidor, los tuyos o los de alguien",
+        "type": 1,
+        "options": [
+          {
+            "type": 4,
+            "name": "page",
+            "description": "…",
+            "required": false
+          },
+          {
+            "type": 6,
+            "name": "user",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "search",
+        "description": "Busca en los nombres y en el contenido de los tags",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "query",
+            "description": "…",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "random",
+        "description": "Tags al azar, uno tras otro",
+        "type": 1,
+        "options": []
+      },
+      {
+        "name": "append",
+        "description": "Añade texto al final de un tag",
+        "type": 1,
+        "options": [
+          {
+            "type": 3,
+            "name": "name",
+            "description": "…",
+            "required": true
+          },
+          {
+            "type": 11,
+            "name": "attachment",
+            "description": "…",
+            "required": false
+          },
+          {
+            "type": 3,
+            "name": "content",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "import",
+        "description": "Importa el JSON de .tag export de NotSoBot",
+        "type": 1,
+        "options": [
+          {
+            "type": 11,
+            "name": "file",
+            "description": "…",
+            "required": true
+          },
+          {
+            "type": 5,
+            "name": "replace",
+            "description": "…",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "export",
+        "description": "Exporta los tags al formato JSON de NotSoBot",
+        "type": 1,
+        "options": []
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "guess",
+    "description": "Adivina quién creó un tag al azar",
+    "type": 1,
+    "options": [],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "about",
+    "description": "Información y estado del bot",
+    "type": 1,
+    "options": [],
+    "nsfw": false,
+    "dm_permission": true,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "ask",
+    "description": "Pregúntale algo a la IA (busca en internet si hace falta)",
+    "type": 1,
+    "options": [
+      {
+        "type": 11,
+        "name": "attachment",
+        "description": "…",
+        "required": false
+      },
+      {
+        "type": 3,
+        "name": "question",
+        "description": "…",
+        "required": false
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "memory",
+    "description": "Lo que recuerda el bot de ti",
+    "type": 1,
+    "options": [],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "agent",
+    "description": "La IA como agente con su propio ordenador: busca, programa y crea archivos",
+    "type": 1,
+    "options": [
+      {
+        "type": 11,
+        "name": "attachment",
+        "description": "…",
+        "required": false
+      },
+      {
+        "type": 3,
+        "name": "prompt",
+        "description": "…",
+        "required": false
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "help",
+    "description": "Cómo usar el bot",
+    "type": 1,
+    "options": [
+      {
+        "type": 3,
+        "name": "tema",
+        "description": "…",
+        "required": false,
+        "autocomplete": true
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": true,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "top",
+    "description": "Los rankings del servidor",
+    "type": 1,
+    "options": [
+      {
+        "type": 3,
+        "name": "ranking",
+        "description": "…",
+        "required": false,
+        "choices": [
+          {
+            "name": "Rachas",
+            "value": "rachas"
+          },
+          {
+            "name": "TEGCpoints",
+            "value": "puntos"
+          },
+          {
+            "name": "Tags más usados",
+            "value": "tags"
+          },
+          {
+            "name": "Tags mejor votados",
+            "value": "votados"
+          },
+          {
+            "name": "Tags peor votados",
+            "value": "peores"
+          },
+          {
+            "name": "Aciertos en ,guess",
+            "value": "guess"
+          }
+        ]
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "ajustes",
+    "description": "Los ajustes del servidor",
+    "type": 1,
+    "options": [],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "uso",
+    "description": "Cuánto has usado la IA hoy",
+    "type": 1,
+    "options": [],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "web",
+    "description": "Tu enlace para entrar en mika.onl",
+    "type": 1,
+    "options": [
+      {
+        "type": 3,
+        "name": "action",
+        "description": "…",
+        "required": false
+      },
+      {
+        "type": 3,
+        "name": "value",
+        "description": "…",
+        "required": false
+      }
+    ],
+    "nsfw": false,
+    "dm_permission": false,
+    "default_member_permissions": null,
+    "contexts": null,
+    "integration_types": null
+  },
+  {
+    "name": "Guardar como tag",
+    "type": 3,
+    "dm_permission": false,
+    "contexts": [
+      0
+    ],
+    "integration_types": null,
+    "default_member_permissions": null,
+    "nsfw": false
+  }
+]

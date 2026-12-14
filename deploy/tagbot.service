@@ -1,0 +1,31 @@
+[Unit]
+Description=Discord TagBot
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=discord-tagbot
+Group=discord-tagbot
+WorkingDirectory=/opt/discord-tagbot
+EnvironmentFile=/opt/discord-tagbot/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=YTDLP=/opt/discord-tagbot/.yt-dlp/bin/yt-dlp
+ExecStart=/opt/discord-tagbot/tagbot-bot
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=45
+# Que una tarea pesada del equipo no congele al bot (por defecto todos tienen 100).
+CPUWeight=400
+IOWeight=400
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/discord-tagbot/data
+
+[Install]
+WantedBy=multi-user.target

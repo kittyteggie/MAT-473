@@ -1,0 +1,6144 @@
+{
+ "presentation": [
+  [
+   "",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "El tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   null,
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "-# old",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   null,
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "El tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   " \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   " \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   " \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   " \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   " \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   " \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nEl tag no generó contenido.",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n \n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   " \n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n \n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "Hola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Hola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Hola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Hola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "Hola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Hola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Hola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Hola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nHola\n",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "Hola\n",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nHola\n\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "👩🏽‍💻 ¡acción!",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\n👩🏽‍💻 ¡acción!\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "عَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "عَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "عَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "عَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "عَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "عَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "عَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "عَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "عَرَبِيّ",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\nعَرَبِيّ\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [],
+   null,
+   "café",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "café",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   null,
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "café\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "café\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   null,
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [],
+   null,
+   "café\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "café",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   null,
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "café\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "café\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   null,
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `Mi ´tag´`\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   "Mi `tag`",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   false,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [
+    {
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor",
+      "icon_url": "https://e.es"
+     }
+    }
+   ],
+   [],
+   "¿De quién?",
+   "¿De quién?\ncafé",
+   [
+    {
+     "flags": 0,
+     "title": "Uno"
+    },
+    {
+     "footer": {
+      "text": "Autor · old",
+      "icon_url": "https://e.es"
+     },
+     "flags": 0
+    }
+   ]
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     false
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\nhttps://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   null,
+   "Mostrando tag: `@everyone *🦙*`\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ],
+  [
+   "café",
+   "@everyone *🦙*",
+   true,
+   [],
+   [
+    [
+     "https://e.es/á x?first=🦙&z=|<>#%",
+     true
+    ]
+   ],
+   "¿De quién?",
+   "¿De quién?\ncafé\n||<https://e.es/%C3%A1%20x?first=%F0%9F%A6%99&z=%7C%3C%3E#%>||\n-# old",
+   []
+  ]
+ ],
+ "config": [
+  [
+   "GUESS_USER_ID",
+   "0",
+   [
+    ",",
+    null,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "NO",
+   [
+    ",",
+    null,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "NONE",
+   [
+    ",",
+    null,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "off",
+   [
+    ",",
+    null,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "31",
+   [
+    ",",
+    31,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "GUESS_USER_ID",
+   "abc",
+   "GUESS_USER_ID debe contener IDs numéricos válidos de Discord."
+  ],
+  [
+   "AI_GUILD_IDS",
+   "",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "AI_GUILD_IDS",
+   "0",
+   "AI_GUILD_IDS debe contener IDs numéricos válidos de Discord."
+  ],
+  [
+   "AI_GUILD_IDS",
+   "1",
+   [
+    ",",
+    100000000000000001,
+    [
+     1
+    ],
+    7,
+    1,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "AI_GUILD_IDS",
+   "1,2",
+   [
+    ",",
+    100000000000000001,
+    [
+     1,
+     2
+    ],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "AI_GUILD_IDS",
+   " 11;11 \n 11",
+   [
+    ",",
+    100000000000000001,
+    [
+     11
+    ],
+    7,
+    11,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "AI_GUILD_IDS",
+   "a",
+   "AI_GUILD_IDS debe contener IDs numéricos válidos de Discord."
+  ],
+  [
+   "AI_GUILD_IDS",
+   "18446744073709551616",
+   "AI_GUILD_IDS debe contener IDs numéricos válidos de Discord."
+  ],
+  [
+   "COMMAND_PREFIX",
+   "",
+   "COMMAND_PREFIX debe tener entre 1 y 10 caracteres."
+  ],
+  [
+   "COMMAND_PREFIX",
+   "🐈",
+   [
+    "🐈",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "COMMAND_PREFIX",
+   " ",
+   [
+    " ",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "COMMAND_PREFIX",
+   "!!",
+   [
+    "!!",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "COMMAND_PREFIX",
+   "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈",
+   [
+    "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "COMMAND_PREFIX",
+   "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈",
+   "COMMAND_PREFIX debe tener entre 1 y 10 caracteres."
+  ],
+  [
+   "BACKUP_KEEP",
+   "0",
+   [
+    ",",
+    100000000000000001,
+    [],
+    0,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "BACKUP_KEEP",
+   "365",
+   [
+    ",",
+    100000000000000001,
+    [],
+    365,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "BACKUP_KEEP",
+   "366",
+   "BACKUP_KEEP debe ser un número entre 0 (desactivado) y 365."
+  ],
+  [
+   "BACKUP_KEEP",
+   "-1",
+   "BACKUP_KEEP debe ser un número entre 0 (desactivado) y 365."
+  ],
+  [
+   "BACKUP_KEEP",
+   " 2 ",
+   [
+    ",",
+    100000000000000001,
+    [],
+    2,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "BACKUP_KEEP",
+   " ",
+   "BACKUP_KEEP debe ser un número entre 0 (desactivado) y 365."
+  ],
+  [
+   "WEB_URL",
+   "ftp://example.org",
+   "WEB_URL debe empezar por https:// (por ejemplo https://mika.onl)."
+  ],
+  [
+   "WEB_URL",
+   "https://example.org//",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://example.org",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "AGENT_PROVIDER",
+   "wrong",
+   "AGENT_PROVIDER debe ser anthropic (Claude) u openai (GPT)."
+  ],
+  [
+   "AGENT_PROVIDER",
+   "openai",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "gpt-6.1-sol",
+    "medium"
+   ]
+  ],
+  [
+   "AGENT_PROVIDER",
+   "anthropic",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "CHAT_PROVIDER",
+   "wrong",
+   "CHAT_PROVIDER debe ser anthropic (Claude) u openai."
+  ],
+  [
+   "CHAT_PROVIDER",
+   "openai",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "CHAT_PROVIDER",
+   "anthropic",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "anthropic",
+    "claude-opus-5-5",
+    "medium"
+   ]
+  ],
+  [
+   "IMAGE_QUALITY",
+   "wrong",
+   "IMAGE_QUALITY debe ser low, medium, high."
+  ],
+  [
+   "IMAGE_QUALITY",
+   "low",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "low"
+   ]
+  ],
+  [
+   "IMAGE_QUALITY",
+   "high",
+   [
+    ",",
+    100000000000000001,
+    [],
+    7,
+    null,
+    "https://mika.onl",
+    "openai",
+    "claude-opus-5-5",
+    "high"
+   ]
+  ]
+ ],
+ "pages": [
+  [
+   0,
+   -1,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   -1,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   0,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   0,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/1 · 0 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   0,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/1 · 0 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   0,
+   2,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   2,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   3,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   0,
+   3,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   -1,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   -1,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   0,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   0,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/1 · 1 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "1. \\*tag\\* @​everyone 0 · old · 😀",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   1,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/1 · 1 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 0 · old · 😀",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   1,
+   2,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   2,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   3,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   1,
+   3,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   -1,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   -1,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   0,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   0,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/1 · 19 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "1. \\*tag\\* @​everyone 0 · old · 😀\n2. \\*tag\\* @​everyone 1 → alias\n3. \\*tag\\* @​everyone 2\n4. \\*tag\\* @​everyone 3 → alias · old\n5. \\*tag\\* @​everyone 4 · 😀\n6. \\*tag\\* @​everyone 5 → alias\n7. \\*tag\\* @​everyone 6 · old\n8. \\*tag\\* @​everyone 7 → alias\n9. \\*tag\\* @​everyone 8 · 😀\n10. \\*tag\\* @​everyone 9 → alias · old\n11. \\*tag\\* @​everyone 10\n12. \\*tag\\* @​everyone 11 → alias\n13. \\*tag\\* @​everyone 12 · old · 😀\n14. \\*tag\\* @​everyone 13 → alias\n15. \\*tag\\* @​everyone 14\n16. \\*tag\\* @​everyone 15 → alias · old\n17. \\*tag\\* @​everyone 16 · 😀\n18. \\*tag\\* @​everyone 17 → alias\n19. \\*tag\\* @​everyone 18 · old",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   19,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/1 · 19 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 0 · old · 😀\n\\*tag\\* @​everyone 1 → alias\n\\*tag\\* @​everyone 2\n\\*tag\\* @​everyone 3 → alias · old\n\\*tag\\* @​everyone 4 · 😀\n\\*tag\\* @​everyone 5 → alias\n\\*tag\\* @​everyone 6 · old\n\\*tag\\* @​everyone 7 → alias\n\\*tag\\* @​everyone 8 · 😀\n\\*tag\\* @​everyone 9 → alias · old\n\\*tag\\* @​everyone 10\n\\*tag\\* @​everyone 11 → alias\n\\*tag\\* @​everyone 12 · old · 😀\n\\*tag\\* @​everyone 13 → alias\n\\*tag\\* @​everyone 14\n\\*tag\\* @​everyone 15 → alias · old\n\\*tag\\* @​everyone 16 · 😀\n\\*tag\\* @​everyone 17 → alias\n\\*tag\\* @​everyone 18 · old",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   19,
+   2,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   2,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   3,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   19,
+   3,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   -1,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   -1,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   0,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   0,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/1 · 20 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "1. \\*tag\\* @​everyone 0 · old · 😀\n2. \\*tag\\* @​everyone 1 → alias\n3. \\*tag\\* @​everyone 2\n4. \\*tag\\* @​everyone 3 → alias · old\n5. \\*tag\\* @​everyone 4 · 😀\n6. \\*tag\\* @​everyone 5 → alias\n7. \\*tag\\* @​everyone 6 · old\n8. \\*tag\\* @​everyone 7 → alias\n9. \\*tag\\* @​everyone 8 · 😀\n10. \\*tag\\* @​everyone 9 → alias · old\n11. \\*tag\\* @​everyone 10\n12. \\*tag\\* @​everyone 11 → alias\n13. \\*tag\\* @​everyone 12 · old · 😀\n14. \\*tag\\* @​everyone 13 → alias\n15. \\*tag\\* @​everyone 14\n16. \\*tag\\* @​everyone 15 → alias · old\n17. \\*tag\\* @​everyone 16 · 😀\n18. \\*tag\\* @​everyone 17 → alias\n19. \\*tag\\* @​everyone 18 · old\n20. \\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   20,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/1 · 20 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 0 · old · 😀\n\\*tag\\* @​everyone 1 → alias\n\\*tag\\* @​everyone 2\n\\*tag\\* @​everyone 3 → alias · old\n\\*tag\\* @​everyone 4 · 😀\n\\*tag\\* @​everyone 5 → alias\n\\*tag\\* @​everyone 6 · old\n\\*tag\\* @​everyone 7 → alias\n\\*tag\\* @​everyone 8 · 😀\n\\*tag\\* @​everyone 9 → alias · old\n\\*tag\\* @​everyone 10\n\\*tag\\* @​everyone 11 → alias\n\\*tag\\* @​everyone 12 · old · 😀\n\\*tag\\* @​everyone 13 → alias\n\\*tag\\* @​everyone 14\n\\*tag\\* @​everyone 15 → alias · old\n\\*tag\\* @​everyone 16 · 😀\n\\*tag\\* @​everyone 17 → alias\n\\*tag\\* @​everyone 18 · old\n\\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   20,
+   2,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   2,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   3,
+   true,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   20,
+   3,
+   false,
+   "La página debe estar entre 1 y 1."
+  ],
+  [
+   21,
+   -1,
+   true,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   21,
+   -1,
+   false,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   21,
+   0,
+   true,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   21,
+   0,
+   false,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   21,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/2 · 21 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "1. \\*tag\\* @​everyone 0 · old · 😀\n2. \\*tag\\* @​everyone 1 → alias\n3. \\*tag\\* @​everyone 2\n4. \\*tag\\* @​everyone 3 → alias · old\n5. \\*tag\\* @​everyone 4 · 😀\n6. \\*tag\\* @​everyone 5 → alias\n7. \\*tag\\* @​everyone 6 · old\n8. \\*tag\\* @​everyone 7 → alias\n9. \\*tag\\* @​everyone 8 · 😀\n10. \\*tag\\* @​everyone 9 → alias · old\n11. \\*tag\\* @​everyone 10\n12. \\*tag\\* @​everyone 11 → alias\n13. \\*tag\\* @​everyone 12 · old · 😀\n14. \\*tag\\* @​everyone 13 → alias\n15. \\*tag\\* @​everyone 14\n16. \\*tag\\* @​everyone 15 → alias · old\n17. \\*tag\\* @​everyone 16 · 😀\n18. \\*tag\\* @​everyone 17 → alias\n19. \\*tag\\* @​everyone 18 · old\n20. \\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   21,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/2 · 21 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 0 · old · 😀\n\\*tag\\* @​everyone 1 → alias\n\\*tag\\* @​everyone 2\n\\*tag\\* @​everyone 3 → alias · old\n\\*tag\\* @​everyone 4 · 😀\n\\*tag\\* @​everyone 5 → alias\n\\*tag\\* @​everyone 6 · old\n\\*tag\\* @​everyone 7 → alias\n\\*tag\\* @​everyone 8 · 😀\n\\*tag\\* @​everyone 9 → alias · old\n\\*tag\\* @​everyone 10\n\\*tag\\* @​everyone 11 → alias\n\\*tag\\* @​everyone 12 · old · 😀\n\\*tag\\* @​everyone 13 → alias\n\\*tag\\* @​everyone 14\n\\*tag\\* @​everyone 15 → alias · old\n\\*tag\\* @​everyone 16 · 😀\n\\*tag\\* @​everyone 17 → alias\n\\*tag\\* @​everyone 18 · old\n\\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   21,
+   2,
+   true,
+   {
+    "footer": {
+     "text": "Página 2/2 · 21 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "21. \\*tag\\* @​everyone 20 · 😀",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   21,
+   2,
+   false,
+   {
+    "footer": {
+     "text": "Página 2/2 · 21 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 20 · 😀",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   21,
+   3,
+   true,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   21,
+   3,
+   false,
+   "La página debe estar entre 1 y 2."
+  ],
+  [
+   45,
+   -1,
+   true,
+   "La página debe estar entre 1 y 3."
+  ],
+  [
+   45,
+   -1,
+   false,
+   "La página debe estar entre 1 y 3."
+  ],
+  [
+   45,
+   0,
+   true,
+   "La página debe estar entre 1 y 3."
+  ],
+  [
+   45,
+   0,
+   false,
+   "La página debe estar entre 1 y 3."
+  ],
+  [
+   45,
+   1,
+   true,
+   {
+    "footer": {
+     "text": "Página 1/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "1. \\*tag\\* @​everyone 0 · old · 😀\n2. \\*tag\\* @​everyone 1 → alias\n3. \\*tag\\* @​everyone 2\n4. \\*tag\\* @​everyone 3 → alias · old\n5. \\*tag\\* @​everyone 4 · 😀\n6. \\*tag\\* @​everyone 5 → alias\n7. \\*tag\\* @​everyone 6 · old\n8. \\*tag\\* @​everyone 7 → alias\n9. \\*tag\\* @​everyone 8 · 😀\n10. \\*tag\\* @​everyone 9 → alias · old\n11. \\*tag\\* @​everyone 10\n12. \\*tag\\* @​everyone 11 → alias\n13. \\*tag\\* @​everyone 12 · old · 😀\n14. \\*tag\\* @​everyone 13 → alias\n15. \\*tag\\* @​everyone 14\n16. \\*tag\\* @​everyone 15 → alias · old\n17. \\*tag\\* @​everyone 16 · 😀\n18. \\*tag\\* @​everyone 17 → alias\n19. \\*tag\\* @​everyone 18 · old\n20. \\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   45,
+   1,
+   false,
+   {
+    "footer": {
+     "text": "Página 1/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 0 · old · 😀\n\\*tag\\* @​everyone 1 → alias\n\\*tag\\* @​everyone 2\n\\*tag\\* @​everyone 3 → alias · old\n\\*tag\\* @​everyone 4 · 😀\n\\*tag\\* @​everyone 5 → alias\n\\*tag\\* @​everyone 6 · old\n\\*tag\\* @​everyone 7 → alias\n\\*tag\\* @​everyone 8 · 😀\n\\*tag\\* @​everyone 9 → alias · old\n\\*tag\\* @​everyone 10\n\\*tag\\* @​everyone 11 → alias\n\\*tag\\* @​everyone 12 · old · 😀\n\\*tag\\* @​everyone 13 → alias\n\\*tag\\* @​everyone 14\n\\*tag\\* @​everyone 15 → alias · old\n\\*tag\\* @​everyone 16 · 😀\n\\*tag\\* @​everyone 17 → alias\n\\*tag\\* @​everyone 18 · old\n\\*tag\\* @​everyone 19 → alias",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   45,
+   2,
+   true,
+   {
+    "footer": {
+     "text": "Página 2/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "21. \\*tag\\* @​everyone 20 · 😀\n22. \\*tag\\* @​everyone 21 → alias · old\n23. \\*tag\\* @​everyone 22\n24. \\*tag\\* @​everyone 23 → alias\n25. \\*tag\\* @​everyone 24 · old · 😀\n26. \\*tag\\* @​everyone 25 → alias\n27. \\*tag\\* @​everyone 26\n28. \\*tag\\* @​everyone 27 → alias · old\n29. \\*tag\\* @​everyone 28 · 😀\n30. \\*tag\\* @​everyone 29 → alias\n31. \\*tag\\* @​everyone 30 · old\n32. \\*tag\\* @​everyone 31 → alias\n33. \\*tag\\* @​everyone 32 · 😀\n34. \\*tag\\* @​everyone 33 → alias · old\n35. \\*tag\\* @​everyone 34\n36. \\*tag\\* @​everyone 35 → alias\n37. \\*tag\\* @​everyone 36 · old · 😀\n38. \\*tag\\* @​everyone 37 → alias\n39. \\*tag\\* @​everyone 38\n40. \\*tag\\* @​everyone 39 → alias · old",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   45,
+   2,
+   false,
+   {
+    "footer": {
+     "text": "Página 2/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 20 · 😀\n\\*tag\\* @​everyone 21 → alias · old\n\\*tag\\* @​everyone 22\n\\*tag\\* @​everyone 23 → alias\n\\*tag\\* @​everyone 24 · old · 😀\n\\*tag\\* @​everyone 25 → alias\n\\*tag\\* @​everyone 26\n\\*tag\\* @​everyone 27 → alias · old\n\\*tag\\* @​everyone 28 · 😀\n\\*tag\\* @​everyone 29 → alias\n\\*tag\\* @​everyone 30 · old\n\\*tag\\* @​everyone 31 → alias\n\\*tag\\* @​everyone 32 · 😀\n\\*tag\\* @​everyone 33 → alias · old\n\\*tag\\* @​everyone 34\n\\*tag\\* @​everyone 35 → alias\n\\*tag\\* @​everyone 36 · old · 😀\n\\*tag\\* @​everyone 37 → alias\n\\*tag\\* @​everyone 38\n\\*tag\\* @​everyone 39 → alias · old",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   45,
+   3,
+   true,
+   {
+    "footer": {
+     "text": "Página 3/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "41. \\*tag\\* @​everyone 40 · 😀\n42. \\*tag\\* @​everyone 41 → alias\n43. \\*tag\\* @​everyone 42 · old\n44. \\*tag\\* @​everyone 43 → alias\n45. \\*tag\\* @​everyone 44 · 😀",
+    "title": "Tags del servidor"
+   }
+  ],
+  [
+   45,
+   3,
+   false,
+   {
+    "footer": {
+     "text": "Página 3/3 · 45 tags · usos"
+    },
+    "flags": 0,
+    "color": 5793266,
+    "type": "rich",
+    "description": "\\*tag\\* @​everyone 40 · 😀\n\\*tag\\* @​everyone 41 → alias\n\\*tag\\* @​everyone 42 · old\n\\*tag\\* @​everyone 43 → alias\n\\*tag\\* @​everyone 44 · 😀",
+    "title": "Tags del servidor"
+   }
+  ]
+ ]
+}

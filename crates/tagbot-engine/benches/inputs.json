@@ -1,0 +1,7 @@
+{
+  "plain": "Hola, bienvenido al servidor 👋",
+  "attach": "{attach:https://example.org/path/to/a/photo.png}",
+  "typical": "Hola {user}, te damos la bienvenida a {server}. {newline}Tu canal es {channel}. {markupbold:Información} Consulta las reglas del servidor y saluda a los demás. Consulta las reglas del servidor y saluda a los demás. Consulta las reglas del servidor y saluda a los demás. Consulta las reglas del servid",
+  "test-foreach": "{foreach:[\"uno\",\"dos\",\"tres\"]|{get:idx}: {get:valuex}{newline}}",
+  "test-counter": "{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}"
+}

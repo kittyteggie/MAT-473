@@ -1,0 +1,59 @@
+[workspace]
+resolver = "3"
+
+[package]
+name = "tagbot-replay"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[[bin]]
+name = "tagbot-replay"
+path = "replay.rs"
+required-features = ["replay"]
+
+[[bin]]
+name = "cpu"
+path = "cpu.rs"
+required-features = ["cpu"]
+
+[features]
+default = ["replay"]
+replay = ["dep:tagbot-bot", "dep:tagbot-core", "dep:futures", "dep:tagbot-discord", "dep:tagbot-net", "dep:tagbot-app", "dep:tagbot-web", "dep:tagbot-site", "dep:tokio", "dep:tower", "dep:serde", "dep:axum", "dep:tempfile"]
+cpu = ["dep:tagbot-engine", "dep:tagbot-imaging", "dep:tagbot-uwu", "dep:image", "dep:jpeg-encoder"]
+
+[dependencies]
+tagbot-engine = { path = "../../crates/tagbot-engine", optional = true }
+tagbot-imaging = { path = "../../crates/tagbot-imaging", optional = true }
+tagbot-uwu = { path = "../../crates/tagbot-uwu", optional = true }
+image = { version = "0.25", optional = true }
+jpeg-encoder = { version = "0.7", features = ["simd"], optional = true }
+tagbot-bot = { path = "../../crates/tagbot-bot", optional = true }
+tagbot-core = { path = "../../crates/tagbot-core", optional = true }
+futures = { version = "0.3", optional = true }
+tagbot-discord = { path = "../../crates/tagbot-discord", optional = true }
+tagbot-net = { path = "../../crates/tagbot-net", optional = true }
+tagbot-app = { path = "../../crates/tagbot-app", optional = true }
+tagbot-web = { path = "../../crates/tagbot-web", optional = true }
+tagbot-site = { path = "../../crates/tagbot-site", optional = true }
+anyhow = "1"
+tokio = { version = "1", features = ["full"], optional = true }
+tower = { version = "0.5", features = ["util"], optional = true }
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", features = ["float_roundtrip","preserve_order"] }
+axum = { version = "0.8", optional = true }
+mimalloc = { version = "0.1", default-features = false }
+tempfile = { version = "3", optional = true }
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+debug = "line-tables-only"

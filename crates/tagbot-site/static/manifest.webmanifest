@@ -1,0 +1,24 @@
+{
+  "name": "mika.onl",
+  "short_name": "mika.onl",
+  "description": "Los tags del servidor en formato reels.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "lang": "es",
+  "icons": [
+    {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/static/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ],
+  "shortcuts": [
+    {"name": "Crear un tag", "url": "/nuevo"},
+    {"name": "Explorar", "url": "/explorar"},
+    {"name": "Juego", "url": "/juego"}
+  ]
+}

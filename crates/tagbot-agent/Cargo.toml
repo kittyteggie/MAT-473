@@ -1,0 +1,33 @@
+[package]
+name = "tagbot-agent"
+description = "Comando agent y administración de IA (agent.py, aiadmin.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono.workspace = true
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+base64.workspace = true
+parking_lot.workspace = true
+tagbot-net.workspace = true
+regex.workspace = true
+tracing.workspace = true
+tagbot-agentapi.workspace = true
+tagbot-ai.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+twilight-http.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

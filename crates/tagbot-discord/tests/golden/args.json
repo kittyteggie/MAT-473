@@ -1,0 +1,5012 @@
+[
+  [
+    "about",
+    "",
+    {}
+  ],
+  [
+    "about",
+    " ",
+    {}
+  ],
+  [
+    "about",
+    "hola",
+    {}
+  ],
+  [
+    "about",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "about",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "about",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "about",
+    "é 💙",
+    {}
+  ],
+  [
+    "about",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "about",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "about",
+    " TRUE",
+    {}
+  ],
+  [
+    "about",
+    "off",
+    {}
+  ],
+  [
+    "about",
+    "سلام",
+    {}
+  ],
+  [
+    "admin",
+    "",
+    {}
+  ],
+  [
+    "admin",
+    " ",
+    {}
+  ],
+  [
+    "admin",
+    "hola",
+    {}
+  ],
+  [
+    "admin",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "admin",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "admin",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "admin",
+    "é 💙",
+    {}
+  ],
+  [
+    "admin",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "admin",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "admin",
+    " TRUE",
+    {}
+  ],
+  [
+    "admin",
+    "off",
+    {}
+  ],
+  [
+    "admin",
+    "سلام",
+    {}
+  ],
+  [
+    "admin add",
+    "",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "admin add",
+    " ",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "admin add",
+    "hola",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "admin add",
+    "hola  mundo ",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "admin add",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag"
+    }
+  ],
+  [
+    "admin add",
+    "«tag» 新",
+    {
+      "target": "tag"
+    }
+  ],
+  [
+    "admin add",
+    "é 💙",
+    {
+      "target": "é"
+    }
+  ],
+  [
+    "admin add",
+    "a\n b\t c",
+    {
+      "target": "a"
+    }
+  ],
+  [
+    "admin add",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "admin add",
+    " TRUE",
+    {
+      "target": "TRUE"
+    }
+  ],
+  [
+    "admin add",
+    "off",
+    {
+      "target": "off"
+    }
+  ],
+  [
+    "admin add",
+    "سلام",
+    {
+      "target": "سلام"
+    }
+  ],
+  [
+    "admin list",
+    "",
+    {}
+  ],
+  [
+    "admin list",
+    " ",
+    {}
+  ],
+  [
+    "admin list",
+    "hola",
+    {}
+  ],
+  [
+    "admin list",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "admin list",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "admin list",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "admin list",
+    "é 💙",
+    {}
+  ],
+  [
+    "admin list",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "admin list",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "admin list",
+    " TRUE",
+    {}
+  ],
+  [
+    "admin list",
+    "off",
+    {}
+  ],
+  [
+    "admin list",
+    "سلام",
+    {}
+  ],
+  [
+    "admin remove",
+    "",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "admin remove",
+    " ",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "admin remove",
+    "hola",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "admin remove",
+    "hola  mundo ",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "admin remove",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag"
+    }
+  ],
+  [
+    "admin remove",
+    "«tag» 新",
+    {
+      "target": "tag"
+    }
+  ],
+  [
+    "admin remove",
+    "é 💙",
+    {
+      "target": "é"
+    }
+  ],
+  [
+    "admin remove",
+    "a\n b\t c",
+    {
+      "target": "a"
+    }
+  ],
+  [
+    "admin remove",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "admin remove",
+    " TRUE",
+    {
+      "target": "TRUE"
+    }
+  ],
+  [
+    "admin remove",
+    "off",
+    {
+      "target": "off"
+    }
+  ],
+  [
+    "admin remove",
+    "سلام",
+    {
+      "target": "سلام"
+    }
+  ],
+  [
+    "admins",
+    "",
+    {}
+  ],
+  [
+    "admins",
+    " ",
+    {}
+  ],
+  [
+    "admins",
+    "hola",
+    {}
+  ],
+  [
+    "admins",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "admins",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "admins",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "admins",
+    "é 💙",
+    {}
+  ],
+  [
+    "admins",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "admins",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "admins",
+    " TRUE",
+    {}
+  ],
+  [
+    "admins",
+    "off",
+    {}
+  ],
+  [
+    "admins",
+    "سلام",
+    {}
+  ],
+  [
+    "agent",
+    "",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": ""
+    }
+  ],
+  [
+    "agent",
+    " ",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": ""
+    }
+  ],
+  [
+    "agent",
+    "hola",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "hola"
+    }
+  ],
+  [
+    "agent",
+    "hola  mundo ",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "hola  mundo"
+    }
+  ],
+  [
+    "agent",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "agent",
+    "«tag» 新",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "«tag» 新"
+    }
+  ],
+  [
+    "agent",
+    "é 💙",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "é 💙"
+    }
+  ],
+  [
+    "agent",
+    "a\n b\t c",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "a\n b\t c"
+    }
+  ],
+  [
+    "agent",
+    "\"sin cierre",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "\"sin cierre"
+    }
+  ],
+  [
+    "agent",
+    " TRUE",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "TRUE"
+    }
+  ],
+  [
+    "agent",
+    "off",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "off"
+    }
+  ],
+  [
+    "agent",
+    "سلام",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "prompt": "سلام"
+    }
+  ],
+  [
+    "aiban",
+    "",
+    {
+      "target": "",
+      "reason": ""
+    }
+  ],
+  [
+    "aiban",
+    " ",
+    {
+      "target": "",
+      "reason": ""
+    }
+  ],
+  [
+    "aiban",
+    "hola",
+    {
+      "target": "hola",
+      "reason": ""
+    }
+  ],
+  [
+    "aiban",
+    "hola  mundo ",
+    {
+      "target": "hola",
+      "reason": "mundo"
+    }
+  ],
+  [
+    "aiban",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag",
+      "reason": "\"argumento\""
+    }
+  ],
+  [
+    "aiban",
+    "«tag» 新",
+    {
+      "target": "tag",
+      "reason": "新"
+    }
+  ],
+  [
+    "aiban",
+    "é 💙",
+    {
+      "target": "é",
+      "reason": "💙"
+    }
+  ],
+  [
+    "aiban",
+    "a\n b\t c",
+    {
+      "target": "a",
+      "reason": "b\t c"
+    }
+  ],
+  [
+    "aiban",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "aiban",
+    " TRUE",
+    {
+      "target": "TRUE",
+      "reason": ""
+    }
+  ],
+  [
+    "aiban",
+    "off",
+    {
+      "target": "off",
+      "reason": ""
+    }
+  ],
+  [
+    "aiban",
+    "سلام",
+    {
+      "target": "سلام",
+      "reason": ""
+    }
+  ],
+  [
+    "aibans",
+    "",
+    {}
+  ],
+  [
+    "aibans",
+    " ",
+    {}
+  ],
+  [
+    "aibans",
+    "hola",
+    {}
+  ],
+  [
+    "aibans",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "aibans",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "aibans",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "aibans",
+    "é 💙",
+    {}
+  ],
+  [
+    "aibans",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "aibans",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "aibans",
+    " TRUE",
+    {}
+  ],
+  [
+    "aibans",
+    "off",
+    {}
+  ],
+  [
+    "aibans",
+    "سلام",
+    {}
+  ],
+  [
+    "aiunban",
+    "",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "aiunban",
+    " ",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "aiunban",
+    "hola",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "aiunban",
+    "hola  mundo ",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "aiunban",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag"
+    }
+  ],
+  [
+    "aiunban",
+    "«tag» 新",
+    {
+      "target": "tag"
+    }
+  ],
+  [
+    "aiunban",
+    "é 💙",
+    {
+      "target": "é"
+    }
+  ],
+  [
+    "aiunban",
+    "a\n b\t c",
+    {
+      "target": "a"
+    }
+  ],
+  [
+    "aiunban",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "aiunban",
+    " TRUE",
+    {
+      "target": "TRUE"
+    }
+  ],
+  [
+    "aiunban",
+    "off",
+    {
+      "target": "off"
+    }
+  ],
+  [
+    "aiunban",
+    "سلام",
+    {
+      "target": "سلام"
+    }
+  ],
+  [
+    "ajustes",
+    "",
+    {}
+  ],
+  [
+    "ajustes",
+    " ",
+    {}
+  ],
+  [
+    "ajustes",
+    "hola",
+    {}
+  ],
+  [
+    "ajustes",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "ajustes",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "ajustes",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "ajustes",
+    "é 💙",
+    {}
+  ],
+  [
+    "ajustes",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "ajustes",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "ajustes",
+    " TRUE",
+    {}
+  ],
+  [
+    "ajustes",
+    "off",
+    {}
+  ],
+  [
+    "ajustes",
+    "سلام",
+    {}
+  ],
+  [
+    "ask",
+    "",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": ""
+    }
+  ],
+  [
+    "ask",
+    " ",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": ""
+    }
+  ],
+  [
+    "ask",
+    "hola",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "hola"
+    }
+  ],
+  [
+    "ask",
+    "hola  mundo ",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "hola  mundo"
+    }
+  ],
+  [
+    "ask",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "ask",
+    "«tag» 新",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "«tag» 新"
+    }
+  ],
+  [
+    "ask",
+    "é 💙",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "é 💙"
+    }
+  ],
+  [
+    "ask",
+    "a\n b\t c",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "a\n b\t c"
+    }
+  ],
+  [
+    "ask",
+    "\"sin cierre",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "\"sin cierre"
+    }
+  ],
+  [
+    "ask",
+    " TRUE",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "TRUE"
+    }
+  ],
+  [
+    "ask",
+    "off",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "off"
+    }
+  ],
+  [
+    "ask",
+    "سلام",
+    {
+      "attachment": {
+        "id": "1"
+      },
+      "question": "سلام"
+    }
+  ],
+  [
+    "bassboost",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "bassboost",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "bassboost",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "bassboost",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "bassboost",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "bassboost",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "bassboost",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "bassboost",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "bassboost",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "bassboost",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "bassboost",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "bassboost",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "caption",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "caption",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "caption",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "caption",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "caption",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "caption",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "caption",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "caption",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "caption",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "caption",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "caption",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "caption",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "convert",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "convert",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "convert",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "convert",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "convert",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "convert",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "convert",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "convert",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "convert",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "convert",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "convert",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "convert",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "deepfry",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "deepfry",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "deepfry",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "deepfry",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "deepfry",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "deepfry",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "deepfry",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "deepfry",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "deepfry",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "deepfry",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "deepfry",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "deepfry",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "download",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "download",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "download",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "download",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "download",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "download",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "download",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "download",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "download",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "download",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "download",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "download",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "earrape",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "earrape",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "earrape",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "earrape",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "earrape",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "earrape",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "earrape",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "earrape",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "earrape",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "earrape",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "earrape",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "earrape",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "edit",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "edit",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "edit",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "edit",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "edit",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "edit",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "edit",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "edit",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "edit",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "edit",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "edit",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "edit",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "guess",
+    "",
+    {}
+  ],
+  [
+    "guess",
+    " ",
+    {}
+  ],
+  [
+    "guess",
+    "hola",
+    {}
+  ],
+  [
+    "guess",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "guess",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "guess",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "guess",
+    "é 💙",
+    {}
+  ],
+  [
+    "guess",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "guess",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "guess",
+    " TRUE",
+    {}
+  ],
+  [
+    "guess",
+    "off",
+    {}
+  ],
+  [
+    "guess",
+    "سلام",
+    {}
+  ],
+  [
+    "help",
+    "",
+    {
+      "tema": ""
+    }
+  ],
+  [
+    "help",
+    " ",
+    {
+      "tema": ""
+    }
+  ],
+  [
+    "help",
+    "hola",
+    {
+      "tema": "hola"
+    }
+  ],
+  [
+    "help",
+    "hola  mundo ",
+    {
+      "tema": "hola  mundo"
+    }
+  ],
+  [
+    "help",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "tema": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "help",
+    "«tag» 新",
+    {
+      "tema": "«tag» 新"
+    }
+  ],
+  [
+    "help",
+    "é 💙",
+    {
+      "tema": "é 💙"
+    }
+  ],
+  [
+    "help",
+    "a\n b\t c",
+    {
+      "tema": "a\n b\t c"
+    }
+  ],
+  [
+    "help",
+    "\"sin cierre",
+    {
+      "tema": "\"sin cierre"
+    }
+  ],
+  [
+    "help",
+    " TRUE",
+    {
+      "tema": "TRUE"
+    }
+  ],
+  [
+    "help",
+    "off",
+    {
+      "tema": "off"
+    }
+  ],
+  [
+    "help",
+    "سلام",
+    {
+      "tema": "سلام"
+    }
+  ],
+  [
+    "imagine",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "imagine",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "imagine",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "imagine",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "imagine",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "imagine",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "imagine",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "imagine",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "imagine",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "imagine",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "imagine",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "imagine",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "interrogate",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "interrogate",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "interrogate",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "interrogate",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "interrogate",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "interrogate",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "interrogate",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "interrogate",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "interrogate",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "interrogate",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "interrogate",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "interrogate",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "loop",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "loop",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "loop",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "loop",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "loop",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "loop",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "loop",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "loop",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "loop",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "loop",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "loop",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "loop",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "magik",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "magik",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "magik",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "magik",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "magik",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "magik",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "magik",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "magik",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "magik",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "magik",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "magik",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "magik",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "mashup",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "mashup",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "mashup",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "mashup",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "mashup",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "mashup",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "mashup",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "mashup",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "mashup",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "mashup",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "mashup",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "mashup",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "meme",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "meme",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "meme",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "meme",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "meme",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "meme",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "meme",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "meme",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "meme",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "meme",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "meme",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "meme",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "memory",
+    "",
+    {}
+  ],
+  [
+    "memory",
+    " ",
+    {}
+  ],
+  [
+    "memory",
+    "hola",
+    {}
+  ],
+  [
+    "memory",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "memory",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "memory",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "memory",
+    "é 💙",
+    {}
+  ],
+  [
+    "memory",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "memory",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "memory",
+    " TRUE",
+    {}
+  ],
+  [
+    "memory",
+    "off",
+    {}
+  ],
+  [
+    "memory",
+    "سلام",
+    {}
+  ],
+  [
+    "mute",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "mute",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "mute",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "mute",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "mute",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "mute",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "mute",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "mute",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "mute",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "mute",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "mute",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "mute",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "nightcore",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "nightcore",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "nightcore",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "nightcore",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "nightcore",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "nightcore",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "nightcore",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "nightcore",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "nightcore",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "nightcore",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "nightcore",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "nightcore",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "pagar",
+    "",
+    {
+      "target": "",
+      "value": ""
+    }
+  ],
+  [
+    "pagar",
+    " ",
+    {
+      "target": "",
+      "value": ""
+    }
+  ],
+  [
+    "pagar",
+    "hola",
+    {
+      "target": "hola",
+      "value": ""
+    }
+  ],
+  [
+    "pagar",
+    "hola  mundo ",
+    {
+      "target": "hola",
+      "value": "mundo"
+    }
+  ],
+  [
+    "pagar",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag",
+      "value": "argumento"
+    }
+  ],
+  [
+    "pagar",
+    "«tag» 新",
+    {
+      "target": "tag",
+      "value": "新"
+    }
+  ],
+  [
+    "pagar",
+    "é 💙",
+    {
+      "target": "é",
+      "value": "💙"
+    }
+  ],
+  [
+    "pagar",
+    "a\n b\t c",
+    {
+      "target": "a",
+      "value": "b"
+    }
+  ],
+  [
+    "pagar",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "pagar",
+    " TRUE",
+    {
+      "target": "TRUE",
+      "value": ""
+    }
+  ],
+  [
+    "pagar",
+    "off",
+    {
+      "target": "off",
+      "value": ""
+    }
+  ],
+  [
+    "pagar",
+    "سلام",
+    {
+      "target": "سلام",
+      "value": ""
+    }
+  ],
+  [
+    "perfil",
+    "",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "perfil",
+    " ",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "perfil",
+    "hola",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "perfil",
+    "hola  mundo ",
+    {
+      "target": "hola  mundo"
+    }
+  ],
+  [
+    "perfil",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "perfil",
+    "«tag» 新",
+    {
+      "target": "«tag» 新"
+    }
+  ],
+  [
+    "perfil",
+    "é 💙",
+    {
+      "target": "é 💙"
+    }
+  ],
+  [
+    "perfil",
+    "a\n b\t c",
+    {
+      "target": "a\n b\t c"
+    }
+  ],
+  [
+    "perfil",
+    "\"sin cierre",
+    {
+      "target": "\"sin cierre"
+    }
+  ],
+  [
+    "perfil",
+    " TRUE",
+    {
+      "target": "TRUE"
+    }
+  ],
+  [
+    "perfil",
+    "off",
+    {
+      "target": "off"
+    }
+  ],
+  [
+    "perfil",
+    "سلام",
+    {
+      "target": "سلام"
+    }
+  ],
+  [
+    "resize",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "resize",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "resize",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "resize",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "resize",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "resize",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "resize",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "resize",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "resize",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "resize",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "resize",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "resize",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "reverse",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "reverse",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "reverse",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "reverse",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "reverse",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "reverse",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "reverse",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "reverse",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "reverse",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "reverse",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "reverse",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "reverse",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "rotate",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "rotate",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "rotate",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "rotate",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "rotate",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "rotate",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "rotate",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "rotate",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "rotate",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "rotate",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "rotate",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "rotate",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "slowed",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "slowed",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "slowed",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "slowed",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "slowed",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "slowed",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "slowed",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "slowed",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "slowed",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "slowed",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "slowed",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "slowed",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "speed",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "speed",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "speed",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "speed",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "speed",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "speed",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "speed",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "speed",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "speed",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "speed",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "speed",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "speed",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "tag",
+    "",
+    {
+      "name": null,
+      "arguments": ""
+    }
+  ],
+  [
+    "tag",
+    " ",
+    {
+      "name": null,
+      "arguments": ""
+    }
+  ],
+  [
+    "tag",
+    "hola",
+    {
+      "name": "hola",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag",
+    "hola  mundo ",
+    {
+      "name": "hola",
+      "arguments": "mundo"
+    }
+  ],
+  [
+    "tag",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag",
+      "arguments": "\"argumento\""
+    }
+  ],
+  [
+    "tag",
+    "«tag» 新",
+    {
+      "name": "tag",
+      "arguments": "新"
+    }
+  ],
+  [
+    "tag",
+    "é 💙",
+    {
+      "name": "é",
+      "arguments": "💙"
+    }
+  ],
+  [
+    "tag",
+    "a\n b\t c",
+    {
+      "name": "a",
+      "arguments": "b\t c"
+    }
+  ],
+  [
+    "tag",
+    "\"sin cierre",
+    {
+      "name": null,
+      "arguments": "\"sin cierre"
+    }
+  ],
+  [
+    "tag",
+    " TRUE",
+    {
+      "name": "TRUE",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag",
+    "off",
+    {
+      "name": "off",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag",
+    "سلام",
+    {
+      "name": "سلام",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag append",
+    "",
+    null
+  ],
+  [
+    "tag append",
+    " ",
+    null
+  ],
+  [
+    "tag append",
+    "hola",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag append",
+    "hola  mundo ",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "mundo"
+    }
+  ],
+  [
+    "tag append",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "\"argumento\""
+    }
+  ],
+  [
+    "tag append",
+    "«tag» 新",
+    {
+      "name": "tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "新"
+    }
+  ],
+  [
+    "tag append",
+    "é 💙",
+    {
+      "name": "é",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "💙"
+    }
+  ],
+  [
+    "tag append",
+    "a\n b\t c",
+    {
+      "name": "a",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "b\t c"
+    }
+  ],
+  [
+    "tag append",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag append",
+    " TRUE",
+    {
+      "name": "TRUE",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag append",
+    "off",
+    {
+      "name": "off",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag append",
+    "سلام",
+    {
+      "name": "سلام",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag create",
+    "",
+    null
+  ],
+  [
+    "tag create",
+    " ",
+    null
+  ],
+  [
+    "tag create",
+    "hola",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag create",
+    "hola  mundo ",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "mundo"
+    }
+  ],
+  [
+    "tag create",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "\"argumento\""
+    }
+  ],
+  [
+    "tag create",
+    "«tag» 新",
+    {
+      "name": "tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "新"
+    }
+  ],
+  [
+    "tag create",
+    "é 💙",
+    {
+      "name": "é",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "💙"
+    }
+  ],
+  [
+    "tag create",
+    "a\n b\t c",
+    {
+      "name": "a",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "b\t c"
+    }
+  ],
+  [
+    "tag create",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag create",
+    " TRUE",
+    {
+      "name": "TRUE",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag create",
+    "off",
+    {
+      "name": "off",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag create",
+    "سلام",
+    {
+      "name": "سلام",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag edit",
+    "",
+    null
+  ],
+  [
+    "tag edit",
+    " ",
+    null
+  ],
+  [
+    "tag edit",
+    "hola",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag edit",
+    "hola  mundo ",
+    {
+      "name": "hola",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "mundo"
+    }
+  ],
+  [
+    "tag edit",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "\"argumento\""
+    }
+  ],
+  [
+    "tag edit",
+    "«tag» 新",
+    {
+      "name": "tag",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "新"
+    }
+  ],
+  [
+    "tag edit",
+    "é 💙",
+    {
+      "name": "é",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "💙"
+    }
+  ],
+  [
+    "tag edit",
+    "a\n b\t c",
+    {
+      "name": "a",
+      "attachment": {
+        "id": "1"
+      },
+      "content": "b\t c"
+    }
+  ],
+  [
+    "tag edit",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag edit",
+    " TRUE",
+    {
+      "name": "TRUE",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag edit",
+    "off",
+    {
+      "name": "off",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag edit",
+    "سلام",
+    {
+      "name": "سلام",
+      "attachment": {
+        "id": "1"
+      },
+      "content": ""
+    }
+  ],
+  [
+    "tag export",
+    "",
+    {}
+  ],
+  [
+    "tag export",
+    " ",
+    {}
+  ],
+  [
+    "tag export",
+    "hola",
+    {}
+  ],
+  [
+    "tag export",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "tag export",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "tag export",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "tag export",
+    "é 💙",
+    {}
+  ],
+  [
+    "tag export",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "tag export",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "tag export",
+    " TRUE",
+    {}
+  ],
+  [
+    "tag export",
+    "off",
+    {}
+  ],
+  [
+    "tag export",
+    "سلام",
+    {}
+  ],
+  [
+    "tag import",
+    "",
+    {
+      "file": {
+        "id": "1"
+      },
+      "replace": false
+    }
+  ],
+  [
+    "tag import",
+    " ",
+    {
+      "file": {
+        "id": "1"
+      },
+      "replace": false
+    }
+  ],
+  [
+    "tag import",
+    "hola",
+    null
+  ],
+  [
+    "tag import",
+    "hola  mundo ",
+    null
+  ],
+  [
+    "tag import",
+    "\"mi tag\"   \"argumento\"",
+    null
+  ],
+  [
+    "tag import",
+    "«tag» 新",
+    null
+  ],
+  [
+    "tag import",
+    "é 💙",
+    null
+  ],
+  [
+    "tag import",
+    "a\n b\t c",
+    null
+  ],
+  [
+    "tag import",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag import",
+    " TRUE",
+    {
+      "file": {
+        "id": "1"
+      },
+      "replace": true
+    }
+  ],
+  [
+    "tag import",
+    "off",
+    {
+      "file": {
+        "id": "1"
+      },
+      "replace": false
+    }
+  ],
+  [
+    "tag import",
+    "سلام",
+    null
+  ],
+  [
+    "tag info",
+    "",
+    null
+  ],
+  [
+    "tag info",
+    " ",
+    null
+  ],
+  [
+    "tag info",
+    "hola",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag info",
+    "hola  mundo ",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag info",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag"
+    }
+  ],
+  [
+    "tag info",
+    "«tag» 新",
+    {
+      "name": "tag"
+    }
+  ],
+  [
+    "tag info",
+    "é 💙",
+    {
+      "name": "é"
+    }
+  ],
+  [
+    "tag info",
+    "a\n b\t c",
+    {
+      "name": "a"
+    }
+  ],
+  [
+    "tag info",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag info",
+    " TRUE",
+    {
+      "name": "TRUE"
+    }
+  ],
+  [
+    "tag info",
+    "off",
+    {
+      "name": "off"
+    }
+  ],
+  [
+    "tag info",
+    "سلام",
+    {
+      "name": "سلام"
+    }
+  ],
+  [
+    "tag random",
+    "",
+    {}
+  ],
+  [
+    "tag random",
+    " ",
+    {}
+  ],
+  [
+    "tag random",
+    "hola",
+    {}
+  ],
+  [
+    "tag random",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "tag random",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "tag random",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "tag random",
+    "é 💙",
+    {}
+  ],
+  [
+    "tag random",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "tag random",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "tag random",
+    " TRUE",
+    {}
+  ],
+  [
+    "tag random",
+    "off",
+    {}
+  ],
+  [
+    "tag random",
+    "سلام",
+    {}
+  ],
+  [
+    "tag raw",
+    "",
+    null
+  ],
+  [
+    "tag raw",
+    " ",
+    null
+  ],
+  [
+    "tag raw",
+    "hola",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag raw",
+    "hola  mundo ",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag raw",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag"
+    }
+  ],
+  [
+    "tag raw",
+    "«tag» 新",
+    {
+      "name": "tag"
+    }
+  ],
+  [
+    "tag raw",
+    "é 💙",
+    {
+      "name": "é"
+    }
+  ],
+  [
+    "tag raw",
+    "a\n b\t c",
+    {
+      "name": "a"
+    }
+  ],
+  [
+    "tag raw",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag raw",
+    " TRUE",
+    {
+      "name": "TRUE"
+    }
+  ],
+  [
+    "tag raw",
+    "off",
+    {
+      "name": "off"
+    }
+  ],
+  [
+    "tag raw",
+    "سلام",
+    {
+      "name": "سلام"
+    }
+  ],
+  [
+    "tag remove",
+    "",
+    null
+  ],
+  [
+    "tag remove",
+    " ",
+    null
+  ],
+  [
+    "tag remove",
+    "hola",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag remove",
+    "hola  mundo ",
+    {
+      "name": "hola"
+    }
+  ],
+  [
+    "tag remove",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag"
+    }
+  ],
+  [
+    "tag remove",
+    "«tag» 新",
+    {
+      "name": "tag"
+    }
+  ],
+  [
+    "tag remove",
+    "é 💙",
+    {
+      "name": "é"
+    }
+  ],
+  [
+    "tag remove",
+    "a\n b\t c",
+    {
+      "name": "a"
+    }
+  ],
+  [
+    "tag remove",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag remove",
+    " TRUE",
+    {
+      "name": "TRUE"
+    }
+  ],
+  [
+    "tag remove",
+    "off",
+    {
+      "name": "off"
+    }
+  ],
+  [
+    "tag remove",
+    "سلام",
+    {
+      "name": "سلام"
+    }
+  ],
+  [
+    "tag search",
+    "",
+    null
+  ],
+  [
+    "tag search",
+    " ",
+    null
+  ],
+  [
+    "tag search",
+    "hola",
+    {
+      "query": "hola"
+    }
+  ],
+  [
+    "tag search",
+    "hola  mundo ",
+    {
+      "query": "hola  mundo"
+    }
+  ],
+  [
+    "tag search",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "query": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "tag search",
+    "«tag» 新",
+    {
+      "query": "«tag» 新"
+    }
+  ],
+  [
+    "tag search",
+    "é 💙",
+    {
+      "query": "é 💙"
+    }
+  ],
+  [
+    "tag search",
+    "a\n b\t c",
+    {
+      "query": "a\n b\t c"
+    }
+  ],
+  [
+    "tag search",
+    "\"sin cierre",
+    {
+      "query": "\"sin cierre"
+    }
+  ],
+  [
+    "tag search",
+    " TRUE",
+    {
+      "query": "TRUE"
+    }
+  ],
+  [
+    "tag search",
+    "off",
+    {
+      "query": "off"
+    }
+  ],
+  [
+    "tag search",
+    "سلام",
+    {
+      "query": "سلام"
+    }
+  ],
+  [
+    "tag show",
+    "",
+    null
+  ],
+  [
+    "tag show",
+    " ",
+    null
+  ],
+  [
+    "tag show",
+    "hola",
+    {
+      "name": "hola",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag show",
+    "hola  mundo ",
+    {
+      "name": "hola",
+      "arguments": "mundo"
+    }
+  ],
+  [
+    "tag show",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "name": "mi tag",
+      "arguments": "\"argumento\""
+    }
+  ],
+  [
+    "tag show",
+    "«tag» 新",
+    {
+      "name": "tag",
+      "arguments": "新"
+    }
+  ],
+  [
+    "tag show",
+    "é 💙",
+    {
+      "name": "é",
+      "arguments": "💙"
+    }
+  ],
+  [
+    "tag show",
+    "a\n b\t c",
+    {
+      "name": "a",
+      "arguments": "b\t c"
+    }
+  ],
+  [
+    "tag show",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tag show",
+    " TRUE",
+    {
+      "name": "TRUE",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag show",
+    "off",
+    {
+      "name": "off",
+      "arguments": ""
+    }
+  ],
+  [
+    "tag show",
+    "سلام",
+    {
+      "name": "سلام",
+      "arguments": ""
+    }
+  ],
+  [
+    "tienda",
+    "",
+    {}
+  ],
+  [
+    "tienda",
+    " ",
+    {}
+  ],
+  [
+    "tienda",
+    "hola",
+    {}
+  ],
+  [
+    "tienda",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "tienda",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "tienda",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "tienda",
+    "é 💙",
+    {}
+  ],
+  [
+    "tienda",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "tienda",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "tienda",
+    " TRUE",
+    {}
+  ],
+  [
+    "tienda",
+    "off",
+    {}
+  ],
+  [
+    "tienda",
+    "سلام",
+    {}
+  ],
+  [
+    "top",
+    "",
+    {
+      "ranking": ""
+    }
+  ],
+  [
+    "top",
+    " ",
+    {
+      "ranking": ""
+    }
+  ],
+  [
+    "top",
+    "hola",
+    {
+      "ranking": "hola"
+    }
+  ],
+  [
+    "top",
+    "hola  mundo ",
+    {
+      "ranking": "hola  mundo"
+    }
+  ],
+  [
+    "top",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "ranking": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "top",
+    "«tag» 新",
+    {
+      "ranking": "«tag» 新"
+    }
+  ],
+  [
+    "top",
+    "é 💙",
+    {
+      "ranking": "é 💙"
+    }
+  ],
+  [
+    "top",
+    "a\n b\t c",
+    {
+      "ranking": "a\n b\t c"
+    }
+  ],
+  [
+    "top",
+    "\"sin cierre",
+    {
+      "ranking": "\"sin cierre"
+    }
+  ],
+  [
+    "top",
+    " TRUE",
+    {
+      "ranking": "TRUE"
+    }
+  ],
+  [
+    "top",
+    "off",
+    {
+      "ranking": "off"
+    }
+  ],
+  [
+    "top",
+    "سلام",
+    {
+      "ranking": "سلام"
+    }
+  ],
+  [
+    "tp",
+    "",
+    {}
+  ],
+  [
+    "tp",
+    " ",
+    {}
+  ],
+  [
+    "tp",
+    "hola",
+    {}
+  ],
+  [
+    "tp",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "tp",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "tp",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "tp",
+    "é 💙",
+    {}
+  ],
+  [
+    "tp",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "tp",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "tp",
+    " TRUE",
+    {}
+  ],
+  [
+    "tp",
+    "off",
+    {}
+  ],
+  [
+    "tp",
+    "سلام",
+    {}
+  ],
+  [
+    "tp dar",
+    "",
+    {
+      "target": "",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    " ",
+    {
+      "target": "",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "hola",
+    {
+      "target": "hola",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "hola  mundo ",
+    {
+      "target": "hola",
+      "value": "mundo",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag",
+      "value": "argumento",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "«tag» 新",
+    {
+      "target": "tag",
+      "value": "新",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "é 💙",
+    {
+      "target": "é",
+      "value": "💙",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "a\n b\t c",
+    {
+      "target": "a",
+      "value": "b",
+      "reason": "c"
+    }
+  ],
+  [
+    "tp dar",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tp dar",
+    " TRUE",
+    {
+      "target": "TRUE",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "off",
+    {
+      "target": "off",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp dar",
+    "سلام",
+    {
+      "target": "سلام",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "",
+    {
+      "target": "",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    " ",
+    {
+      "target": "",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "hola",
+    {
+      "target": "hola",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "hola  mundo ",
+    {
+      "target": "hola",
+      "value": "mundo",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag",
+      "value": "argumento",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "«tag» 新",
+    {
+      "target": "tag",
+      "value": "新",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "é 💙",
+    {
+      "target": "é",
+      "value": "💙",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "a\n b\t c",
+    {
+      "target": "a",
+      "value": "b",
+      "reason": "c"
+    }
+  ],
+  [
+    "tp quitar",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "tp quitar",
+    " TRUE",
+    {
+      "target": "TRUE",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "off",
+    {
+      "target": "off",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "tp quitar",
+    "سلام",
+    {
+      "target": "سلام",
+      "value": "",
+      "reason": ""
+    }
+  ],
+  [
+    "trim",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "trim",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "trim",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "trim",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "trim",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "trim",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "trim",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "trim",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "trim",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "trim",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "trim",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "trim",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "uso",
+    "",
+    {}
+  ],
+  [
+    "uso",
+    " ",
+    {}
+  ],
+  [
+    "uso",
+    "hola",
+    {}
+  ],
+  [
+    "uso",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "uso",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "uso",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "uso",
+    "é 💙",
+    {}
+  ],
+  [
+    "uso",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "uso",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "uso",
+    " TRUE",
+    {}
+  ],
+  [
+    "uso",
+    "off",
+    {}
+  ],
+  [
+    "uso",
+    "سلام",
+    {}
+  ],
+  [
+    "uwulock",
+    "",
+    {
+      "target": "",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulock",
+    " ",
+    {
+      "target": "",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulock",
+    "hola",
+    {
+      "target": "hola",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulock",
+    "hola  mundo ",
+    {
+      "target": "hola",
+      "duration": "mundo"
+    }
+  ],
+  [
+    "uwulock",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag",
+      "duration": "\"argumento\""
+    }
+  ],
+  [
+    "uwulock",
+    "«tag» 新",
+    {
+      "target": "tag",
+      "duration": "新"
+    }
+  ],
+  [
+    "uwulock",
+    "é 💙",
+    {
+      "target": "é",
+      "duration": "💙"
+    }
+  ],
+  [
+    "uwulock",
+    "a\n b\t c",
+    {
+      "target": "a",
+      "duration": "b\t c"
+    }
+  ],
+  [
+    "uwulock",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "uwulock",
+    " TRUE",
+    {
+      "target": "TRUE",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulock",
+    "off",
+    {
+      "target": "off",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulock",
+    "سلام",
+    {
+      "target": "سلام",
+      "duration": ""
+    }
+  ],
+  [
+    "uwulocks",
+    "",
+    {}
+  ],
+  [
+    "uwulocks",
+    " ",
+    {}
+  ],
+  [
+    "uwulocks",
+    "hola",
+    {}
+  ],
+  [
+    "uwulocks",
+    "hola  mundo ",
+    {}
+  ],
+  [
+    "uwulocks",
+    "\"mi tag\"   \"argumento\"",
+    {}
+  ],
+  [
+    "uwulocks",
+    "«tag» 新",
+    {}
+  ],
+  [
+    "uwulocks",
+    "é 💙",
+    {}
+  ],
+  [
+    "uwulocks",
+    "a\n b\t c",
+    {}
+  ],
+  [
+    "uwulocks",
+    "\"sin cierre",
+    {}
+  ],
+  [
+    "uwulocks",
+    " TRUE",
+    {}
+  ],
+  [
+    "uwulocks",
+    "off",
+    {}
+  ],
+  [
+    "uwulocks",
+    "سلام",
+    {}
+  ],
+  [
+    "uwuunlock",
+    "",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "uwuunlock",
+    " ",
+    {
+      "target": ""
+    }
+  ],
+  [
+    "uwuunlock",
+    "hola",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "uwuunlock",
+    "hola  mundo ",
+    {
+      "target": "hola"
+    }
+  ],
+  [
+    "uwuunlock",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "target": "mi tag"
+    }
+  ],
+  [
+    "uwuunlock",
+    "«tag» 新",
+    {
+      "target": "tag"
+    }
+  ],
+  [
+    "uwuunlock",
+    "é 💙",
+    {
+      "target": "é"
+    }
+  ],
+  [
+    "uwuunlock",
+    "a\n b\t c",
+    {
+      "target": "a"
+    }
+  ],
+  [
+    "uwuunlock",
+    "\"sin cierre",
+    null
+  ],
+  [
+    "uwuunlock",
+    " TRUE",
+    {
+      "target": "TRUE"
+    }
+  ],
+  [
+    "uwuunlock",
+    "off",
+    {
+      "target": "off"
+    }
+  ],
+  [
+    "uwuunlock",
+    "سلام",
+    {
+      "target": "سلام"
+    }
+  ],
+  [
+    "volume",
+    "",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "volume",
+    " ",
+    {
+      "text": ""
+    }
+  ],
+  [
+    "volume",
+    "hola",
+    {
+      "text": "hola"
+    }
+  ],
+  [
+    "volume",
+    "hola  mundo ",
+    {
+      "text": "hola  mundo"
+    }
+  ],
+  [
+    "volume",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "text": "\"mi tag\"   \"argumento\""
+    }
+  ],
+  [
+    "volume",
+    "«tag» 新",
+    {
+      "text": "«tag» 新"
+    }
+  ],
+  [
+    "volume",
+    "é 💙",
+    {
+      "text": "é 💙"
+    }
+  ],
+  [
+    "volume",
+    "a\n b\t c",
+    {
+      "text": "a\n b\t c"
+    }
+  ],
+  [
+    "volume",
+    "\"sin cierre",
+    {
+      "text": "\"sin cierre"
+    }
+  ],
+  [
+    "volume",
+    " TRUE",
+    {
+      "text": "TRUE"
+    }
+  ],
+  [
+    "volume",
+    "off",
+    {
+      "text": "off"
+    }
+  ],
+  [
+    "volume",
+    "سلام",
+    {
+      "text": "سلام"
+    }
+  ],
+  [
+    "web",
+    "",
+    {
+      "action": null,
+      "value": ""
+    }
+  ],
+  [
+    "web",
+    " ",
+    {
+      "action": null,
+      "value": ""
+    }
+  ],
+  [
+    "web",
+    "hola",
+    {
+      "action": "hola",
+      "value": ""
+    }
+  ],
+  [
+    "web",
+    "hola  mundo ",
+    {
+      "action": "hola",
+      "value": "mundo"
+    }
+  ],
+  [
+    "web",
+    "\"mi tag\"   \"argumento\"",
+    {
+      "action": "mi tag",
+      "value": "\"argumento\""
+    }
+  ],
+  [
+    "web",
+    "«tag» 新",
+    {
+      "action": "tag",
+      "value": "新"
+    }
+  ],
+  [
+    "web",
+    "é 💙",
+    {
+      "action": "é",
+      "value": "💙"
+    }
+  ],
+  [
+    "web",
+    "a\n b\t c",
+    {
+      "action": "a",
+      "value": "b\t c"
+    }
+  ],
+  [
+    "web",
+    "\"sin cierre",
+    {
+      "action": null,
+      "value": "\"sin cierre"
+    }
+  ],
+  [
+    "web",
+    " TRUE",
+    {
+      "action": "TRUE",
+      "value": ""
+    }
+  ],
+  [
+    "web",
+    "off",
+    {
+      "action": "off",
+      "value": ""
+    }
+  ],
+  [
+    "web",
+    "سلام",
+    {
+      "action": "سلام",
+      "value": ""
+    }
+  ]
+]

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="MAT-473">
+  <rect width="1200" height="340" rx="28" fill="#0b0b0c"/>
+  <rect x="1" y="1" width="1198" height="338" rx="27" fill="none" stroke="#242428" stroke-width="2"/>
+  <g transform="translate(84 94) scale(2.375)">
+    <rect width="64" height="64" rx="16" fill="#d2ff3a"/>
+    <path d="M17.5 45V29.5a7.25 7.25 0 0 1 14.5 0V45M32 29.5a7.25 7.25 0 0 1 14.5 0V45" fill="none" stroke="#0b0b0c" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="288" y="176" font-size="112" font-weight="800" fill="#f3f2ee">MAT-473</text>
+    <text x="292" y="232" font-size="25" font-weight="500" fill="#a3a3ab">tags · IA · medios · puntos · web de reels — un binario en Rust</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="600">
+    <rect x="848" y="56" width="268" height="44" rx="22" fill="#141416" stroke="#2a2a2f"/>
+    <text x="872" y="85" fill="#d2ff3a">,t gato</text>
+    <text x="986" y="85" fill="#6b6b74">→ 26 µs</text>
+  </g>
+  <circle cx="1104" cy="268" r="10" fill="#ff4f9a"/>
+  <circle cx="1072" cy="268" r="10" fill="#d2ff3a"/>
+  <circle cx="1040" cy="268" r="10" fill="#2a2a2f"/>
+</svg>

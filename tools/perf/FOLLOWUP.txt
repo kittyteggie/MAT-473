@@ -1,0 +1,165 @@
+Offline release measurements. See FOLLOWUP.md for protocols and interpretation.
+
+Operation                      stat     before     after   individual runs in microseconds except where labeled
+Value parse + drop             p50       2.54      2.64 {'before': [2.54, 2.57, 2.53], 'after': [2.57, 2.64, 2.64]}
+borrowed partial + drop        p50       0.53      0.53 {'before': [0.53, 0.53, 0.58], 'after': [0.53, 0.53, 0.52]}
+ignored (0 calls)              p50       3.40      3.39 {'before': [3.45, 3.4, 3.37], 'after': [3.39, 3.47, 3.34]}
+text (500 calls)               p50      30.53     24.83 {'before': [31.4, 30.53, 26.01], 'after': [24.83, 24.6, 28.61]}
+attachment (500 calls)         p50      62.33     56.77 {'before': [69.63, 57.42, 62.33], 'after': [55.26, 59.13, 56.77]}
+vote (1000 calls)              p50      28.80     28.93 {'before': [29.71, 28.8, 28.5], 'after': [29.2, 28.93, 26.25]}
+locked (1000 calls)            p50      32.77     25.54 {'before': [32.77, 33.78, 25.17], 'after': [28.62, 24.43, 25.54]}
+mixed (65 calls)               p50       3.57      3.62 {'before': [3.57, 5.18, 3.49], 'after': [3.68, 3.62, 3.49]}
+random&seed=5                  p50      75.84     75.06 {'before': [111.44, 75.62, 75.84], 'after': [75.06, 79.98, 73.69]}
+new                            p50    1312.17    103.88 {'before': [1736.9, 1312.17, 1213.75], 'after': [94.42, 111.08, 103.88]}
+top                            p50    1390.36   1317.70 {'before': [1390.36, 1724.38, 1245.59], 'after': [1246.3, 1317.7, 1332.62]}
+search&q=row                   p50    1465.66   1233.58 {'before': [1465.66, 1666.78, 1161.33], 'after': [1201.31, 1240.77, 1233.58]}
+new&render=1                   p50    1762.56    167.16 {'before': [2142.0, 1762.56, 1739.27], 'after': [176.61, 167.16, 137.57]}
+new deck per page              p50     506.86    490.17 {'before': [543.08, 384.87, 506.86], 'after': [490.17, 515.23, 352.29]}
+WAL indexed get                p50       2.75      2.77 {'before': [2.79, 2.75, 2.7], 'after': [2.77, 2.78, 2.69]}
+WAL scan                       p50    1013.87    982.60 {'before': [979.57, 1019.73, 1013.87], 'after': [982.6, 988.18, 964.46]}
+lookup during search           p50     847.95      2.64 {'before': [875.89, 833.47, 847.95], 'after': [2.64, 3.32, 2.46]}
+lookup during search           p95    1443.94      7.42 {'before': [1623.93, 974.38, 1443.94], 'after': [7.7, 4.49, 7.42]}
+lookup during top              p50     994.50      3.50 {'before': [994.5, 963.32, 1007.71], 'after': [3.5, 3.99, 2.52]}
+lookup during top              p95    1118.04      7.36 {'before': [1118.04, 1010.86, 1133.56], 'after': [7.76, 7.36, 5.5]}
+lookup during backup           p50    1422.20      4.32 {'before': [1483.8, 1422.2, 1392.79], 'after': [7.51, 4.32, 2.61]}
+lookup during backup           p95    2431.02     11.39 {'before': [2113.39, 2431.02, 7255.71], 'after': [11.39, 8.99, 12.21]}
+WAL lock change                p50       8.46      8.49 {'before': [8.52, 8.46, 8.38], 'after': [8.49, 8.52, 8.21]}
+predicate during commits       p50       0.04      0.04 {'before': [0.04, 0.04, 0.04], 'after': [0.04, 0.05, 0.04]}
+predicate during commits       p95       4.72      0.06 {'before': [4.71, 4.72, 4.72], 'after': [0.05, 0.06, 0.07]}
+import 5000 no index           p50   41923.04  20888.53 {'before': [41923.04, 47001.17, 41681.61], 'after': [20888.53, 21458.19, 20026.85]}
+import 5000 with index         p50  154496.22  24089.06 {'before': [154496.22, 157777.75, 151806.94], 'after': [24089.06, 24132.03, 23001.42]}
+replace 5000 no index          p50   52737.99  24799.64 {'before': [52737.99, 54303.85, 52446.99], 'after': [25096.92, 24799.64, 23061.99]}
+replace 5000 with index        p50   60668.14  28531.65 {'before': [60668.14, 63342.78, 60379.1], 'after': [28977.68, 28531.65, 26810.66]}
+deck delta MiB                 p50     108.05     44.04 {'before': [120.06, 82.02, 108.05], 'after': [44.04, 50.05, 30.02]}
+
+100 messages per case, simulated 25 ms per call, before
+ignored (0 calls)            n=  100 mean=      3.36 p50=      3.36 p95=      3.53 max=      3.72 us
+text (100 calls)             n=  100 mean=  26295.56 p50=  26296.89 p95=  26587.88 max=  26892.03 us
+attachment (100 calls)       n=  100 mean=  26596.10 p50=  26475.92 p95=  27417.01 max=  30638.38 us
+vote (200 calls)             n=  100 mean=  52448.21 p50=  52475.84 p95=  52808.28 max=  53188.72 us
+locked (200 calls)           n=  100 mean=  52381.86 p50=  52451.27 p95=  52775.42 max=  54088.81 us
+mixed (13 calls)             n=  100 mean=   3431.57 p50=      6.18 p95=  26485.00 max=  52501.82 us
+
+100 messages per case, simulated 25 ms per call, after
+ignored (0 calls)            n=  100 mean=      3.55 p50=      3.47 p95=      3.99 max=      5.02 us
+text (100 calls)             n=  100 mean=  26283.05 p50=  26315.11 p95=  26410.99 max=  26433.43 us
+attachment (100 calls)       n=  100 mean=  26453.65 p50=  26478.79 p95=  26566.99 max=  26591.43 us
+vote (200 calls)             n=  100 mean=  52422.81 p50=  52494.97 p95=  52575.09 max=  54264.47 us
+locked (200 calls)           n=  100 mean=  52469.19 p50=  52429.54 p95=  53193.18 max=  57228.83 us
+mixed (13 calls)             n=  100 mean=   3432.41 p50=      5.50 p95=  26992.40 max=  52474.10 us
+
+CPU release pairs in execution order
+generic
+Value parse + drop           n=30000 mean=      2.50 p50=      2.48 p95=      2.58 max=    184.76 us
+uwuify 200                   n= 5000 mean=     10.71 p50=      8.63 p95=      8.75 max=  10258.15 us
+engine typical               n=30000 mean=      0.46 p50=      0.42 p95=      0.56 max=    681.74 us
+fit 4000x3000                n=   21 mean=  15753.57 p50=  14895.68 p95=  17657.61 max=  29264.31 us
+decode + fit + JPEG          n=   21 mean=  99525.59 p50=  98079.89 p95= 109983.05 max= 116113.25 us
+native
+Value parse + drop           n=30000 mean=      2.58 p50=      2.56 p95=      2.67 max=    132.71 us
+uwuify 200                   n= 5000 mean=      9.84 p50=      8.53 p95=      8.66 max=   6238.08 us
+engine typical               n=30000 mean=      0.45 p50=      0.42 p95=      0.46 max=    695.71 us
+fit 4000x3000                n=   21 mean=  13730.89 p50=  12478.82 p95=  20502.05 max=  29397.14 us
+decode + fit + JPEG          n=   21 mean=  94274.65 p50=  92604.12 p95= 102511.49 max= 108490.90 us
+native
+Value parse + drop           n=30000 mean=      2.60 p50=      2.56 p95=      2.69 max=    126.83 us
+uwuify 200                   n= 5000 mean=      9.43 p50=      8.53 p95=      8.63 max=   4310.95 us
+engine typical               n=30000 mean=      0.43 p50=      0.42 p95=      0.45 max=     21.59 us
+fit 4000x3000                n=   21 mean=  14210.19 p50=  12352.84 p95=  13353.63 max=  49966.42 us
+decode + fit + JPEG          n=   21 mean=  93692.49 p50=  92654.32 p95=  98217.53 max= 100479.37 us
+generic
+Value parse + drop           n=30000 mean=      2.51 p50=      2.47 p95=      2.58 max=    116.96 us
+uwuify 200                   n= 5000 mean=      9.58 p50=      8.69 p95=      8.81 max=   4213.07 us
+engine typical               n=30000 mean=      0.44 p50=      0.44 p95=      0.47 max=     20.41 us
+fit 4000x3000                n=   21 mean=  14091.59 p50=  13969.50 p95=  14800.26 max=  15846.45 us
+decode + fit + JPEG          n=   21 mean=  97575.49 p50=  96982.16 p95= 101174.06 max= 101971.21 us
+generic
+Value parse + drop           n=30000 mean=      2.43 p50=      2.41 p95=      2.53 max=    118.02 us
+uwuify 200                   n= 5000 mean=      9.62 p50=      8.68 p95=      8.84 max=   4173.67 us
+engine typical               n=30000 mean=      0.44 p50=      0.42 p95=      0.49 max=     22.30 us
+fit 4000x3000                n=   21 mean=  14783.96 p50=  14105.31 p95=  16596.46 max=  18812.42 us
+decode + fit + JPEG          n=   21 mean=  97429.68 p50=  97317.78 p95=  99681.63 max= 100614.78 us
+native
+Value parse + drop           n=30000 mean=      2.54 p50=      2.52 p95=      2.63 max=    117.79 us
+uwuify 200                   n= 5000 mean=      9.43 p50=      8.51 p95=      8.66 max=   4289.12 us
+engine typical               n=30000 mean=      0.43 p50=      0.42 p95=      0.45 max=     20.23 us
+fit 4000x3000                n=   21 mean=  12711.79 p50=  12262.44 p95=  14904.05 max=  15995.89 us
+decode + fit + JPEG          n=   21 mean=  93437.63 p50=  92126.22 p95=  98931.82 max= 104009.50 us
+native
+Value parse + drop           n=30000 mean=      2.63 p50=      2.59 p95=      2.75 max=    118.29 us
+uwuify 200                   n= 5000 mean=      9.54 p50=      8.52 p95=      8.73 max=   4305.22 us
+engine typical               n=30000 mean=      0.43 p50=      0.42 p95=      0.46 max=     24.26 us
+fit 4000x3000                n=   21 mean=  12597.87 p50=  12273.00 p95=  13353.42 max=  16052.03 us
+decode + fit + JPEG          n=   21 mean=  92715.25 p50=  92202.03 p95=  96607.31 max=  97846.62 us
+generic
+Value parse + drop           n=30000 mean=      2.49 p50=      2.46 p95=      2.62 max=    130.90 us
+uwuify 200                   n= 5000 mean=      9.58 p50=      8.68 p95=      8.82 max=   4196.56 us
+engine typical               n=30000 mean=      0.43 p50=      0.43 p95=      0.46 max=     20.66 us
+fit 4000x3000                n=   21 mean=  13925.43 p50=  13873.53 p95=  14142.74 max=  14688.45 us
+decode + fit + JPEG          n=   21 mean=  97193.43 p50=  96545.23 p95= 100633.98 max= 101135.55 us
+generic
+Value parse + drop           n=30000 mean=      2.47 p50=      2.45 p95=      2.57 max=    130.00 us
+uwuify 200                   n= 5000 mean=      9.56 p50=      8.70 p95=      8.84 max=   4153.23 us
+engine typical               n=30000 mean=      0.44 p50=      0.42 p95=      0.47 max=     19.56 us
+fit 4000x3000                n=   21 mean=  14130.81 p50=  13920.92 p95=  14832.75 max=  17155.11 us
+decode + fit + JPEG          n=   21 mean=  98579.69 p50=  97209.29 p95= 103527.02 max= 104231.82 us
+native
+Value parse + drop           n=30000 mean=      2.54 p50=      2.53 p95=      2.64 max=    115.15 us
+uwuify 200                   n= 5000 mean=      9.47 p50=      8.51 p95=      8.68 max=   4312.22 us
+engine typical               n=30000 mean=      0.42 p50=      0.42 p95=      0.45 max=     23.41 us
+fit 4000x3000                n=   21 mean=  12714.61 p50=  12258.57 p95=  15177.86 max=  15647.53 us
+decode + fit + JPEG          n=   21 mean=  92691.46 p50=  92278.42 p95=  95663.01 max=  96957.37 us
+
+Rust tests. Exact per-target summaries from cargo test --offline.
+tagbot-app unittests src/lib.rs
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+tagbot-app tests/app.rs
+test result: ok. 46 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+tagbot-core unittests src/lib.rs
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+tagbot-core tests/golden.rs
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+tagbot-core tests/importer.rs
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+tagbot-core tests/related.rs
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+tagbot-core tests/storage.rs
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+tagbot-media unittests src/lib.rs
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+tagbot-media tests/download.rs
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.82s
+tagbot-media tests/media.rs
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.87s
+tagbot-media tests/ytpick.rs
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+tagbot-net unittests src/lib.rs
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+tagbot-net tests/golden.rs
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+tagbot-net tests/media_cache.rs
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+tagbot-site unittests src/lib.rs
+test result: ok. 101 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.32s
+tagbot-web unittests src/lib.rs
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+tagbot-web tests/golden.rs
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.68s
+tagbot-web tests/site.rs
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+Doc-tests tagbot_app
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Doc-tests tagbot_core
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+Doc-tests tagbot_media
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Doc-tests tagbot_net
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Doc-tests tagbot_site
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Doc-tests tagbot_web
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Python rollback
+Rust → Python: esquema, todas las tablas, integridad, escrituras y reapertura correctos
+Python 1.50.2 reabrió la copia con índice, editó e importó. Integridad y claves foráneas correctas.

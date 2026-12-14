@@ -1,0 +1,1538 @@
+[
+  {
+    "name": "about",
+    "aliases": [
+      "botinfo",
+      "ping"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "",
+    "description": "Información y estado del bot",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "admin",
+    "aliases": [],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "admin add",
+    "aliases": [
+      "dar",
+      "poner"
+    ],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "admin list",
+    "aliases": [
+      "lista"
+    ],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "admin remove",
+    "aliases": [
+      "quitar",
+      "rm"
+    ],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "admins",
+    "aliases": [],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "agent",
+    "aliases": [
+      "agente"
+    ],
+    "cog": "Agent",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[attachment (upload a file)] [prompt]",
+    "description": "La IA como agente con su propio ordenador: busca, programa y crea archivos",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "attachment",
+        "kind": "Attachment",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "prompt",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "aiban",
+    "aliases": [],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target] [reason]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "reason",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "aibans",
+    "aliases": [],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "aiunban",
+    "aliases": [],
+    "cog": "AIAdmin",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "ajustes",
+    "aliases": [
+      "config",
+      "settings"
+    ],
+    "cog": "Settings",
+    "topic": "",
+    "hidden": false,
+    "signature": "",
+    "description": "Los ajustes del servidor",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "ask",
+    "aliases": [
+      "chat",
+      "ia"
+    ],
+    "cog": "Chat",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[attachment (upload a file)] [question]",
+    "description": "Pregúntale algo a la IA (busca en internet si hace falta)",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "attachment",
+        "kind": "Attachment",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "question",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "bassboost",
+    "aliases": [
+      "bass"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "1-40",
+    "description": "",
+    "help": "Refuerza los graves",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "caption",
+    "aliases": [
+      "cap"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "texto",
+    "description": "",
+    "help": "Texto en una barra blanca encima",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "convert",
+    "aliases": [
+      "togif",
+      "tomp4",
+      "tovideo",
+      "tomp3",
+      "toaudio",
+      "audio",
+      "topng",
+      "tojpg",
+      "tojpeg",
+      "towebp",
+      "towav",
+      "toogg",
+      "towebm"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Convierte a otro formato: gif, mp4, mp3, png, jpg, webp, webm, wav, ogg…",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "deepfry",
+    "aliases": [
+      "fry"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "0.5-3",
+    "description": "",
+    "help": "Frito: saturado, quemado y con ruido",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "download",
+    "aliases": [
+      "dl",
+      "ytdl",
+      "descargar"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Descarga el vídeo o audio de un enlace (YouTube, TikTok, X, Instagram…)",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "earrape",
+    "aliases": [
+      "loud"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": "Lo satura a lo bestia",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "edit",
+    "aliases": [],
+    "cog": "Images",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Modifica una imagen según un texto",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": true,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "guess",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "",
+    "description": "Adivina quién creó un tag al azar",
+    "help": "Un tag al azar sin nombre: ¿lo creó la persona elegida (Kert) u otra?",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": [
+      1,
+      4.0
+    ],
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "help",
+    "aliases": [
+      "ayuda",
+      "commands",
+      "comandos"
+    ],
+    "cog": "Help",
+    "topic": "",
+    "hidden": false,
+    "signature": "[tema]",
+    "description": "Cómo usar el bot",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "tema",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "imagine",
+    "aliases": [],
+    "cog": "Images",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Genera una imagen a partir de un texto",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": true,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "interrogate",
+    "aliases": [
+      "identify"
+    ],
+    "cog": "Images",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Describe una imagen como un prompt",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": true,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "loop",
+    "aliases": [
+      "repeat"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "2-20",
+    "description": "",
+    "help": "Lo repite N veces",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "magik",
+    "aliases": [
+      "magic",
+      "cas"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "1-10",
+    "description": "",
+    "help": "Lo deforma (liquid rescale)",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "mashup",
+    "aliases": [],
+    "cog": "Images",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "[text]",
+    "description": "",
+    "help": "Mezcla dos emojis, usuarios o imágenes",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": true,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "meme",
+    "aliases": [
+      "impact"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "arriba | abajo",
+    "description": "",
+    "help": "Texto de meme: arriba | abajo",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "memory",
+    "aliases": [
+      "memoria"
+    ],
+    "cog": "Chat",
+    "topic": "ia",
+    "hidden": false,
+    "signature": "",
+    "description": "Lo que recuerda el bot de ti",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "mute",
+    "aliases": [
+      "silence"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": "Quita el sonido de un vídeo",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "nightcore",
+    "aliases": [],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": "Más rápido y agudo",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "pagar",
+    "aliases": [
+      "pay"
+    ],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": false,
+    "signature": "[target] [value]",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "value",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "perfil",
+    "aliases": [
+      "profile"
+    ],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": false,
+    "signature": "[target]",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "resize",
+    "aliases": [
+      "scale"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "512 · 512x512 · 50% · 2x",
+    "description": "",
+    "help": "Cambia el tamaño",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "reverse",
+    "aliases": [
+      "rev",
+      "reversa"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": "Lo pone al revés",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "rotate",
+    "aliases": [
+      "rot"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "grados",
+    "description": "",
+    "help": "Gira (90, 180, 270 o los grados que quieras)",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "slowed",
+    "aliases": [
+      "slowedreverb"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": "Más lento, grave y con eco",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "speed",
+    "aliases": [
+      "fast",
+      "velocidad"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "0.25-4",
+    "description": "",
+    "help": "Cambia la velocidad (0.25-4)",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag",
+    "aliases": [
+      "t",
+      "tags"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "[name] [arguments]",
+    "description": "Sistema de tags",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": [
+      3,
+      5.0
+    ],
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "arguments",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag append",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre texto",
+    "description": "Añade texto al final de un tag",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      },
+      {
+        "name": "attachment",
+        "kind": "Attachment",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "content",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag create",
+    "aliases": [
+      "add"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre texto",
+    "description": "Crea un tag",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      },
+      {
+        "name": "attachment",
+        "kind": "Attachment",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "content",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag edit",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre texto",
+    "description": "Edita uno de tus tags",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      },
+      {
+        "name": "attachment",
+        "kind": "Attachment",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "content",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag export",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": true,
+    "signature": "",
+    "description": "Exporta los tags al formato JSON de NotSoBot",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": true,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "tag import",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": true,
+    "signature": "<file (upload a file)> [replace=False]",
+    "description": "Importa el JSON de .tag export de NotSoBot",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": true,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "file",
+        "kind": "Attachment"
+      },
+      {
+        "name": "replace",
+        "kind": "Bool",
+        "optional": true,
+        "default": false
+      }
+    ]
+  },
+  {
+    "name": "tag info",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre",
+    "description": "La ficha de un tag y todo lo que puedes hacer con él",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      }
+    ]
+  },
+  {
+    "name": "tag list",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "[página] [@persona]",
+    "description": "Los tags del servidor, los tuyos o los de alguien",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "page",
+        "kind": "Int",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "user",
+        "kind": "Member",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      }
+    ]
+  },
+  {
+    "name": "tag random",
+    "aliases": [
+      "rs"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "",
+    "description": "Tags al azar, uno tras otro",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "tag raw",
+    "aliases": [
+      "view"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre",
+    "description": "Muestra el contenido sin interpretar",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      }
+    ]
+  },
+  {
+    "name": "tag remove",
+    "aliases": [
+      "delete"
+    ],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre",
+    "description": "Elimina un tag",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      }
+    ]
+  },
+  {
+    "name": "tag search",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "texto",
+    "description": "Busca en los nombres y en el contenido de los tags",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "query",
+        "kind": "Text",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tag show",
+    "aliases": [],
+    "cog": "Tags",
+    "topic": "tags",
+    "hidden": false,
+    "signature": "nombre",
+    "description": "Muestra un tag con sus argumentos",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "name",
+        "kind": "Text"
+      },
+      {
+        "name": "arguments",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tienda",
+    "aliases": [
+      "shop"
+    ],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": false,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "top",
+    "aliases": [
+      "ranking",
+      "rankings"
+    ],
+    "cog": "Rankings",
+    "topic": "puntos",
+    "hidden": false,
+    "signature": "[ranking]",
+    "description": "Los rankings del servidor",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "ranking",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tp",
+    "aliases": [],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "tp dar",
+    "aliases": [
+      "give",
+      "add"
+    ],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": true,
+    "signature": "[target] [value] [reason]",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "value",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "reason",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "tp quitar",
+    "aliases": [
+      "take",
+      "remove"
+    ],
+    "cog": "Points",
+    "topic": "puntos",
+    "hidden": true,
+    "signature": "[target] [value] [reason]",
+    "description": "",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "value",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "reason",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "trim",
+    "aliases": [
+      "cut",
+      "recortar"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "inicio [fin]",
+    "description": "",
+    "help": "Recorta: inicio [fin]",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "uso",
+    "aliases": [],
+    "cog": "Settings",
+    "topic": "",
+    "hidden": false,
+    "signature": "",
+    "description": "Cuánto has usado la IA hoy",
+    "help": null,
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "uwulock",
+    "aliases": [],
+    "cog": "UwuLock",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target] [duration]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      },
+      {
+        "name": "duration",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "uwulocks",
+    "aliases": [],
+    "cog": "UwuLock",
+    "topic": "",
+    "hidden": true,
+    "signature": "",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": []
+  },
+  {
+    "name": "uwuunlock",
+    "aliases": [
+      "uwunlock",
+      "unlock",
+      "unuwu"
+    ],
+    "cog": "UwuLock",
+    "topic": "",
+    "hidden": true,
+    "signature": "[target]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "target",
+        "kind": "Text",
+        "optional": true,
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "volume",
+    "aliases": [
+      "vol"
+    ],
+    "cog": "Media",
+    "topic": "media",
+    "hidden": false,
+    "signature": "0-10 o ±dB",
+    "description": "",
+    "help": "Cambia el volumen (0-10 o ±dB)",
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "text",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "web",
+    "aliases": [
+      "reels",
+      "mika"
+    ],
+    "cog": "Web",
+    "topic": "",
+    "hidden": false,
+    "signature": "[action] [value]",
+    "description": "Tu enlace para entrar en mika.onl",
+    "help": "Enlace de acceso de un solo uso. «salir» cierra tus sesiones, «avisos on/off» activa\nlos MD de la web y «semanal #canal/off» (Gestionar servidor) el resumen semanal.",
+    "guild_only": true,
+    "manage_guild": false,
+    "cooldown": [
+      3,
+      60.0
+    ],
+    "dynamic": false,
+    "params": [
+      {
+        "name": "action",
+        "kind": "Text",
+        "optional": true,
+        "default": null,
+        "backtrack": true
+      },
+      {
+        "name": "value",
+        "kind": "Text",
+        "optional": true,
+        "default": "",
+        "rest": true
+      }
+    ]
+  }
+]

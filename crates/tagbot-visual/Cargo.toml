@@ -1,0 +1,33 @@
+[package]
+name = "tagbot-visual"
+description = "Comandos de imágenes con IA y de medios (imagecmds.py, mediacmds.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+image.workspace = true
+tagbot-uwu.workspace = true
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+tracing.workspace = true
+tagbot-imaging.workspace = true
+tagbot-media.workspace = true
+tagbot-net.workspace = true
+tagbot-engine.workspace = true
+regex.workspace = true
+tempfile.workspace = true
+url.workspace = true
+
+[dev-dependencies]
+anyhow.workspace = true
+axum.workspace = true
+base64.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

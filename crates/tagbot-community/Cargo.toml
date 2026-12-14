@@ -1,0 +1,38 @@
+[package]
+name = "tagbot-community"
+description = "Puntos, tienda, rankings, ajustes y ayuda (points.py, shop.py, ranking.py, settings.py, help.py)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-app.workspace = true
+tagbot-discord.workspace = true
+tagbot-core.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tagbot-uwu.workspace = true
+
+chrono.workspace = true
+chrono-tz.workspace = true
+parking_lot.workspace = true
+unicode-normalization.workspace = true
+unicode-general-category = "1.1"
+
+[dev-dependencies]
+futures.workspace = true
+criterion = "0.8"
+anyhow.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies.tokio]
+workspace = true
+features = ["test-util"]
+
+[[bench]]
+name = "points"
+harness = false

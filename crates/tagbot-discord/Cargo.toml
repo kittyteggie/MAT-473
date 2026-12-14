@@ -1,0 +1,42 @@
+[package]
+name = "tagbot-discord"
+description = "Marco de Discord sobre twilight: gateway, caché, comandos de prefijo y slash, vistas, kit de pruebas."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tagbot-core.workspace = true
+reqwest.workspace = true
+bytes.workspace = true
+chrono.workspace = true
+regex.workspace = true
+tokio-util.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+tokio.workspace = true
+futures.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+twilight-gateway.workspace = true
+twilight-http.workspace = true
+twilight-model.workspace = true
+serde = { workspace = true, features = ["derive"] }
+percent-encoding = "2"
+smallvec = "1"
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs"] }
+
+[dev-dependencies]
+tokio-websockets = { version = "0.13", features = ["server"] }
+anyhow.workspace = true
+criterion = "0.8"
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true
+
+[[bench]]
+name = "routing"
+harness = false

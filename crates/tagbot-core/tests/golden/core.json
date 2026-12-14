@@ -1,0 +1,8797 @@
+{
+ "cases": [
+  [
+   "clock",
+   [
+    "2026-01-02T03:04:05+00:00"
+   ],
+   null
+  ],
+  [
+   "create",
+   [
+    1,
+    "",
+    "¡Hola! 100% _ ",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "El nombre debe tener entre 1 y 64 caracteres."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "   ",
+    "¡Hola! 100% _    ",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "El nombre debe tener entre 1 y 64 caracteres."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "a\nb",
+    "¡Hola! 100% _ a\nb",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "El nombre no puede contener saltos de línea ni caracteres de control."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "a\u0000b",
+    "¡Hola! 100% _ a\u0000b",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "El nombre no puede contener saltos de línea ni caracteres de control."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "El nombre debe tener entre 1 y 64 caracteres."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    " \u001cHola\u001d ",
+    "¡Hola! 100% _  \u001cHola\u001d ",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid0",
+    "guild_id": 1,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "¡Hola! 100% _  \u001cHola\u001d ",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "hola",
+    "¡Hola! 100% _ hola",
+    10,
+    null,
+    false
+   ],
+   {
+    "error": "Ya existe un tag con ese nombre."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "Straße",
+    "¡Hola! 100% _ Straße",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid1",
+    "guild_id": 1,
+    "name": "Straße",
+    "name_key": "strasse",
+    "content": "¡Hola! 100% _ Straße",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "שָׁלוֹם",
+    "¡Hola! 100% _ שָׁלוֹם",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid2",
+    "guild_id": 1,
+    "name": "שָׁלוֹם",
+    "name_key": "שָׁלוֹם",
+    "content": "¡Hola! 100% _ שָׁלוֹם",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "á",
+    "¡Hola! 100% _ á",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid3",
+    "guild_id": 1,
+    "name": "á",
+    "name_key": "á",
+    "content": "¡Hola! 100% _ á",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "👩‍💻",
+    "¡Hola! 100% _ 👩‍💻",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid4",
+    "guild_id": 1,
+    "name": "👩‍💻",
+    "name_key": "👩‍💻",
+    "content": "¡Hola! 100% _ 👩‍💻",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "Μάϊος",
+    "¡Hola! 100% _ Μάϊος",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid5",
+    "guild_id": 1,
+    "name": "Μάϊος",
+    "name_key": "μάϊοσ",
+    "content": "¡Hola! 100% _ Μάϊος",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "İẞ",
+    "¡Hola! 100% _ İẞ",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid6",
+    "guild_id": 1,
+    "name": "İẞ",
+    "name_key": "i̇ss",
+    "content": "¡Hola! 100% _ İẞ",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "ﬃ",
+    "¡Hola! 100% _ ﬃ",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid7",
+    "guild_id": 1,
+    "name": "ﬃ",
+    "name_key": "ffi",
+    "content": "¡Hola! 100% _ ﬃ",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    10,
+    null,
+    false
+   ],
+   {
+    "id": "$uuid8",
+    "guild_id": 1,
+    "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "mal",
+    "",
+    10,
+    "missing",
+    false
+   ],
+   {
+    "error": "No se ha importado el tag con ID «missing»."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "alias",
+    "",
+    10,
+    "$id:Hola",
+    true
+   ],
+   {
+    "id": "$uuid9",
+    "guild_id": 1,
+    "name": "alias",
+    "name_key": "alias",
+    "content": "",
+    "owner_id": "10",
+    "alias_of": "$uuid0",
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": true,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "otro",
+    "",
+    10,
+    "$id:alias",
+    false
+   ],
+   {
+    "id": "$uuid10",
+    "guild_id": 1,
+    "name": "otro",
+    "name_key": "otro",
+    "content": "",
+    "owner_id": "10",
+    "alias_of": "$uuid9",
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "create",
+   [
+    2,
+    "Hola",
+    "otros",
+    18446744073709551615,
+    null,
+    true
+   ],
+   {
+    "id": "$uuid11",
+    "guild_id": 2,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "otros",
+    "owner_id": "18446744073709551615",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": true,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "guard",
+   [
+    1,
+    66
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "guard",
+   [
+    1,
+    10
+   ],
+   null
+  ],
+  [
+   "get",
+   [
+    1,
+    " STRASSE "
+   ],
+   {
+    "id": "$uuid1",
+    "guild_id": 1,
+    "name": "Straße",
+    "name_key": "strasse",
+    "content": "¡Hola! 100% _ Straße",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "get",
+   [
+    2,
+    "no existe"
+   ],
+   {
+    "error": "No existe el tag «no existe» en este servidor."
+   }
+  ],
+  [
+   "get_id",
+   [
+    1,
+    "$id:Hola"
+   ],
+   {
+    "id": "$uuid0",
+    "guild_id": 1,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "¡Hola! 100% _  \u001cHola\u001d ",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "get_id",
+   [
+    1,
+    "missing"
+   ],
+   {
+    "error": "No se ha importado el tag con ID «missing»."
+   }
+  ],
+  [
+   "chain",
+   [
+    "otro"
+   ],
+   [
+    {
+     "id": "$uuid10",
+     "guild_id": 1,
+     "name": "otro",
+     "name_key": "otro",
+     "content": "",
+     "owner_id": "10",
+     "alias_of": "$uuid9",
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid9",
+     "guild_id": 1,
+     "name": "alias",
+     "name_key": "alias",
+     "content": "",
+     "owner_id": "10",
+     "alias_of": "$uuid0",
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": true,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid0",
+     "guild_id": 1,
+     "name": "Hola",
+     "name_key": "hola",
+     "content": "¡Hola! 100% _  \u001cHola\u001d ",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    }
+   ]
+  ],
+  [
+   "resolve",
+   [
+    "otro"
+   ],
+   {
+    "id": "$uuid0",
+    "guild_id": 1,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "¡Hola! 100% _  \u001cHola\u001d ",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "require_edit",
+   [
+    "Hola",
+    55,
+    false
+   ],
+   {
+    "error": "Solo el autor o alguien con «Gestionar servidor» puede modificarlo; los tags bloqueados requieren ese permiso."
+   }
+  ],
+  [
+   "require_edit",
+   [
+    "Hola",
+    55,
+    true
+   ],
+   null
+  ],
+  [
+   "alias_count",
+   [
+    "$id:Hola"
+   ],
+   1
+  ],
+  [
+   "copy",
+   [
+    1,
+    "otro",
+    "copia",
+    55
+   ],
+   {
+    "id": "$uuid12",
+    "guild_id": 1,
+    "name": "copia",
+    "name_key": "copia",
+    "content": "¡Hola! 100% _  \u001cHola\u001d ",
+    "owner_id": "55",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": true,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "remove",
+   [
+    1,
+    "Hola",
+    10,
+    false
+   ],
+   {
+    "error": "Otros alias apuntan a este tag. Elimina primero esos alias."
+   }
+  ],
+  [
+   "restore",
+   [
+    1,
+    "Hola",
+    1,
+    10,
+    false
+   ],
+   {
+    "error": "Este tag no tiene versiones anteriores."
+   }
+  ],
+  [
+   "history",
+   [
+    1,
+    "alias"
+   ],
+   {
+    "error": "Es un alias. Consulta el historial de su tag de destino."
+   }
+  ],
+  [
+   "edit",
+   [
+    1,
+    "alias",
+    "x",
+    10,
+    false
+   ],
+   {
+    "error": "Es un alias. Edita su tag de destino."
+   }
+  ],
+  [
+   "append",
+   [
+    1,
+    "alias",
+    "x",
+    10,
+    false
+   ],
+   {
+    "error": "Es un alias. Añade el texto a su tag de destino."
+   }
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "bloqueado",
+    66,
+    true
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "append",
+   [
+    1,
+    "Hola",
+    "bloqueado",
+    66,
+    true
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "rename",
+   [
+    1,
+    "Hola",
+    "bloqueado",
+    66,
+    true
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "create",
+   [
+    1,
+    "prohibido",
+    "x",
+    66,
+    null,
+    false
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "restore",
+   [
+    1,
+    "Hola",
+    1,
+    66,
+    true
+   ],
+   {
+    "error": "Con uwulock no puedes crear ni cambiar tags."
+   }
+  ],
+  [
+   "clock",
+   [
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 0",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 1",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 2",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 3",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 4",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 5",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 6",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 7",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 8",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 9",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 10",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 11",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 12",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 13",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 14",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "edit",
+   [
+    1,
+    "Hola",
+    "¡Qué tal! 15",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "append",
+   [
+    1,
+    "Hola",
+    "otra línea\n",
+    10,
+    false
+   ],
+   {
+    "id": "$uuid0",
+    "guild_id": 1,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "¡Qué tal! 15\notra línea\n",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": "2026-01-02T03:04:05.012300+00:00",
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "append",
+   [
+    1,
+    "Hola",
+    "final",
+    10,
+    false
+   ],
+   {
+    "id": "$uuid0",
+    "guild_id": 1,
+    "name": "Hola",
+    "name_key": "hola",
+    "content": "¡Qué tal! 15\notra línea\nfinal",
+    "owner_id": "10",
+    "alias_of": null,
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": "2026-01-02T03:04:05.012300+00:00",
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "history",
+   [
+    1,
+    "Hola"
+   ],
+   [
+    {
+     "content": "¡Qué tal! 15\notra línea\n",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 15",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 14",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 13",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 12",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 11",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 10",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 9",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 8",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    },
+    {
+     "content": "¡Qué tal! 7",
+     "editor_id": 10,
+     "saved": "2026-01-02T03:04:05.012300+00:00"
+    }
+   ]
+  ],
+  [
+   "restore",
+   [
+    1,
+    "Hola",
+    0,
+    10,
+    false
+   ],
+   {
+    "error": "Elige una versión entre 1 y 10."
+   }
+  ],
+  [
+   "restore",
+   [
+    1,
+    "Hola",
+    2,
+    10,
+    false
+   ],
+   {
+    "content": "¡Qué tal! 15",
+    "editor_id": 10,
+    "saved": "2026-01-02T03:04:05.012300+00:00"
+   }
+  ],
+  [
+   "set_locked",
+   [
+    1,
+    "Hola",
+    true
+   ],
+   null
+  ],
+  [
+   "set_nsfw",
+   [
+    1,
+    "Hola",
+    true,
+    10,
+    false
+   ],
+   {
+    "error": "Solo el autor o alguien con «Gestionar servidor» puede modificarlo; los tags bloqueados requieren ese permiso."
+   }
+  ],
+  [
+   "set_nsfw",
+   [
+    1,
+    "Hola",
+    true,
+    1,
+    true
+   ],
+   null
+  ],
+  [
+   "set_locked",
+   [
+    1,
+    "Hola",
+    false
+   ],
+   null
+  ],
+  [
+   "transfer",
+   [
+    1,
+    "Hola",
+    20,
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "rename",
+   [
+    1,
+    "Hola",
+    "copia",
+    20,
+    false
+   ],
+   {
+    "error": "Ya existe un tag con ese nombre."
+   }
+  ],
+  [
+   "rename",
+   [
+    1,
+    "Hola",
+    "Saludo",
+    20,
+    false
+   ],
+   null
+  ],
+  [
+   "used",
+   [
+    "Saludo",
+    "Saludo",
+    "alias"
+   ],
+   null
+  ],
+  [
+   "listing",
+   [
+    1,
+    "",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "alias",
+     "name_key": "alias",
+     "alias_of": "$uuid0",
+     "imported": false
+    },
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "copia",
+     "name_key": "copia",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "copia",
+     "content": "¡Hola! 100% _  \u001cHola\u001d "
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Saludo",
+     "content": "¡Qué tal! 15"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "alias",
+     "name_key": "alias",
+     "alias_of": "$uuid0",
+     "imported": false
+    },
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "otro",
+     "name_key": "otro",
+     "alias_of": "$uuid9",
+     "imported": false
+    },
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "שָׁלוֹם",
+     "name_key": "שָׁלוֹם",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "👩‍💻",
+     "name_key": "👩‍💻",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    },
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    },
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "",
+    7
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "copia",
+     "name_key": "copia",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Saludo",
+     "name_key": "saludo",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "strasse",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "strasse",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "strasse",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "strasse",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "strasse",
+    7
+   ],
+   [
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "İ",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "İ",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "İ",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "İ",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "İ",
+    7
+   ],
+   [
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "💻",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "👩‍💻",
+     "name_key": "👩‍💻",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "💻",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "💻",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "👩‍💻",
+     "name_key": "👩‍💻",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "💻",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "💻",
+    7
+   ],
+   [
+    {
+     "name": "👩‍💻",
+     "name_key": "👩‍💻",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "qué",
+    3,
+    null,
+    true
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "qué",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "Saludo",
+     "content": "¡Qué tal! 15"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "qué",
+    null,
+    10,
+    false
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "qué",
+    false,
+    8
+   ],
+   []
+  ],
+  [
+   "find",
+   [
+    1,
+    "qué",
+    7
+   ],
+   [
+    {
+     "name": "Saludo",
+     "name_key": "saludo",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "Σ",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "Σ",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "Σ",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "Σ",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "Σ",
+    7
+   ],
+   [
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "á",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "á",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "á",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "á",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "á",
+    7
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "%",
+    3,
+    null,
+    true
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "%",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "copia",
+     "content": "¡Hola! 100% _  \u001cHola\u001d "
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    },
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "%",
+    null,
+    10,
+    false
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "%",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    },
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    },
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "%",
+    7
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "copia",
+     "name_key": "copia",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "שָׁלוֹם",
+     "name_key": "שָׁלוֹם",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "_",
+    3,
+    null,
+    true
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "_",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "copia",
+     "content": "¡Hola! 100% _  \u001cHola\u001d "
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    },
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "_",
+    null,
+    10,
+    false
+   ],
+   []
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "_",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "á",
+     "content": "¡Hola! 100% _ á"
+    },
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    },
+    {
+     "name": "İẞ",
+     "content": "¡Hola! 100% _ İẞ"
+    },
+    {
+     "name": "Straße",
+     "content": "¡Hola! 100% _ Straße"
+    },
+    {
+     "name": "Μάϊος",
+     "content": "¡Hola! 100% _ Μάϊος"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם"
+    },
+    {
+     "name": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻"
+    },
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "_",
+    7
+   ],
+   [
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "copia",
+     "name_key": "copia",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false
+    },
+    {
+     "name": "שָׁלוֹם",
+     "name_key": "שָׁלוֹם",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "🦊",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "🦊",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "🦊",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "🦊",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "🦊",
+    7
+   ],
+   [
+    {
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "ﬃ",
+    3,
+    null,
+    true
+   ],
+   [
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "ﬃ",
+    true,
+    8
+   ],
+   [
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    }
+   ]
+  ],
+  [
+   "listing",
+   [
+    1,
+    "ﬃ",
+    null,
+    10,
+    false
+   ],
+   [
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "search_tags",
+   [
+    1,
+    "ﬃ",
+    false,
+    8
+   ],
+   [
+    {
+     "name": "ﬃ",
+     "content": "¡Hola! 100% _ ﬃ"
+    }
+   ]
+  ],
+  [
+   "find",
+   [
+    1,
+    "ﬃ",
+    7
+   ],
+   [
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false
+    }
+   ]
+  ],
+  [
+   "all",
+   [
+    1
+   ],
+   [
+    {
+     "id": "$uuid9",
+     "guild_id": 1,
+     "name": "alias",
+     "name_key": "alias",
+     "content": "",
+     "owner_id": "10",
+     "alias_of": "$uuid0",
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": "2026-01-02T03:04:05.012300+00:00",
+     "uses": 1,
+     "locked": false,
+     "nsfw": true,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid3",
+     "guild_id": 1,
+     "name": "á",
+     "name_key": "á",
+     "content": "¡Hola! 100% _ á",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid12",
+     "guild_id": 1,
+     "name": "copia",
+     "name_key": "copia",
+     "content": "¡Hola! 100% _  \u001cHola\u001d ",
+     "owner_id": "55",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": true,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid7",
+     "guild_id": 1,
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "content": "¡Hola! 100% _ ﬃ",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid6",
+     "guild_id": 1,
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "content": "¡Hola! 100% _ İẞ",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid10",
+     "guild_id": 1,
+     "name": "otro",
+     "name_key": "otro",
+     "content": "",
+     "owner_id": "10",
+     "alias_of": "$uuid9",
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid0",
+     "guild_id": 1,
+     "name": "Saludo",
+     "name_key": "saludo",
+     "content": "¡Qué tal! 15",
+     "owner_id": "20",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": "2026-01-02T03:04:05.012300+00:00",
+     "last_used": "2026-01-02T03:04:05.012300+00:00",
+     "uses": 1,
+     "locked": false,
+     "nsfw": true,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid1",
+     "guild_id": 1,
+     "name": "Straße",
+     "name_key": "strasse",
+     "content": "¡Hola! 100% _ Straße",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid5",
+     "guild_id": 1,
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "content": "¡Hola! 100% _ Μάϊος",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid2",
+     "guild_id": 1,
+     "name": "שָׁלוֹם",
+     "name_key": "שָׁלוֹם",
+     "content": "¡Hola! 100% _ שָׁלוֹם",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid4",
+     "guild_id": 1,
+     "name": "👩‍💻",
+     "name_key": "👩‍💻",
+     "content": "¡Hola! 100% _ 👩‍💻",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    },
+    {
+     "id": "$uuid8",
+     "guild_id": 1,
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "name_key": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "content": "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-02T03:04:05+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": false,
+     "source_id": null,
+     "source_json": "{}"
+    }
+   ]
+  ],
+  [
+   "guess_candidates",
+   [
+    1
+   ],
+   [
+    {
+     "id": "$uuid0",
+     "name": "Saludo",
+     "owner_id": "20",
+     "nsfw": true,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid1",
+     "name": "Straße",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid2",
+     "name": "שָׁלוֹם",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid3",
+     "name": "á",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid4",
+     "name": "👩‍💻",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid5",
+     "name": "Μάϊος",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid6",
+     "name": "İẞ",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid7",
+     "name": "ﬃ",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid8",
+     "name": "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+     "owner_id": "10",
+     "nsfw": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "id": "$uuid12",
+     "name": "copia",
+     "owner_id": "55",
+     "nsfw": true,
+     "created": "2026-01-02T03:04:05+00:00"
+    }
+   ]
+  ],
+  [
+   "stats",
+   [
+    1
+   ],
+   {
+    "tags": 12,
+    "aliases": 2,
+    "uses": 2,
+    "authors": 3,
+    "imported": 0,
+    "locked": 0
+   }
+  ],
+  [
+   "export",
+   [
+    1
+   ],
+   "{\n  \"serverId\": \"1\",\n  \"timestamp\": 1767323045012,\n  \"tags\": [\n    {\n      \"id\": \"$uuid9\",\n      \"name\": \"alias\",\n      \"content\": \"\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": \"2026-01-02T03:04:05.012300+00:00\",\n      \"uses\": 1,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": true,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": {\n        \"id\": \"$uuid0\",\n        \"name\": \"Saludo\",\n        \"content\": \"\",\n        \"created\": \"2026-01-02T03:04:05+00:00\",\n        \"edited\": \"2026-01-02T03:04:05.012300+00:00\",\n        \"last_used\": \"2026-01-02T03:04:05.012300+00:00\",\n        \"uses\": 1,\n        \"server_id\": \"1\",\n        \"guild_id\": \"1\",\n        \"locked\": false,\n        \"nsfw\": true,\n        \"global\": false,\n        \"is_command\": false,\n        \"is_on_directory\": false,\n        \"user\": {\n          \"id\": \"20\"\n        },\n        \"reference_tag\": null\n      }\n    },\n    {\n      \"id\": \"$uuid3\",\n      \"name\": \"á\",\n      \"content\": \"¡Hola! 100% _ á\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid12\",\n      \"name\": \"copia\",\n      \"content\": \"¡Hola! 100% _  \\u001cHola\\u001d \",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": true,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"55\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid7\",\n      \"name\": \"ﬃ\",\n      \"content\": \"¡Hola! 100% _ ﬃ\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid6\",\n      \"name\": \"İẞ\",\n      \"content\": \"¡Hola! 100% _ İẞ\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid10\",\n      \"name\": \"otro\",\n      \"content\": \"\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": true,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": {\n        \"id\": \"$uuid0\",\n        \"name\": \"Saludo\",\n        \"content\": \"\",\n        \"created\": \"2026-01-02T03:04:05+00:00\",\n        \"edited\": \"2026-01-02T03:04:05.012300+00:00\",\n        \"last_used\": \"2026-01-02T03:04:05.012300+00:00\",\n        \"uses\": 1,\n        \"server_id\": \"1\",\n        \"guild_id\": \"1\",\n        \"locked\": false,\n        \"nsfw\": true,\n        \"global\": false,\n        \"is_command\": false,\n        \"is_on_directory\": false,\n        \"user\": {\n          \"id\": \"20\"\n        },\n        \"reference_tag\": null\n      }\n    },\n    {\n      \"id\": \"$uuid0\",\n      \"name\": \"Saludo\",\n      \"content\": \"¡Qué tal! 15\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": \"2026-01-02T03:04:05.012300+00:00\",\n      \"last_used\": \"2026-01-02T03:04:05.012300+00:00\",\n      \"uses\": 1,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": true,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"20\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid1\",\n      \"name\": \"Straße\",\n      \"content\": \"¡Hola! 100% _ Straße\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid5\",\n      \"name\": \"Μάϊος\",\n      \"content\": \"¡Hola! 100% _ Μάϊος\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid2\",\n      \"name\": \"שָׁלוֹם\",\n      \"content\": \"¡Hola! 100% _ שָׁלוֹם\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid4\",\n      \"name\": \"👩‍💻\",\n      \"content\": \"¡Hola! 100% _ 👩‍💻\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"$uuid8\",\n      \"name\": \"🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊\",\n      \"content\": \"¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊\",\n      \"created\": \"2026-01-02T03:04:05+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"1\",\n      \"guild_id\": \"1\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    }\n  ]\n}"
+  ],
+  [
+   "recent",
+   [
+    1,
+    10
+   ],
+   [
+    {
+     "name": "alias",
+     "name_key": "alias",
+     "alias_of": "$uuid0",
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "á",
+     "name_key": "á",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "copia",
+     "name_key": "copia",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "ﬃ",
+     "name_key": "ffi",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "İẞ",
+     "name_key": "i̇ss",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "otro",
+     "name_key": "otro",
+     "alias_of": "$uuid9",
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "Saludo",
+     "name_key": "saludo",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "Μάϊος",
+     "name_key": "μάϊοσ",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    },
+    {
+     "name": "שָׁלוֹם",
+     "name_key": "שָׁלוֹם",
+     "alias_of": null,
+     "imported": false,
+     "created": "2026-01-02T03:04:05+00:00"
+    }
+   ]
+  ],
+  [
+   "top",
+   [
+    1,
+    10
+   ],
+   [
+    {
+     "name": "alias",
+     "uses": 1
+    },
+    {
+     "name": "Saludo",
+     "uses": 1
+    }
+   ]
+  ],
+  [
+   "guess_top",
+   [
+    1,
+    10
+   ],
+   []
+  ],
+  [
+   "shuffle_names",
+   [
+    1,
+    true
+   ],
+   [
+    "Saludo",
+    "Straße",
+    "שָׁלוֹם",
+    "á",
+    "👩‍💻",
+    "Μάϊος",
+    "İẞ",
+    "ﬃ",
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "copia"
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    1,
+    1
+   ],
+   1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    1
+   ],
+   [
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    1,
+    1
+   ],
+   0
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    1
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    1,
+    -1
+   ],
+   -1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    1
+   ],
+   [
+    0,
+    1,
+    -1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    1,
+    0
+   ],
+   {
+    "error": "Un voto es +1 o -1."
+   }
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    1
+   ],
+   [
+    0,
+    1,
+    -1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    1,
+    1
+   ],
+   1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    1
+   ],
+   [
+    1,
+    0,
+    1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Straße",
+    1,
+    -1
+   ],
+   -1
+  ],
+  [
+   "vote_ranking",
+   [
+    1,
+    true,
+    true
+   ],
+   [
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false,
+     "nsfw": false,
+     "ups": 0,
+     "downs": 1,
+     "score": -1,
+     "note": "-1 (0⬆️ 1⬇️)"
+    },
+    {
+     "name": "Saludo",
+     "name_key": "saludo",
+     "alias_of": null,
+     "imported": false,
+     "nsfw": true,
+     "ups": 1,
+     "downs": 0,
+     "score": 1,
+     "note": "+1 (1⬆️ 0⬇️)"
+    }
+   ]
+  ],
+  [
+   "guess_record",
+   [
+    1,
+    10,
+    true
+   ],
+   null
+  ],
+  [
+   "shuffle_names",
+   [
+    1,
+    false
+   ],
+   [
+    "Straße",
+    "שָׁלוֹם",
+    "á",
+    "👩‍💻",
+    "Μάϊος",
+    "İẞ",
+    "ﬃ",
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊"
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    0,
+    1
+   ],
+   1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    0
+   ],
+   [
+    2,
+    0,
+    1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    0,
+    1
+   ],
+   0
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    0,
+    -1
+   ],
+   -1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    0
+   ],
+   [
+    1,
+    1,
+    -1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    0,
+    0
+   ],
+   {
+    "error": "Un voto es +1 o -1."
+   }
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    0
+   ],
+   [
+    1,
+    1,
+    -1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Saludo",
+    0,
+    1
+   ],
+   1
+  ],
+  [
+   "vote_summary",
+   [
+    "$id:Saludo",
+    0
+   ],
+   [
+    2,
+    0,
+    1
+   ]
+  ],
+  [
+   "vote",
+   [
+    1,
+    "$id:Straße",
+    0,
+    -1
+   ],
+   -1
+  ],
+  [
+   "vote_ranking",
+   [
+    1,
+    false,
+    false
+   ],
+   [
+    {
+     "name": "Straße",
+     "name_key": "strasse",
+     "alias_of": null,
+     "imported": false,
+     "nsfw": false,
+     "ups": 0,
+     "downs": 2,
+     "score": -2,
+     "note": "-2 (0⬆️ 2⬇️)"
+    }
+   ]
+  ],
+  [
+   "guess_record",
+   [
+    1,
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "guess_stats",
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   "guess_top",
+   [
+    1,
+    10
+   ],
+   [
+    {
+     "user_id": 10,
+     "correct": 1,
+     "total": 2
+    }
+   ]
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "x",
+    10,
+    "get",
+    "x",
+    null
+   ],
+   {
+    "error": "Ámbito de almacenamiento inválido."
+   }
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "__a",
+    "x"
+   ],
+   {
+    "error": "Clave persistente inválida; máximo 128 caracteres."
+   }
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "a",
+    null
+   ],
+   {
+    "error": "Una variable persistente admite hasta 16.384 caracteres."
+   }
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "other",
+    "x",
+    null
+   ],
+   {
+    "error": "Operación de almacenamiento inválida."
+   }
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "get",
+    "a",
+    null
+   ],
+   null
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "0",
+    "🙂"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "1",
+    "🙂"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "2",
+    "🙂"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "3",
+    "🙂"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "4",
+    "🙂"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "5",
+    "🙂"
+   ],
+   {
+    "error": "Máximo 5 variables persistentes por tag y ámbito."
+   }
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "set",
+    "1",
+    "nuevo"
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "variables",
+    "",
+    null
+   ],
+   "{\"0\": \"🙂\", \"1\": \"nuevo\", \"2\": \"🙂\", \"3\": \"🙂\", \"4\": \"🙂\"}"
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "delete",
+    "1",
+    null
+   ],
+   ""
+  ],
+  [
+   "variable",
+   [
+    "$id:Saludo",
+    "user",
+    10,
+    "get",
+    "2",
+    null
+   ],
+   "🙂"
+  ],
+  [
+   "undelete",
+   [
+    1,
+    "ausente",
+    10,
+    false
+   ],
+   {
+    "error": "No hay un tag eliminado llamado «ausente». La papelera guarda los últimos 50 durante 30 días."
+   }
+  ],
+  [
+   "remove",
+   [
+    1,
+    "otro",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "remove",
+   [
+    1,
+    "alias",
+    10,
+    false
+   ],
+   null
+  ],
+  [
+   "undelete",
+   [
+    1,
+    "otro",
+    10,
+    false
+   ],
+   {
+    "error": "Es un alias y su tag de destino ya no existe. Recupera primero ese tag."
+   }
+  ],
+  [
+   "undelete",
+   [
+    1,
+    "alias",
+    11,
+    false
+   ],
+   {
+    "error": "Solo su autor o alguien con «Gestionar servidor» puede recuperarlo."
+   }
+  ],
+  [
+   "undelete",
+   [
+    1,
+    "alias",
+    10,
+    false
+   ],
+   {
+    "id": "$uuid9",
+    "guild_id": 1,
+    "name": "alias",
+    "name_key": "alias",
+    "content": "",
+    "owner_id": "10",
+    "alias_of": "$uuid0",
+    "created": "2026-01-02T03:04:05+00:00",
+    "edited": null,
+    "last_used": "2026-01-02T03:04:05.012300+00:00",
+    "uses": 1,
+    "locked": false,
+    "nsfw": true,
+    "imported": false,
+    "source_id": null,
+    "source_json": "{}"
+   }
+  ],
+  [
+   "trash",
+   [
+    1,
+    25
+   ],
+   [
+    {
+     "name": "otro",
+     "name_key": "otro",
+     "owner_id": "10",
+     "deleted": "2026-01-02T03:04:05.012300+00:00",
+     "deleted_by": 10
+    }
+   ]
+  ],
+  [
+   "setting",
+   [
+    1,
+    "chat",
+    "on"
+   ],
+   "on"
+  ],
+  [
+   "set_setting",
+   [
+    1,
+    "chat",
+    "off"
+   ],
+   null
+  ],
+  [
+   "setting",
+   [
+    1,
+    "chat",
+    "on"
+   ],
+   "off"
+  ],
+  [
+   "state",
+   [
+    "foo",
+    "bar"
+   ],
+   "bar"
+  ],
+  [
+   "set_state",
+   [
+    "foo",
+    "valor"
+   ],
+   null
+  ],
+  [
+   "state",
+   [
+    "foo",
+    "bar"
+   ],
+   "valor"
+  ],
+  [
+   "chat_summary",
+   [
+    1,
+    7
+   ],
+   {
+    "requests": 0,
+    "searches": 0,
+    "tokens": 0,
+    "cost": 0.0,
+    "users": 0
+   }
+  ],
+  [
+   "agent_today",
+   [
+    1,
+    10
+   ],
+   {
+    "runs": 0,
+    "cost": 0.0,
+    "guild_runs": 0,
+    "guild_cost": 0.0
+   }
+  ],
+  [
+   "image_today",
+   [
+    1,
+    10
+   ],
+   {
+    "images": 0,
+    "describes": 0,
+    "cost": 0.0,
+    "guild_images": 0,
+    "guild_cost": 0.0
+   }
+  ],
+  [
+   "chat_today",
+   [
+    1,
+    10
+   ],
+   {
+    "requests": 0,
+    "searches": 0,
+    "tokens": 0,
+    "cost": 0.0
+   }
+  ],
+  [
+   "chat_record",
+   [
+    1,
+    10,
+    2,
+    500,
+    0.25,
+    1
+   ],
+   null
+  ],
+  [
+   "image_record",
+   [
+    1,
+    10,
+    1,
+    2,
+    0.125
+   ],
+   null
+  ],
+  [
+   "agent_record",
+   [
+    1,
+    10,
+    2,
+    0.5
+   ],
+   null
+  ],
+  [
+   "agent_today",
+   [
+    1,
+    11
+   ],
+   {
+    "runs": 0,
+    "cost": 0.0,
+    "guild_runs": 2,
+    "guild_cost": 0.5
+   }
+  ],
+  [
+   "image_today",
+   [
+    1,
+    11
+   ],
+   {
+    "images": 0,
+    "describes": 0,
+    "cost": 0.0,
+    "guild_images": 1,
+    "guild_cost": 0.125
+   }
+  ],
+  [
+   "chat_today",
+   [
+    1,
+    11
+   ],
+   {
+    "requests": 0,
+    "searches": 0,
+    "tokens": 0,
+    "cost": 0.0
+   }
+  ],
+  [
+   "chat_record",
+   [
+    1,
+    11,
+    2,
+    500,
+    0.25,
+    1
+   ],
+   null
+  ],
+  [
+   "image_record",
+   [
+    1,
+    11,
+    1,
+    2,
+    0.125
+   ],
+   null
+  ],
+  [
+   "agent_record",
+   [
+    1,
+    11,
+    2,
+    0.5
+   ],
+   null
+  ],
+  [
+   "agent_today",
+   [
+    1,
+    10
+   ],
+   {
+    "runs": 2,
+    "cost": 0.5,
+    "guild_runs": 4,
+    "guild_cost": 1.0
+   }
+  ],
+  [
+   "image_today",
+   [
+    1,
+    10
+   ],
+   {
+    "images": 1,
+    "describes": 2,
+    "cost": 0.125,
+    "guild_images": 2,
+    "guild_cost": 0.25
+   }
+  ],
+  [
+   "chat_today",
+   [
+    1,
+    10
+   ],
+   {
+    "requests": 1,
+    "searches": 2,
+    "tokens": 500,
+    "cost": 0.25
+   }
+  ],
+  [
+   "chat_record",
+   [
+    1,
+    10,
+    2,
+    500,
+    0.25,
+    1
+   ],
+   null
+  ],
+  [
+   "image_record",
+   [
+    1,
+    10,
+    1,
+    2,
+    0.125
+   ],
+   null
+  ],
+  [
+   "agent_record",
+   [
+    1,
+    10,
+    2,
+    0.5
+   ],
+   null
+  ],
+  [
+   "image_record",
+   [
+    1,
+    10,
+    -5,
+    -5,
+    -2.0
+   ],
+   null
+  ],
+  [
+   "agent_record",
+   [
+    1,
+    10,
+    -10,
+    -2.0
+   ],
+   null
+  ],
+  [
+   "chat_summary",
+   [
+    1,
+    7
+   ],
+   {
+    "requests": 3,
+    "searches": 6,
+    "tokens": 1500,
+    "cost": 0.75,
+    "users": 2
+   }
+  ],
+  [
+   "chat_cost_today",
+   [
+    1
+   ],
+   0.75
+  ],
+  [
+   "agent_session",
+   [
+    1,
+    10
+   ],
+   null
+  ],
+  [
+   "agent_session_set",
+   [
+    1,
+    10,
+    "sess"
+   ],
+   null
+  ],
+  [
+   "agent_session_touch",
+   [
+    1,
+    10,
+    0.75
+   ],
+   null
+  ],
+  [
+   "agent_session",
+   [
+    1,
+    10
+   ],
+   {
+    "session_id": "sess",
+    "created": "2026-01-02T03:04:05.012300+00:00",
+    "last_used": "2026-01-02T03:04:05.012300+00:00",
+    "cost": 0.75
+   }
+  ],
+  [
+   "agent_session_touch",
+   [
+    1,
+    10,
+    0.25
+   ],
+   null
+  ],
+  [
+   "agent_session",
+   [
+    1,
+    10
+   ],
+   {
+    "session_id": "sess",
+    "created": "2026-01-02T03:04:05.012300+00:00",
+    "last_used": "2026-01-02T03:04:05.012300+00:00",
+    "cost": 0.75
+   }
+  ],
+  [
+   "agent_session_clear",
+   [
+    1,
+    10
+   ],
+   "sess"
+  ],
+  [
+   "agent_session_clear",
+   [
+    1,
+    10
+   ],
+   null
+  ],
+  [
+   "agent_session_set",
+   [
+    1,
+    10,
+    "persistente"
+   ],
+   null
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 0",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 0",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 1",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 1",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 2",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 2",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 3",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 3",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 4",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 4",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 5",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 5",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 6",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 6",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 7",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 7",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 8",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 8",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 9",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 9",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 10",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 10",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 11",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 11",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 12",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 12",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 13",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 13",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 14",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 14",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 15",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 15",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 16",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 16",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 17",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 17",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 18",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 18",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 19",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 19",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 20",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 20",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 21",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 21",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 22",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 22",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    10,
+    "pregunta 23",
+    "respuesta",
+    20
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "le gusta 23",
+    12
+   ],
+   true
+  ],
+  [
+   "memory_recent",
+   [
+    1,
+    10,
+    3
+   ],
+   [
+    {
+     "created": "2026-01-02T03:04:05.012300+00:00",
+     "question": "pregunta 21",
+     "answer": "respuesta"
+    },
+    {
+     "created": "2026-01-02T03:04:05.012300+00:00",
+     "question": "pregunta 22",
+     "answer": "respuesta"
+    },
+    {
+     "created": "2026-01-02T03:04:05.012300+00:00",
+     "question": "pregunta 23",
+     "answer": "respuesta"
+    }
+   ]
+  ],
+  [
+   "facts",
+   [
+    1,
+    10
+   ],
+   [
+    "le gusta 12",
+    "le gusta 13",
+    "le gusta 14",
+    "le gusta 15",
+    "le gusta 16",
+    "le gusta 17",
+    "le gusta 18",
+    "le gusta 19",
+    "le gusta 20",
+    "le gusta 21",
+    "le gusta 22",
+    "le gusta 23"
+   ]
+  ],
+  [
+   "fact_remove",
+   [
+    1,
+    10,
+    "le gusta 20"
+   ],
+   true
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    10,
+    "LE GUSTA 23",
+    25
+   ],
+   false
+  ],
+  [
+   "exchanges_clear",
+   [
+    1,
+    10
+   ],
+   null
+  ],
+  [
+   "memory_clear",
+   [
+    1,
+    10
+   ],
+   [
+    0,
+    11
+   ]
+  ],
+  [
+   "memory_add",
+   [
+    1,
+    11,
+    "¿hola?",
+    "hola",
+    5
+   ],
+   null
+  ],
+  [
+   "fact_add",
+   [
+    1,
+    11,
+    "mañana",
+    25
+   ],
+   true
+  ],
+  [
+   "agent_message_add",
+   [
+    123,
+    1,
+    10,
+    14
+   ],
+   null
+  ],
+  [
+   "chat_message_add",
+   [
+    123,
+    "otra respuesta",
+    14
+   ],
+   null
+  ],
+  [
+   "agent_message",
+   [
+    123
+   ],
+   {
+    "guild_id": 1,
+    "user_id": 10
+   }
+  ],
+  [
+   "chat_message",
+   [
+    123
+   ],
+   "otra respuesta"
+  ],
+  [
+   "clock",
+   [
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   null
+  ],
+  [
+   "agent_message_add",
+   [
+    18446744073709551615,
+    1,
+    10,
+    14
+   ],
+   null
+  ],
+  [
+   "chat_message_add",
+   [
+    18446744073709551615,
+    "otra respuesta",
+    14
+   ],
+   null
+  ],
+  [
+   "agent_message",
+   [
+    18446744073709551615
+   ],
+   {
+    "guild_id": 1,
+    "user_id": 10
+   }
+  ],
+  [
+   "chat_message",
+   [
+    18446744073709551615
+   ],
+   "otra respuesta"
+  ],
+  [
+   "agent_message",
+   [
+    123
+   ],
+   null
+  ],
+  [
+   "chat_message",
+   [
+    123
+   ],
+   null
+  ],
+  [
+   "chat_today",
+   [
+    1,
+    10
+   ],
+   {
+    "requests": 0,
+    "searches": 0,
+    "tokens": 0,
+    "cost": 0.0
+   }
+  ],
+  [
+   "image_today",
+   [
+    1,
+    10
+   ],
+   {
+    "images": 0,
+    "describes": 0,
+    "cost": 0.0,
+    "guild_images": 0,
+    "guild_cost": 0.0
+   }
+  ],
+  [
+   "agent_today",
+   [
+    1,
+    10
+   ],
+   {
+    "runs": 0,
+    "cost": 0.0,
+    "guild_runs": 0,
+    "guild_cost": 0.0
+   }
+  ],
+  [
+   "tegc",
+   [
+    1,
+    10
+   ],
+   {
+    "guild_id": 1,
+    "user_id": 10,
+    "balance": 0,
+    "earned": 0,
+    "streak": 0,
+    "best": 0,
+    "last_day": null,
+    "freezes": 0,
+    "shields": 0,
+    "title": "",
+    "boost_until": 0.0
+   }
+  ],
+  [
+   "ai_ban",
+   [
+    10,
+    1,
+    "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈"
+   ],
+   true
+  ],
+  [
+   "ai_banned",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "bot_admin_add",
+   [
+    10,
+    1
+   ],
+   true
+  ],
+  [
+   "bot_admin",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "uwu_lock",
+   [
+    1,
+    10,
+    1,
+    null,
+    "mock",
+    true
+   ],
+   true
+  ],
+  [
+   "uwu_locks",
+   [
+    1
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 10,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    }
+   ]
+  ],
+  [
+   "ai_ban",
+   [
+    11,
+    1,
+    "spam"
+   ],
+   true
+  ],
+  [
+   "ai_banned",
+   [
+    11
+   ],
+   true
+  ],
+  [
+   "bot_admin_add",
+   [
+    11,
+    1
+   ],
+   true
+  ],
+  [
+   "bot_admin",
+   [
+    11
+   ],
+   true
+  ],
+  [
+   "uwu_lock",
+   [
+    1,
+    11,
+    1,
+    null,
+    "mock",
+    true
+   ],
+   true
+  ],
+  [
+   "uwu_locks",
+   [
+    1
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 10,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    },
+    {
+     "guild_id": 1,
+     "user_id": 11,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    }
+   ]
+  ],
+  [
+   "ai_ban",
+   [
+    10,
+    1,
+    "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈"
+   ],
+   false
+  ],
+  [
+   "ai_banned",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "bot_admin_add",
+   [
+    10,
+    1
+   ],
+   false
+  ],
+  [
+   "bot_admin",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "uwu_lock",
+   [
+    1,
+    10,
+    1,
+    null,
+    "mock",
+    true
+   ],
+   false
+  ],
+  [
+   "uwu_locks",
+   [
+    1
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 10,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    },
+    {
+     "guild_id": 1,
+     "user_id": 11,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    }
+   ]
+  ],
+  [
+   "ai_bans",
+   [],
+   [
+    {
+     "user_id": 10,
+     "banned_by": 1,
+     "reason": "🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈🐈",
+     "created": "2026-01-20T03:04:05.000001+00:00"
+    },
+    {
+     "user_id": 11,
+     "banned_by": 1,
+     "reason": "spam",
+     "created": "2026-01-20T03:04:05.000001+00:00"
+    }
+   ]
+  ],
+  [
+   "bot_admins",
+   [],
+   [
+    {
+     "user_id": 10,
+     "added_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00"
+    },
+    {
+     "user_id": 11,
+     "added_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00"
+    }
+   ]
+  ],
+  [
+   "ai_unban",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "bot_admin_remove",
+   [
+    10
+   ],
+   true
+  ],
+  [
+   "uwu_unlock",
+   [
+    1,
+    10
+   ],
+   true
+  ],
+  [
+   "uwu_locks",
+   [
+    null
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 11,
+     "locked_by": 1,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "expires": null,
+     "mode": "mock",
+     "bought": true
+    }
+   ]
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   1
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   2
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   3
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   4
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    5,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   5
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   6
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    7,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   7
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    8,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   8
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    9,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   9
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    10,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   10
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    11,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   11
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    12,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   12
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    13,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   13
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    14,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   14
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    15,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   15
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    16,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   16
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    17,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   17
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    18,
+    2
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   18
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    19,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   19
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    20,
+    1
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   20
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    21,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   21
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    22,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   22
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    23,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   23
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   24
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   25
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   26
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    27,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   27
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    0,
+    20
+   ],
+   [
+    28,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   28
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    1,
+    20
+   ],
+   [
+    29,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   29
+  ],
+  [
+   "tegc_message",
+   [
+    1,
+    10,
+    "2026-01-20",
+    2,
+    20
+   ],
+   [
+    30,
+    0
+   ]
+  ],
+  [
+   "tegc_today",
+   [
+    1,
+    10,
+    "2026-01-20"
+   ],
+   30
+  ],
+  [
+   "tegc_adjust",
+   [
+    1,
+    10,
+    -200,
+    "ajuste"
+   ],
+   [
+    0,
+    -19
+   ]
+  ],
+  [
+   "tegc_add",
+   [
+    1,
+    10,
+    200,
+    "ingreso"
+   ],
+   200
+  ],
+  [
+   "tegc_spend",
+   [
+    1,
+    10,
+    12,
+    "tienda"
+   ],
+   true
+  ],
+  [
+   "tegc_transfer",
+   [
+    1,
+    10,
+    11,
+    0
+   ],
+   false
+  ],
+  [
+   "tegc_transfer",
+   [
+    1,
+    10,
+    11,
+    -1
+   ],
+   false
+  ],
+  [
+   "tegc_transfer",
+   [
+    1,
+    10,
+    11,
+    80
+   ],
+   true
+  ],
+  [
+   "tegc_transfer",
+   [
+    1,
+    10,
+    11,
+    300
+   ],
+   false
+  ],
+  [
+   "tegc_set",
+   [
+    1,
+    10,
+    {
+     "title": "Rey",
+     "freezes": 2,
+     "last_day": "2026-01-20",
+     "boost_until": 3.5
+    }
+   ],
+   null
+  ],
+  [
+   "tegc_set",
+   [
+    1,
+    10,
+    {
+     "hack": 1
+    }
+   ],
+   {
+    "error": "Campos desconocidos: {'hack'}"
+   }
+  ],
+  [
+   "transaction",
+   [
+    true
+   ],
+   {
+    "error": "cancelado"
+   }
+  ],
+  [
+   "tegc_all",
+   [
+    1
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 10,
+     "balance": 108,
+     "earned": 219,
+     "streak": 0,
+     "best": 0,
+     "last_day": "2026-01-20",
+     "freezes": 2,
+     "shields": 0,
+     "title": "Rey",
+     "boost_until": 3.5
+    },
+    {
+     "guild_id": 1,
+     "user_id": 11,
+     "balance": 80,
+     "earned": 0,
+     "streak": 0,
+     "best": 0,
+     "last_day": null,
+     "freezes": 0,
+     "shields": 0,
+     "title": "",
+     "boost_until": 0.0
+    }
+   ]
+  ],
+  [
+   "transaction",
+   [
+    false
+   ],
+   null
+  ],
+  [
+   "tegc_all",
+   [
+    1
+   ],
+   [
+    {
+     "guild_id": 1,
+     "user_id": 10,
+     "balance": 110,
+     "earned": 222,
+     "streak": 0,
+     "best": 0,
+     "last_day": "2026-01-20",
+     "freezes": 2,
+     "shields": 0,
+     "title": "Rey",
+     "boost_until": 3.5
+    },
+    {
+     "guild_id": 1,
+     "user_id": 11,
+     "balance": 80,
+     "earned": 0,
+     "streak": 0,
+     "best": 0,
+     "last_day": null,
+     "freezes": 0,
+     "shields": 0,
+     "title": "",
+     "boost_until": 0.0
+    }
+   ]
+  ],
+  [
+   "tegc",
+   [
+    1,
+    10
+   ],
+   {
+    "guild_id": 1,
+    "user_id": 10,
+    "balance": 110,
+    "earned": 222,
+    "streak": 0,
+    "best": 0,
+    "last_day": "2026-01-20",
+    "freezes": 2,
+    "shields": 0,
+    "title": "Rey",
+    "boost_until": 3.5
+   }
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1791590400000,\n  \"tags\": [\n    {\n      \"id\": \"100000000000000001\",\n      \"name\": \"test-attach\",\n      \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000002\",\n      \"name\": \"test-spoiler\",\n      \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000003\",\n      \"name\": \"test-filetext\",\n      \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\"\n    },\n    {\n      \"id\": \"100000000000000004\",\n      \"name\": \"test-replace\",\n      \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\"\n    },\n    {\n      \"id\": \"100000000000000005\",\n      \"name\": \"test-foreach\",\n      \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\"\n    },\n    {\n      \"id\": \"100000000000000006\",\n      \"name\": \"test-json\",\n      \"content\": \"{traversejson:name|{json.user}}\"\n    },\n    {\n      \"id\": \"100000000000000007\",\n      \"name\": \"test-counter\",\n      \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\"\n    }\n  ]\n}\n",
+    50,
+    11,
+    false
+   ],
+   {
+    "created": 7,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 7 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1791590400000,\n  \"tags\": [\n    {\n      \"id\": \"100000000000000001\",\n      \"name\": \"test-attach\",\n      \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000002\",\n      \"name\": \"test-spoiler\",\n      \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000003\",\n      \"name\": \"test-filetext\",\n      \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\"\n    },\n    {\n      \"id\": \"100000000000000004\",\n      \"name\": \"test-replace\",\n      \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\"\n    },\n    {\n      \"id\": \"100000000000000005\",\n      \"name\": \"test-foreach\",\n      \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\"\n    },\n    {\n      \"id\": \"100000000000000006\",\n      \"name\": \"test-json\",\n      \"content\": \"{traversejson:name|{json.user}}\"\n    },\n    {\n      \"id\": \"100000000000000007\",\n      \"name\": \"test-counter\",\n      \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\"\n    }\n  ]\n}\n",
+    50,
+    11,
+    false
+   ],
+   {
+    "created": 0,
+    "updated": 0,
+    "skipped": 7,
+    "warnings": [
+     "«test-attach»: ya existe; se conservó el tag actual.",
+     "«test-spoiler»: ya existe; se conservó el tag actual.",
+     "«test-filetext»: ya existe; se conservó el tag actual.",
+     "«test-replace»: ya existe; se conservó el tag actual.",
+     "«test-foreach»: ya existe; se conservó el tag actual.",
+     "«test-json»: ya existe; se conservó el tag actual.",
+     "«test-counter»: ya existe; se conservó el tag actual."
+    ],
+    "summary": "Importación terminada: 0 creados, 0 actualizados y 7 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1791590400000,\n  \"tags\": [\n    {\n      \"id\": \"100000000000000001\",\n      \"name\": \"test-attach\",\n      \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000002\",\n      \"name\": \"test-spoiler\",\n      \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\"\n    },\n    {\n      \"id\": \"100000000000000003\",\n      \"name\": \"test-filetext\",\n      \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\"\n    },\n    {\n      \"id\": \"100000000000000004\",\n      \"name\": \"test-replace\",\n      \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\"\n    },\n    {\n      \"id\": \"100000000000000005\",\n      \"name\": \"test-foreach\",\n      \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\"\n    },\n    {\n      \"id\": \"100000000000000006\",\n      \"name\": \"test-json\",\n      \"content\": \"{traversejson:name|{json.user}}\"\n    },\n    {\n      \"id\": \"100000000000000007\",\n      \"name\": \"test-counter\",\n      \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\"\n    }\n  ]\n}\n",
+    50,
+    11,
+    true
+   ],
+   {
+    "created": 0,
+    "updated": 7,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 0 creados, 7 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "all",
+   [
+    50
+   ],
+   [
+    {
+     "id": "$uuid13",
+     "guild_id": 50,
+     "name": "test-attach",
+     "name_key": "test-attach",
+     "content": "{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000001",
+     "source_json": "{\"id\": \"100000000000000001\", \"name\": \"test-attach\", \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\"}"
+    },
+    {
+     "id": "$uuid19",
+     "guild_id": 50,
+     "name": "test-counter",
+     "name_key": "test-counter",
+     "content": "{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000007",
+     "source_json": "{\"id\": \"100000000000000007\", \"name\": \"test-counter\", \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\"}"
+    },
+    {
+     "id": "$uuid15",
+     "guild_id": 50,
+     "name": "test-filetext",
+     "name_key": "test-filetext",
+     "content": "{attachtext:Hola {user}}{setfilename:1|saludo|txt}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000003",
+     "source_json": "{\"id\": \"100000000000000003\", \"name\": \"test-filetext\", \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\"}"
+    },
+    {
+     "id": "$uuid17",
+     "guild_id": 50,
+     "name": "test-foreach",
+     "name_key": "test-foreach",
+     "content": "{foreach:[\"uno\",\"dos\",\"tres\"]|{get:idx}: {get:valuex}{newline}}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000005",
+     "source_json": "{\"id\": \"100000000000000005\", \"name\": \"test-foreach\", \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\"}"
+    },
+    {
+     "id": "$uuid18",
+     "guild_id": 50,
+     "name": "test-json",
+     "name_key": "test-json",
+     "content": "{traversejson:name|{json.user}}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000006",
+     "source_json": "{\"id\": \"100000000000000006\", \"name\": \"test-json\", \"content\": \"{traversejson:name|{json.user}}\"}"
+    },
+    {
+     "id": "$uuid16",
+     "guild_id": 50,
+     "name": "test-replace",
+     "name_key": "test-replace",
+     "content": "{replace:(cake\\|josh)|tom|Cake fue con josh}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000004",
+     "source_json": "{\"id\": \"100000000000000004\", \"name\": \"test-replace\", \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\"}"
+    },
+    {
+     "id": "$uuid14",
+     "guild_id": 50,
+     "name": "test-spoiler",
+     "name_key": "test-spoiler",
+     "content": "{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}",
+     "owner_id": "11",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "100000000000000002",
+     "source_json": "{\"id\": \"100000000000000002\", \"name\": \"test-spoiler\", \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\"}"
+    }
+   ]
+  ],
+  [
+   "export",
+   [
+    50
+   ],
+   "{\n  \"serverId\": \"50\",\n  \"timestamp\": 1768878245000,\n  \"tags\": [\n    {\n      \"id\": \"100000000000000001\",\n      \"name\": \"test-attach\",\n      \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000007\",\n      \"name\": \"test-counter\",\n      \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000003\",\n      \"name\": \"test-filetext\",\n      \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000005\",\n      \"name\": \"test-foreach\",\n      \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000006\",\n      \"name\": \"test-json\",\n      \"content\": \"{traversejson:name|{json.user}}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000004\",\n      \"name\": \"test-replace\",\n      \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    },\n    {\n      \"id\": \"100000000000000002\",\n      \"name\": \"test-spoiler\",\n      \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"50\",\n      \"guild_id\": \"50\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"11\"\n      },\n      \"reference_tag\": null\n    }\n  ]\n}"
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1700000000000,\n  \"tags\": [\n    {\n      \"id\": \"234567890123456789\",\n      \"name\": \"hola\",\n      \"content\": \"\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 0,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"reference_tag\": {\n        \"id\": \"123456789012345678\",\n        \"name\": \"saludo\",\n        \"content\": \"\",\n        \"server_id\": \"100000000000000000\"\n      }\n    },\n    {\n      \"id\": \"123456789012345678\",\n      \"name\": \"saludo\",\n      \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 5,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"server_id\": \"100000000000000000\",\n      \"guild_id\": \"100000000000000000\",\n      \"reference_tag\": null\n    }\n  ]\n}\n",
+    51,
+    11,
+    false
+   ],
+   {
+    "created": 2,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 2 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1700000000000,\n  \"tags\": [\n    {\n      \"id\": \"234567890123456789\",\n      \"name\": \"hola\",\n      \"content\": \"\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 0,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"reference_tag\": {\n        \"id\": \"123456789012345678\",\n        \"name\": \"saludo\",\n        \"content\": \"\",\n        \"server_id\": \"100000000000000000\"\n      }\n    },\n    {\n      \"id\": \"123456789012345678\",\n      \"name\": \"saludo\",\n      \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 5,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"server_id\": \"100000000000000000\",\n      \"guild_id\": \"100000000000000000\",\n      \"reference_tag\": null\n    }\n  ]\n}\n",
+    51,
+    11,
+    false
+   ],
+   {
+    "created": 0,
+    "updated": 0,
+    "skipped": 2,
+    "warnings": [
+     "«hola»: ya existe; se conservó el tag actual.",
+     "«saludo»: ya existe; se conservó el tag actual."
+    ],
+    "summary": "Importación terminada: 0 creados, 0 actualizados y 2 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\n  \"serverId\": \"100000000000000000\",\n  \"timestamp\": 1700000000000,\n  \"tags\": [\n    {\n      \"id\": \"234567890123456789\",\n      \"name\": \"hola\",\n      \"content\": \"\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 0,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"reference_tag\": {\n        \"id\": \"123456789012345678\",\n        \"name\": \"saludo\",\n        \"content\": \"\",\n        \"server_id\": \"100000000000000000\"\n      }\n    },\n    {\n      \"id\": \"123456789012345678\",\n      \"name\": \"saludo\",\n      \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"},\n      \"uses\": 5,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"server_id\": \"100000000000000000\",\n      \"guild_id\": \"100000000000000000\",\n      \"reference_tag\": null\n    }\n  ]\n}\n",
+    51,
+    11,
+    true
+   ],
+   {
+    "created": 0,
+    "updated": 2,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 0 creados, 2 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "all",
+   [
+    51
+   ],
+   [
+    {
+     "id": "$uuid20",
+     "guild_id": 51,
+     "name": "hola",
+     "name_key": "hola",
+     "content": "",
+     "owner_id": "345678901234567890",
+     "alias_of": "$uuid21",
+     "created": "2023-11-14T22:13:20Z",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "234567890123456789",
+     "source_json": "{\"id\": \"234567890123456789\", \"name\": \"hola\", \"content\": \"\", \"created\": \"2023-11-14T22:13:20Z\", \"edited\": null, \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"}, \"uses\": 0, \"locked\": false, \"nsfw\": false, \"reference_tag\": {\"id\": \"123456789012345678\", \"name\": \"saludo\", \"content\": \"\", \"server_id\": \"100000000000000000\"}}"
+    },
+    {
+     "id": "$uuid21",
+     "guild_id": 51,
+     "name": "saludo",
+     "name_key": "saludo",
+     "content": "Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}",
+     "owner_id": "345678901234567890",
+     "alias_of": null,
+     "created": "2023-11-14T22:13:20Z",
+     "edited": null,
+     "last_used": null,
+     "uses": 5,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "123456789012345678",
+     "source_json": "{\"id\": \"123456789012345678\", \"name\": \"saludo\", \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\", \"created\": \"2023-11-14T22:13:20Z\", \"edited\": null, \"last_used\": null, \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"}, \"uses\": 5, \"locked\": false, \"nsfw\": false, \"global\": false, \"is_command\": false, \"is_on_directory\": false, \"server_id\": \"100000000000000000\", \"guild_id\": \"100000000000000000\", \"reference_tag\": null}"
+    }
+   ]
+  ],
+  [
+   "export",
+   [
+    51
+   ],
+   "{\n  \"serverId\": \"51\",\n  \"timestamp\": 1768878245000,\n  \"tags\": [\n    {\n      \"id\": \"234567890123456789\",\n      \"name\": \"hola\",\n      \"content\": \"\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"user\": {\n        \"id\": \"345678901234567890\",\n        \"username\": \"autor\"\n      },\n      \"uses\": 0,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"reference_tag\": {\n        \"id\": \"123456789012345678\",\n        \"name\": \"saludo\",\n        \"content\": \"\",\n        \"created\": \"2023-11-14T22:13:20Z\",\n        \"edited\": null,\n        \"last_used\": null,\n        \"user\": {\n          \"id\": \"345678901234567890\",\n          \"username\": \"autor\"\n        },\n        \"uses\": 5,\n        \"locked\": false,\n        \"nsfw\": false,\n        \"global\": false,\n        \"is_command\": false,\n        \"is_on_directory\": false,\n        \"server_id\": \"51\",\n        \"guild_id\": \"51\",\n        \"reference_tag\": null\n      },\n      \"last_used\": null,\n      \"server_id\": \"51\",\n      \"guild_id\": \"51\",\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false\n    },\n    {\n      \"id\": \"123456789012345678\",\n      \"name\": \"saludo\",\n      \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\",\n      \"created\": \"2023-11-14T22:13:20Z\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"user\": {\n        \"id\": \"345678901234567890\",\n        \"username\": \"autor\"\n      },\n      \"uses\": 5,\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"server_id\": \"51\",\n      \"guild_id\": \"51\",\n      \"reference_tag\": null\n    }\n  ]\n}"
+  ],
+  [
+   "get_id",
+   [
+    51,
+    "123456789012345678"
+   ],
+   {
+    "id": "$uuid21",
+    "guild_id": 51,
+    "name": "saludo",
+    "name_key": "saludo",
+    "content": "Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}",
+    "owner_id": "345678901234567890",
+    "alias_of": null,
+    "created": "2023-11-14T22:13:20Z",
+    "edited": null,
+    "last_used": null,
+    "uses": 5,
+    "locked": false,
+    "nsfw": false,
+    "imported": true,
+    "source_id": "123456789012345678",
+    "source_json": "{\"id\": \"123456789012345678\", \"name\": \"saludo\", \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\", \"created\": \"2023-11-14T22:13:20Z\", \"edited\": null, \"last_used\": null, \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"}, \"uses\": 5, \"locked\": false, \"nsfw\": false, \"global\": false, \"is_command\": false, \"is_on_directory\": false, \"server_id\": \"100000000000000000\", \"guild_id\": \"100000000000000000\", \"reference_tag\": null}"
+   }
+  ],
+  [
+   "import",
+   [
+    "invalid",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Archivo JSON inválido. Usa el archivo de .tag export de NotSoBot."
+   }
+  ],
+  [
+   "import",
+   [
+    "null",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Se requiere una exportación con nombre y contenido; una lista de nombres de .tag list no contiene los tags completos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[1]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Se requiere una exportación con nombre y contenido; una lista de nombres de .tag list no contiene los tags completos."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\"a\":3}",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "El JSON debe contener una lista «tags» o un mapa nombre → texto."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\"a\":\"\\ud800\"}",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Texto Unicode inválido. Se revirtió toda la importación."
+   }
+  ],
+  [
+   "import",
+   [
+    "{\"👍\":\"👍\"}",
+    99,
+    10,
+    false
+   ],
+   {
+    "created": 1,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 1 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": null, \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: El nombre debe tener entre 1 y 64 caracteres. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"\", \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: El nombre debe tener entre 1 y 64 caracteres. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\\nb\", \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: El nombre no puede contener saltos de línea ni caracteres de control. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": false, \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: El contenido debe ser texto de hasta 100,000 caracteres. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": true}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: Los IDs deben ser cadenas o números enteros. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": \"\"}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: ID vacío o demasiado largo. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"user\": 0}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: El autor «user» debe ser un objeto. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"user\": {\"id\": []}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: Los IDs deben ser cadenas o números enteros. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"reference_tag\": []}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: reference_tag debe ser un objeto o null. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"locked\": \"on\"}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «locked» debe ser true o false. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"nsfw\": 0}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «nsfw» debe ser true o false. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"created\": 0}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «created» debe ser una cadena o null. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"edited\": false}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «edited» debe ser una cadena o null. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"last_used\": []}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «last_used» debe ser una cadena o null. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"uses\": true}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «uses» debe ser un entero no negativo. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"uses\": 9223372036854775808}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «uses» debe ser un entero no negativo. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"uses\": -1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: «uses» debe ser un entero no negativo. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1}, {\"name\": \"a\", \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 2: Nombre duplicado en el archivo: «a». No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1}, {\"name\": \"b\", \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 2: ID duplicado en el archivo: 1. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"b\"}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: Falta el contenido del tag. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"b\", \"reference_tag\": {\"id\": false}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Los IDs deben ser cadenas o números enteros."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"b\", \"reference_tag\": {\"content\": \"x\", \"nsfw\": 1}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "«reference_tag.nsfw» debe ser true o false. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"x\", \"reference_tag\": {\"name\": \"y\"}}, {\"name\": \"y\", \"reference_tag\": {\"name\": \"x\"}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Los alias forman un ciclo o una cadena demasiado larga. Se revirtió toda la importación."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"hijo\", \"reference_tag\": {\"name\": \"a\"}}, {\"name\": \"a\", \"reference_tag\": {\"id\": \"ausente\"}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "created": 0,
+    "updated": 0,
+    "skipped": 2,
+    "warnings": [
+     "«a»: falta el destino del alias. Exporta también el tag original.",
+     "«hijo»: su alias de destino no pudo importarse."
+    ],
+    "summary": "Importación terminada: 0 creados, 0 actualizados y 2 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"ext\", \"reference_tag\": {\"content\": \"externo\", \"nsfw\": true}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "created": 1,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [
+     "«ext»: alias externo convertido en tag con su contenido exportado."
+    ],
+    "summary": "Importación terminada: 1 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"user\": {\"id\": \"autor antiguo\"}, \"extra\": [1.0, 1e-08, \"☀️\"]}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "created": 1,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 1 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"otro\", \"content\": \"b\", \"id\": 1}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "error": "Tag 1: Ese ID ya pertenece a otro nombre en el servidor; renombra el tag existente antes de volver a importarlo. No se importó ningún tag."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"alias\", \"reference_tag\": {\"name\": \" A \"}}]",
+    99,
+    10,
+    false
+   ],
+   {
+    "created": 1,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 1 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"ra\\u00edz\", \"content\": \"destino\"}, {\"name\": \"paso0\", \"reference_tag\": {\"name\": \"ra\\u00edz\"}}, {\"name\": \"paso1\", \"reference_tag\": {\"name\": \"paso0\"}}, {\"name\": \"paso2\", \"reference_tag\": {\"name\": \"paso1\"}}, {\"name\": \"paso3\", \"reference_tag\": {\"name\": \"paso2\"}}, {\"name\": \"paso4\", \"reference_tag\": {\"name\": \"paso3\"}}, {\"name\": \"paso5\", \"reference_tag\": {\"name\": \"paso4\"}}, {\"name\": \"paso6\", \"reference_tag\": {\"name\": \"paso5\"}}, {\"name\": \"paso7\", \"reference_tag\": {\"name\": \"paso6\"}}, {\"name\": \"paso8\", \"reference_tag\": {\"name\": \"paso7\"}}, {\"name\": \"paso9\", \"reference_tag\": {\"name\": \"paso8\"}}, {\"name\": \"paso10\", \"reference_tag\": {\"name\": \"paso9\"}}, {\"name\": \"paso11\", \"reference_tag\": {\"name\": \"paso10\"}}, {\"name\": \"paso12\", \"reference_tag\": {\"name\": \"paso11\"}}, {\"name\": \"paso13\", \"reference_tag\": {\"name\": \"paso12\"}}, {\"name\": \"paso14\", \"reference_tag\": {\"name\": \"paso13\"}}, {\"name\": \"paso15\", \"reference_tag\": {\"name\": \"paso14\"}}, {\"name\": \"paso16\", \"reference_tag\": {\"name\": \"paso15\"}}, {\"name\": \"paso17\", \"reference_tag\": {\"name\": \"paso16\"}}, {\"name\": \"paso18\", \"reference_tag\": {\"name\": \"paso17\"}}, {\"name\": \"paso19\", \"reference_tag\": {\"name\": \"paso18\"}}, {\"name\": \"paso20\", \"reference_tag\": {\"name\": \"paso19\"}}, {\"name\": \"paso21\", \"reference_tag\": {\"name\": \"paso20\"}}, {\"name\": \"paso22\", \"reference_tag\": {\"name\": \"paso21\"}}, {\"name\": \"paso23\", \"reference_tag\": {\"name\": \"paso22\"}}, {\"name\": \"paso24\", \"reference_tag\": {\"name\": \"paso23\"}}, {\"name\": \"paso25\", \"reference_tag\": {\"name\": \"paso24\"}}, {\"name\": \"paso26\", \"reference_tag\": {\"name\": \"paso25\"}}, {\"name\": \"paso27\", \"reference_tag\": {\"name\": \"paso26\"}}, {\"name\": \"paso28\", \"reference_tag\": {\"name\": \"paso27\"}}, {\"name\": \"paso29\", \"reference_tag\": {\"name\": \"paso28\"}}, {\"name\": \"paso30\", \"reference_tag\": {\"name\": \"paso29\"}}, {\"name\": \"paso31\", \"reference_tag\": {\"name\": \"paso30\"}}, {\"name\": \"paso32\", \"reference_tag\": {\"name\": \"paso31\"}}, {\"name\": \"paso33\", \"reference_tag\": {\"name\": \"paso32\"}}, {\"name\": \"paso34\", \"reference_tag\": {\"name\": \"paso33\"}}, {\"name\": \"paso35\", \"reference_tag\": {\"name\": \"paso34\"}}, {\"name\": \"paso36\", \"reference_tag\": {\"name\": \"paso35\"}}, {\"name\": \"paso37\", \"reference_tag\": {\"name\": \"paso36\"}}, {\"name\": \"paso38\", \"reference_tag\": {\"name\": \"paso37\"}}, {\"name\": \"paso39\", \"reference_tag\": {\"name\": \"paso38\"}}, {\"name\": \"paso40\", \"reference_tag\": {\"name\": \"paso39\"}}, {\"name\": \"paso41\", \"reference_tag\": {\"name\": \"paso40\"}}, {\"name\": \"paso42\", \"reference_tag\": {\"name\": \"paso41\"}}, {\"name\": \"paso43\", \"reference_tag\": {\"name\": \"paso42\"}}, {\"name\": \"paso44\", \"reference_tag\": {\"name\": \"paso43\"}}, {\"name\": \"paso45\", \"reference_tag\": {\"name\": \"paso44\"}}, {\"name\": \"paso46\", \"reference_tag\": {\"name\": \"paso45\"}}, {\"name\": \"paso47\", \"reference_tag\": {\"name\": \"paso46\"}}, {\"name\": \"paso48\", \"reference_tag\": {\"name\": \"paso47\"}}, {\"name\": \"paso49\", \"reference_tag\": {\"name\": \"paso48\"}}, {\"name\": \"paso50\", \"reference_tag\": {\"name\": \"paso49\"}}]",
+    98,
+    10,
+    false
+   ],
+   {
+    "error": "Los alias forman un ciclo o una cadena demasiado larga. Se revirtió toda la importación."
+   }
+  ],
+  [
+   "all",
+   [
+    98
+   ],
+   []
+  ],
+  [
+   "import",
+   [
+    "[{\"name\": \"ra\\u00edz\", \"content\": \"destino\"}, {\"name\": \"paso0\", \"reference_tag\": {\"name\": \"ra\\u00edz\"}}, {\"name\": \"paso1\", \"reference_tag\": {\"name\": \"paso0\"}}, {\"name\": \"paso2\", \"reference_tag\": {\"name\": \"paso1\"}}, {\"name\": \"paso3\", \"reference_tag\": {\"name\": \"paso2\"}}, {\"name\": \"paso4\", \"reference_tag\": {\"name\": \"paso3\"}}, {\"name\": \"paso5\", \"reference_tag\": {\"name\": \"paso4\"}}, {\"name\": \"paso6\", \"reference_tag\": {\"name\": \"paso5\"}}, {\"name\": \"paso7\", \"reference_tag\": {\"name\": \"paso6\"}}, {\"name\": \"paso8\", \"reference_tag\": {\"name\": \"paso7\"}}, {\"name\": \"paso9\", \"reference_tag\": {\"name\": \"paso8\"}}, {\"name\": \"paso10\", \"reference_tag\": {\"name\": \"paso9\"}}, {\"name\": \"paso11\", \"reference_tag\": {\"name\": \"paso10\"}}, {\"name\": \"paso12\", \"reference_tag\": {\"name\": \"paso11\"}}, {\"name\": \"paso13\", \"reference_tag\": {\"name\": \"paso12\"}}, {\"name\": \"paso14\", \"reference_tag\": {\"name\": \"paso13\"}}, {\"name\": \"paso15\", \"reference_tag\": {\"name\": \"paso14\"}}, {\"name\": \"paso16\", \"reference_tag\": {\"name\": \"paso15\"}}, {\"name\": \"paso17\", \"reference_tag\": {\"name\": \"paso16\"}}, {\"name\": \"paso18\", \"reference_tag\": {\"name\": \"paso17\"}}, {\"name\": \"paso19\", \"reference_tag\": {\"name\": \"paso18\"}}, {\"name\": \"paso20\", \"reference_tag\": {\"name\": \"paso19\"}}, {\"name\": \"paso21\", \"reference_tag\": {\"name\": \"paso20\"}}, {\"name\": \"paso22\", \"reference_tag\": {\"name\": \"paso21\"}}, {\"name\": \"paso23\", \"reference_tag\": {\"name\": \"paso22\"}}, {\"name\": \"paso24\", \"reference_tag\": {\"name\": \"paso23\"}}, {\"name\": \"paso25\", \"reference_tag\": {\"name\": \"paso24\"}}, {\"name\": \"paso26\", \"reference_tag\": {\"name\": \"paso25\"}}, {\"name\": \"paso27\", \"reference_tag\": {\"name\": \"paso26\"}}, {\"name\": \"paso28\", \"reference_tag\": {\"name\": \"paso27\"}}, {\"name\": \"paso29\", \"reference_tag\": {\"name\": \"paso28\"}}, {\"name\": \"paso30\", \"reference_tag\": {\"name\": \"paso29\"}}, {\"name\": \"paso31\", \"reference_tag\": {\"name\": \"paso30\"}}, {\"name\": \"paso32\", \"reference_tag\": {\"name\": \"paso31\"}}, {\"name\": \"paso33\", \"reference_tag\": {\"name\": \"paso32\"}}, {\"name\": \"paso34\", \"reference_tag\": {\"name\": \"paso33\"}}, {\"name\": \"paso35\", \"reference_tag\": {\"name\": \"paso34\"}}, {\"name\": \"paso36\", \"reference_tag\": {\"name\": \"paso35\"}}, {\"name\": \"paso37\", \"reference_tag\": {\"name\": \"paso36\"}}, {\"name\": \"paso38\", \"reference_tag\": {\"name\": \"paso37\"}}, {\"name\": \"paso39\", \"reference_tag\": {\"name\": \"paso38\"}}, {\"name\": \"paso40\", \"reference_tag\": {\"name\": \"paso39\"}}, {\"name\": \"paso41\", \"reference_tag\": {\"name\": \"paso40\"}}, {\"name\": \"paso42\", \"reference_tag\": {\"name\": \"paso41\"}}, {\"name\": \"paso43\", \"reference_tag\": {\"name\": \"paso42\"}}, {\"name\": \"paso44\", \"reference_tag\": {\"name\": \"paso43\"}}, {\"name\": \"paso45\", \"reference_tag\": {\"name\": \"paso44\"}}, {\"name\": \"paso46\", \"reference_tag\": {\"name\": \"paso45\"}}, {\"name\": \"paso47\", \"reference_tag\": {\"name\": \"paso46\"}}, {\"name\": \"paso48\", \"reference_tag\": {\"name\": \"paso47\"}}, {\"name\": \"paso49\", \"reference_tag\": {\"name\": \"paso48\"}}]",
+    98,
+    10,
+    false
+   ],
+   {
+    "created": 51,
+    "updated": 0,
+    "skipped": 0,
+    "warnings": [],
+    "summary": "Importación terminada: 51 creados, 0 actualizados y 0 omitidos."
+   }
+  ],
+  [
+   "get",
+   [
+    98,
+    "paso49"
+   ],
+   {
+    "id": "$uuid76",
+    "guild_id": 98,
+    "name": "paso49",
+    "name_key": "paso49",
+    "content": "",
+    "owner_id": "10",
+    "alias_of": "$uuid75",
+    "created": "2026-01-20T03:04:05.000001+00:00",
+    "edited": null,
+    "last_used": null,
+    "uses": 0,
+    "locked": false,
+    "nsfw": false,
+    "imported": true,
+    "source_id": null,
+    "source_json": "{\"name\": \"paso49\", \"reference_tag\": {\"name\": \"paso48\"}}"
+   }
+  ],
+  [
+   "all",
+   [
+    99
+   ],
+   [
+    {
+     "id": "$uuid24",
+     "guild_id": 99,
+     "name": "a",
+     "name_key": "a",
+     "content": "b",
+     "owner_id": "autor antiguo",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": "1",
+     "source_json": "{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"user\": {\"id\": \"autor antiguo\"}, \"extra\": [1.0, 1e-08, \"☀️\"]}"
+    },
+    {
+     "id": "$uuid25",
+     "guild_id": 99,
+     "name": "alias",
+     "name_key": "alias",
+     "content": "",
+     "owner_id": "10",
+     "alias_of": "$uuid24",
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": null,
+     "source_json": "{\"name\": \"alias\", \"reference_tag\": {\"name\": \" A \"}}"
+    },
+    {
+     "id": "$uuid23",
+     "guild_id": 99,
+     "name": "ext",
+     "name_key": "ext",
+     "content": "externo",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": true,
+     "imported": true,
+     "source_id": null,
+     "source_json": "{\"name\": \"ext\", \"reference_tag\": {\"content\": \"externo\", \"nsfw\": true}}"
+    },
+    {
+     "id": "$uuid22",
+     "guild_id": 99,
+     "name": "👍",
+     "name_key": "👍",
+     "content": "👍",
+     "owner_id": "10",
+     "alias_of": null,
+     "created": "2026-01-20T03:04:05.000001+00:00",
+     "edited": null,
+     "last_used": null,
+     "uses": 0,
+     "locked": false,
+     "nsfw": false,
+     "imported": true,
+     "source_id": null,
+     "source_json": "{\"name\": \"👍\", \"content\": \"👍\"}"
+    }
+   ]
+  ],
+  [
+   "export",
+   [
+    99
+   ],
+   "{\n  \"serverId\": \"99\",\n  \"timestamp\": 1768878245000,\n  \"tags\": [\n    {\n      \"name\": \"a\",\n      \"content\": \"b\",\n      \"id\": \"1\",\n      \"user\": {\n        \"id\": \"autor antiguo\"\n      },\n      \"extra\": [\n        1.0,\n        1e-08,\n        \"☀️\"\n      ],\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"99\",\n      \"guild_id\": \"99\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"reference_tag\": null\n    },\n    {\n      \"name\": \"alias\",\n      \"reference_tag\": {\n        \"name\": \"a\",\n        \"content\": \"\",\n        \"id\": \"1\",\n        \"user\": {\n          \"id\": \"autor antiguo\"\n        },\n        \"extra\": [\n          1.0,\n          1e-08,\n          \"☀️\"\n        ],\n        \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n        \"edited\": null,\n        \"last_used\": null,\n        \"uses\": 0,\n        \"server_id\": \"99\",\n        \"guild_id\": \"99\",\n        \"locked\": false,\n        \"nsfw\": false,\n        \"global\": false,\n        \"is_command\": false,\n        \"is_on_directory\": false,\n        \"reference_tag\": null\n      },\n      \"id\": \"$uuid25\",\n      \"content\": \"\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"99\",\n      \"guild_id\": \"99\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      }\n    },\n    {\n      \"name\": \"ext\",\n      \"reference_tag\": null,\n      \"id\": \"$uuid23\",\n      \"content\": \"externo\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"99\",\n      \"guild_id\": \"99\",\n      \"locked\": false,\n      \"nsfw\": true,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      }\n    },\n    {\n      \"name\": \"👍\",\n      \"content\": \"👍\",\n      \"id\": \"$uuid22\",\n      \"created\": \"2026-01-20T03:04:05.000001+00:00\",\n      \"edited\": null,\n      \"last_used\": null,\n      \"uses\": 0,\n      \"server_id\": \"99\",\n      \"guild_id\": \"99\",\n      \"locked\": false,\n      \"nsfw\": false,\n      \"global\": false,\n      \"is_command\": false,\n      \"is_on_directory\": false,\n      \"user\": {\n        \"id\": \"10\"\n      },\n      \"reference_tag\": null\n    }\n  ]\n}"
+  ],
+  [
+   "backup",
+   [
+    0
+   ],
+   null
+  ],
+  [
+   "backup",
+   [
+    2
+   ],
+   "tags-20260120-030405-000001.sqlite3"
+  ],
+  [
+   "close",
+   [],
+   null
+  ]
+ ],
+ "database": {
+  "schema": [
+   [
+    "index",
+    "chat_memory_user",
+    "CREATE INDEX chat_memory_user ON chat_memory(guild_id, user_id, id)"
+   ],
+   [
+    "index",
+    "sqlite_autoindex_agent_messages_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_agent_sessions_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_agent_usage_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_ai_bans_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_bot_admins_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_bot_state_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_chat_facts_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_chat_messages_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_chat_usage_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_guess_scores_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_guild_settings_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_image_usage_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tag_variables_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tag_votes_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tags_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tags_2",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tegc_days_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_tegc_points_1",
+    null
+   ],
+   [
+    "index",
+    "sqlite_autoindex_uwu_locks_1",
+    null
+   ],
+   [
+    "index",
+    "tag_history_tag",
+    "CREATE INDEX tag_history_tag ON tag_history(tag_id, id)"
+   ],
+   [
+    "index",
+    "tag_trash_guild",
+    "CREATE INDEX tag_trash_guild ON tag_trash(guild_id, name_key, id)"
+   ],
+   [
+    "index",
+    "tag_votes_guild",
+    "CREATE INDEX tag_votes_guild ON tag_votes(guild_id, tag_id)"
+   ],
+   [
+    "index",
+    "tags_alias",
+    "CREATE INDEX tags_alias ON tags(alias_of)"
+   ],
+   [
+    "index",
+    "tags_guild_source",
+    "CREATE INDEX tags_guild_source ON tags(guild_id, source_id)"
+   ],
+   [
+    "table",
+    "agent_messages",
+    "CREATE TABLE agent_messages (\n                message_id TEXT PRIMARY KEY,\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                created TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "agent_sessions",
+    "CREATE TABLE agent_sessions (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                session_id TEXT NOT NULL,\n                created TEXT NOT NULL,\n                last_used TEXT NOT NULL,\n                cost REAL NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id)\n            )"
+   ],
+   [
+    "table",
+    "agent_usage",
+    "CREATE TABLE agent_usage (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                day TEXT NOT NULL,\n                runs INTEGER NOT NULL DEFAULT 0,\n                cost REAL NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id, day)\n            )"
+   ],
+   [
+    "table",
+    "ai_bans",
+    "CREATE TABLE ai_bans (\n                user_id TEXT PRIMARY KEY,\n                banned_by TEXT NOT NULL,\n                reason TEXT NOT NULL DEFAULT '',\n                created TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "bot_admins",
+    "CREATE TABLE bot_admins (\n                user_id TEXT PRIMARY KEY,\n                added_by TEXT NOT NULL,\n                created TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "bot_state",
+    "CREATE TABLE bot_state (\n                key TEXT PRIMARY KEY,\n                value TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "chat_facts",
+    "CREATE TABLE chat_facts (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                fact TEXT NOT NULL,\n                created TEXT NOT NULL,\n                PRIMARY KEY (guild_id, user_id, fact)\n            )"
+   ],
+   [
+    "table",
+    "chat_memory",
+    "CREATE TABLE chat_memory (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                created TEXT NOT NULL,\n                question TEXT NOT NULL,\n                answer TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "chat_messages",
+    "CREATE TABLE chat_messages (\n                message_id TEXT PRIMARY KEY,\n                text TEXT NOT NULL,\n                created TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "chat_usage",
+    "CREATE TABLE chat_usage (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                day TEXT NOT NULL,\n                requests INTEGER NOT NULL DEFAULT 0,\n                searches INTEGER NOT NULL DEFAULT 0,\n                tokens INTEGER NOT NULL DEFAULT 0,\n                cost REAL NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id, day)\n            )"
+   ],
+   [
+    "table",
+    "guess_scores",
+    "CREATE TABLE guess_scores (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                correct INTEGER NOT NULL DEFAULT 0,\n                total INTEGER NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id)\n            )"
+   ],
+   [
+    "table",
+    "guild_settings",
+    "CREATE TABLE guild_settings (\n                guild_id TEXT NOT NULL,\n                key TEXT NOT NULL,\n                value TEXT NOT NULL,\n                PRIMARY KEY (guild_id, key)\n            )"
+   ],
+   [
+    "table",
+    "image_usage",
+    "CREATE TABLE image_usage (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                day TEXT NOT NULL,\n                images INTEGER NOT NULL DEFAULT 0,\n                describes INTEGER NOT NULL DEFAULT 0,\n                cost REAL NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id, day)\n            )"
+   ],
+   [
+    "table",
+    "sqlite_sequence",
+    "CREATE TABLE sqlite_sequence(name,seq)"
+   ],
+   [
+    "table",
+    "tag_history",
+    "CREATE TABLE tag_history (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                tag_id TEXT NOT NULL REFERENCES tags(id) ON DELETE CASCADE,\n                content TEXT NOT NULL,\n                editor_id TEXT NOT NULL,\n                saved TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "tag_trash",
+    "CREATE TABLE tag_trash (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                guild_id TEXT NOT NULL,\n                tag_id TEXT NOT NULL,\n                name TEXT NOT NULL,\n                name_key TEXT NOT NULL,\n                content TEXT NOT NULL,\n                owner_id TEXT NOT NULL,\n                alias_of TEXT,\n                created TEXT NOT NULL,\n                edited TEXT,\n                last_used TEXT,\n                uses INTEGER NOT NULL,\n                locked INTEGER NOT NULL,\n                nsfw INTEGER NOT NULL,\n                imported INTEGER NOT NULL,\n                source_id TEXT,\n                source_json TEXT NOT NULL,\n                deleted TEXT NOT NULL,\n                deleted_by TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "tag_variables",
+    "CREATE TABLE tag_variables (\n                tag_id TEXT NOT NULL REFERENCES tags(id) ON DELETE CASCADE,\n                scope TEXT NOT NULL,\n                scope_id TEXT NOT NULL,\n                name TEXT NOT NULL,\n                value TEXT NOT NULL,\n                PRIMARY KEY (tag_id, scope, scope_id, name)\n            )"
+   ],
+   [
+    "table",
+    "tag_votes",
+    "CREATE TABLE tag_votes (\n                tag_id TEXT NOT NULL,\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                value INTEGER NOT NULL CHECK (value IN (-1, 1)),\n                created TEXT NOT NULL,\n                PRIMARY KEY (tag_id, user_id)\n            )"
+   ],
+   [
+    "table",
+    "tags",
+    "CREATE TABLE tags (\n                id TEXT PRIMARY KEY,\n                guild_id TEXT NOT NULL,\n                name TEXT NOT NULL,\n                name_key TEXT NOT NULL,\n                content TEXT NOT NULL DEFAULT '',\n                owner_id TEXT NOT NULL,\n                alias_of TEXT REFERENCES tags(id) ON DELETE RESTRICT,\n                created TEXT NOT NULL,\n                edited TEXT,\n                last_used TEXT,\n                uses INTEGER NOT NULL DEFAULT 0,\n                locked INTEGER NOT NULL DEFAULT 0,\n                nsfw INTEGER NOT NULL DEFAULT 0,\n                imported INTEGER NOT NULL DEFAULT 0,\n                source_id TEXT,\n                source_json TEXT NOT NULL DEFAULT '{}',\n                UNIQUE(guild_id, name_key)\n            )"
+   ],
+   [
+    "table",
+    "tegc_days",
+    "CREATE TABLE tegc_days (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                day TEXT NOT NULL,\n                messages INTEGER NOT NULL DEFAULT 0,\n                points INTEGER NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id, day)\n            )"
+   ],
+   [
+    "table",
+    "tegc_log",
+    "CREATE TABLE tegc_log (\n                id INTEGER PRIMARY KEY,\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                delta INTEGER NOT NULL,\n                reason TEXT NOT NULL,\n                created TEXT NOT NULL\n            )"
+   ],
+   [
+    "table",
+    "tegc_points",
+    "CREATE TABLE tegc_points (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                balance INTEGER NOT NULL DEFAULT 0,\n                earned INTEGER NOT NULL DEFAULT 0,\n                streak INTEGER NOT NULL DEFAULT 0,\n                best INTEGER NOT NULL DEFAULT 0,\n                last_day TEXT,\n                freezes INTEGER NOT NULL DEFAULT 0,\n                shields INTEGER NOT NULL DEFAULT 0,\n                title TEXT NOT NULL DEFAULT '',\n                boost_until REAL NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id)\n            )"
+   ],
+   [
+    "table",
+    "uwu_locks",
+    "CREATE TABLE uwu_locks (\n                guild_id TEXT NOT NULL,\n                user_id TEXT NOT NULL,\n                locked_by TEXT NOT NULL,\n                created TEXT NOT NULL,\n                expires TEXT, mode TEXT NOT NULL DEFAULT 'uwu', bought INTEGER NOT NULL DEFAULT 0,\n                PRIMARY KEY (guild_id, user_id)\n            )"
+   ]
+  ],
+  "agent_messages": [
+   [
+    "18446744073709551615",
+    "1",
+    "10",
+    "2026-01-20T03:04:05.000001+00:00"
+   ]
+  ],
+  "agent_sessions": [
+   [
+    "1",
+    "10",
+    "persistente",
+    "2026-01-02T03:04:05.012300+00:00",
+    "2026-01-02T03:04:05.012300+00:00",
+    0.0
+   ]
+  ],
+  "agent_usage": [
+   [
+    "1",
+    "10",
+    "2026-01-02",
+    0,
+    0.0
+   ],
+   [
+    "1",
+    "11",
+    "2026-01-02",
+    2,
+    0.5
+   ]
+  ],
+  "ai_bans": [
+   [
+    "11",
+    "1",
+    "spam",
+    "2026-01-20T03:04:05.000001+00:00"
+   ]
+  ],
+  "bot_admins": [
+   [
+    "11",
+    "1",
+    "2026-01-20T03:04:05.000001+00:00"
+   ]
+  ],
+  "bot_state": [
+   [
+    "foo",
+    "valor"
+   ]
+  ],
+  "chat_facts": [
+   [
+    "1",
+    "11",
+    "mañana",
+    "2026-01-02T03:04:05.012300+00:00"
+   ]
+  ],
+  "chat_memory": [
+   [
+    25,
+    "1",
+    "11",
+    "2026-01-02T03:04:05.012300+00:00",
+    "¿hola?",
+    "hola"
+   ]
+  ],
+  "chat_messages": [
+   [
+    "18446744073709551615",
+    "otra respuesta",
+    "2026-01-20T03:04:05.000001+00:00"
+   ]
+  ],
+  "chat_usage": [
+   [
+    "1",
+    "10",
+    "2026-01-02",
+    2,
+    4,
+    1000,
+    0.5
+   ],
+   [
+    "1",
+    "11",
+    "2026-01-02",
+    1,
+    2,
+    500,
+    0.25
+   ]
+  ],
+  "guess_scores": [
+   [
+    "1",
+    "10",
+    1,
+    2
+   ]
+  ],
+  "guild_settings": [
+   [
+    "1",
+    "chat",
+    "off"
+   ]
+  ],
+  "image_usage": [
+   [
+    "1",
+    "10",
+    "2026-01-02",
+    0,
+    0,
+    0.0
+   ],
+   [
+    "1",
+    "11",
+    "2026-01-02",
+    1,
+    2,
+    0.125
+   ]
+  ],
+  "sqlite_sequence": [
+   [
+    "tag_history",
+    19
+   ],
+   [
+    "tag_trash",
+    2
+   ],
+   [
+    "chat_memory",
+    25
+   ]
+  ],
+  "tag_history": [
+   [
+    10,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 8",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    11,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 9",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    12,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 10",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    13,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 11",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    14,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 12",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    15,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 13",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    16,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 14",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    17,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 15",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    18,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 15\notra línea\n",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    19,
+    "e27f919c86dd41d0a78799288760e4bc",
+    "¡Qué tal! 15\notra línea\nfinal",
+    "10",
+    "2026-01-02T03:04:05.012300+00:00"
+   ]
+  ],
+  "tag_trash": [
+   [
+    1,
+    "1",
+    "d3ee89908c7e4298b84828629caf0fa9",
+    "otro",
+    "otro",
+    "",
+    "10",
+    "ea522d569cbf438ab06b16d5451e39ca",
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}",
+    "2026-01-02T03:04:05.012300+00:00",
+    "10"
+   ]
+  ],
+  "tag_variables": [
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "user",
+    "10",
+    "0",
+    "🙂"
+   ],
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "user",
+    "10",
+    "2",
+    "🙂"
+   ],
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "user",
+    "10",
+    "3",
+    "🙂"
+   ],
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "user",
+    "10",
+    "4",
+    "🙂"
+   ]
+  ],
+  "tag_votes": [
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "1",
+    "1",
+    1,
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    "b10ba01bc40c40199597cc1387bf4602",
+    "1",
+    "1",
+    -1,
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "1",
+    "0",
+    1,
+    "2026-01-02T03:04:05.012300+00:00"
+   ],
+   [
+    "b10ba01bc40c40199597cc1387bf4602",
+    "1",
+    "0",
+    -1,
+    "2026-01-02T03:04:05.012300+00:00"
+   ]
+  ],
+  "tags": [
+   [
+    "e27f919c86dd41d0a78799288760e4bc",
+    "1",
+    "Saludo",
+    "saludo",
+    "¡Qué tal! 15",
+    "20",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    "2026-01-02T03:04:05.012300+00:00",
+    "2026-01-02T03:04:05.012300+00:00",
+    1,
+    0,
+    1,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "b10ba01bc40c40199597cc1387bf4602",
+    "1",
+    "Straße",
+    "strasse",
+    "¡Hola! 100% _ Straße",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "86a243c2d70a4edca4f81b3578556078",
+    "1",
+    "שָׁלוֹם",
+    "שָׁלוֹם",
+    "¡Hola! 100% _ שָׁלוֹם",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "3534898380df429e87b99415a756eec4",
+    "1",
+    "á",
+    "á",
+    "¡Hola! 100% _ á",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "003c63dde65e40d6ac3eb109deb53767",
+    "1",
+    "👩‍💻",
+    "👩‍💻",
+    "¡Hola! 100% _ 👩‍💻",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "23e4e404775a492b8b3ec917821fca1a",
+    "1",
+    "Μάϊος",
+    "μάϊοσ",
+    "¡Hola! 100% _ Μάϊος",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "4a0a3fa5652540f38083189c37edfd62",
+    "1",
+    "İẞ",
+    "i̇ss",
+    "¡Hola! 100% _ İẞ",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "fb22a08306c74bde94a32f9c959e1556",
+    "1",
+    "ﬃ",
+    "ffi",
+    "¡Hola! 100% _ ﬃ",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "6518179c588842d385035b7c22fc83f9",
+    "1",
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "¡Hola! 100% _ 🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊",
+    "10",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "0c08c0aefc6141d78ba20030cbeda153",
+    "2",
+    "Hola",
+    "hola",
+    "otros",
+    "18446744073709551615",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    1,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "5c742043729642ebbe24952bb66bde40",
+    "1",
+    "copia",
+    "copia",
+    "¡Hola! 100% _  \u001cHola\u001d ",
+    "55",
+    null,
+    "2026-01-02T03:04:05+00:00",
+    null,
+    null,
+    0,
+    0,
+    1,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "ea522d569cbf438ab06b16d5451e39ca",
+    "1",
+    "alias",
+    "alias",
+    "",
+    "10",
+    "e27f919c86dd41d0a78799288760e4bc",
+    "2026-01-02T03:04:05+00:00",
+    null,
+    "2026-01-02T03:04:05.012300+00:00",
+    1,
+    0,
+    1,
+    0,
+    null,
+    "{}"
+   ],
+   [
+    "a922e224a4ce488f840cfdfe92077507",
+    "50",
+    "test-attach",
+    "test-attach",
+    "{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000001",
+    "{\"id\": \"100000000000000001\", \"name\": \"test-attach\", \"content\": \"{attach:https://www.python.org/static/community_logos/python-logo.png|python.png}\"}"
+   ],
+   [
+    "f2d56faf34f143c5a981c17798897c3b",
+    "50",
+    "test-spoiler",
+    "test-spoiler",
+    "{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000002",
+    "{\"id\": \"100000000000000002\", \"name\": \"test-spoiler\", \"content\": \"{attachspoiler:https://www.python.org/static/community_logos/python-logo.png|python.png}\"}"
+   ],
+   [
+    "9cebb2ba67ca48e0af4ab4558671fcea",
+    "50",
+    "test-filetext",
+    "test-filetext",
+    "{attachtext:Hola {user}}{setfilename:1|saludo|txt}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000003",
+    "{\"id\": \"100000000000000003\", \"name\": \"test-filetext\", \"content\": \"{attachtext:Hola {user}}{setfilename:1|saludo|txt}\"}"
+   ],
+   [
+    "9d9062622e314b7a8ec672879616378f",
+    "50",
+    "test-replace",
+    "test-replace",
+    "{replace:(cake\\|josh)|tom|Cake fue con josh}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000004",
+    "{\"id\": \"100000000000000004\", \"name\": \"test-replace\", \"content\": \"{replace:(cake\\\\|josh)|tom|Cake fue con josh}\"}"
+   ],
+   [
+    "9c4811c456a747d48b5b360116771f0b",
+    "50",
+    "test-foreach",
+    "test-foreach",
+    "{foreach:[\"uno\",\"dos\",\"tres\"]|{get:idx}: {get:valuex}{newline}}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000005",
+    "{\"id\": \"100000000000000005\", \"name\": \"test-foreach\", \"content\": \"{foreach:[\\\"uno\\\",\\\"dos\\\",\\\"tres\\\"]|{get:idx}: {get:valuex}{newline}}\"}"
+   ],
+   [
+    "81f0306bbe3c48ca84d20c77d684cc90",
+    "50",
+    "test-json",
+    "test-json",
+    "{traversejson:name|{json.user}}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000006",
+    "{\"id\": \"100000000000000006\", \"name\": \"test-json\", \"content\": \"{traversejson:name|{json.user}}\"}"
+   ],
+   [
+    "29aee6513f7a491e823019b3fff269d7",
+    "50",
+    "test-counter",
+    "test-counter",
+    "{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}",
+    "11",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "100000000000000007",
+    "{\"id\": \"100000000000000007\", \"name\": \"test-counter\", \"content\": \"{setserver:count|{math:{getserver:count|0}+1}}Contador: {getserver:count}\"}"
+   ],
+   [
+    "9852826627b4483fad8c260ab40c120d",
+    "51",
+    "hola",
+    "hola",
+    "",
+    "345678901234567890",
+    "4cdd2d03284d4c9caba871c9a9e499ad",
+    "2023-11-14T22:13:20Z",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "234567890123456789",
+    "{\"id\": \"234567890123456789\", \"name\": \"hola\", \"content\": \"\", \"created\": \"2023-11-14T22:13:20Z\", \"edited\": null, \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"}, \"uses\": 0, \"locked\": false, \"nsfw\": false, \"reference_tag\": {\"id\": \"123456789012345678\", \"name\": \"saludo\", \"content\": \"\", \"server_id\": \"100000000000000000\"}}"
+   ],
+   [
+    "4cdd2d03284d4c9caba871c9a9e499ad",
+    "51",
+    "saludo",
+    "saludo",
+    "Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}",
+    "345678901234567890",
+    null,
+    "2023-11-14T22:13:20Z",
+    null,
+    null,
+    5,
+    0,
+    0,
+    1,
+    "123456789012345678",
+    "{\"id\": \"123456789012345678\", \"name\": \"saludo\", \"content\": \"Hola {user}! {if:{argslen}|>|0|then:Has escrito: {args}|else:Bienvenido.}\", \"created\": \"2023-11-14T22:13:20Z\", \"edited\": null, \"last_used\": null, \"user\": {\"id\": \"345678901234567890\", \"username\": \"autor\"}, \"uses\": 5, \"locked\": false, \"nsfw\": false, \"global\": false, \"is_command\": false, \"is_on_directory\": false, \"server_id\": \"100000000000000000\", \"guild_id\": \"100000000000000000\", \"reference_tag\": null}"
+   ],
+   [
+    "1844c292b3534e7e91971cbe316f1f5d",
+    "99",
+    "👍",
+    "👍",
+    "👍",
+    "10",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"👍\", \"content\": \"👍\"}"
+   ],
+   [
+    "d87a16e17a3f47bca03348754c0f2a09",
+    "99",
+    "ext",
+    "ext",
+    "externo",
+    "10",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    1,
+    1,
+    null,
+    "{\"name\": \"ext\", \"reference_tag\": {\"content\": \"externo\", \"nsfw\": true}}"
+   ],
+   [
+    "c1ab2f5048a047a389c35155938e05b9",
+    "99",
+    "a",
+    "a",
+    "b",
+    "autor antiguo",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    "1",
+    "{\"name\": \"a\", \"content\": \"b\", \"id\": 1, \"user\": {\"id\": \"autor antiguo\"}, \"extra\": [1.0, 1e-08, \"☀️\"]}"
+   ],
+   [
+    "be8c32f28c9e4aa18116a02472f8ffee",
+    "99",
+    "alias",
+    "alias",
+    "",
+    "10",
+    "c1ab2f5048a047a389c35155938e05b9",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"alias\", \"reference_tag\": {\"name\": \" A \"}}"
+   ],
+   [
+    "e4ce94e09fd34eab946fde7e166a8164",
+    "98",
+    "raíz",
+    "raíz",
+    "destino",
+    "10",
+    null,
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"raíz\", \"content\": \"destino\"}"
+   ],
+   [
+    "2937494b7a254015b36ecc7796126345",
+    "98",
+    "paso0",
+    "paso0",
+    "",
+    "10",
+    "e4ce94e09fd34eab946fde7e166a8164",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso0\", \"reference_tag\": {\"name\": \"raíz\"}}"
+   ],
+   [
+    "7757519cf00d4652b16320713604715f",
+    "98",
+    "paso1",
+    "paso1",
+    "",
+    "10",
+    "2937494b7a254015b36ecc7796126345",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso1\", \"reference_tag\": {\"name\": \"paso0\"}}"
+   ],
+   [
+    "6bb91f60af08455ba996bf230e2c82c5",
+    "98",
+    "paso2",
+    "paso2",
+    "",
+    "10",
+    "7757519cf00d4652b16320713604715f",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso2\", \"reference_tag\": {\"name\": \"paso1\"}}"
+   ],
+   [
+    "c41499107dd34548be07ea7ea66915a1",
+    "98",
+    "paso3",
+    "paso3",
+    "",
+    "10",
+    "6bb91f60af08455ba996bf230e2c82c5",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso3\", \"reference_tag\": {\"name\": \"paso2\"}}"
+   ],
+   [
+    "d52398fede5d47f9a9a46bca952ed93f",
+    "98",
+    "paso4",
+    "paso4",
+    "",
+    "10",
+    "c41499107dd34548be07ea7ea66915a1",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso4\", \"reference_tag\": {\"name\": \"paso3\"}}"
+   ],
+   [
+    "8ddb5afc465444428876af5ba306a8c9",
+    "98",
+    "paso5",
+    "paso5",
+    "",
+    "10",
+    "d52398fede5d47f9a9a46bca952ed93f",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso5\", \"reference_tag\": {\"name\": \"paso4\"}}"
+   ],
+   [
+    "63d7348ab0314a7085591505ff372b9e",
+    "98",
+    "paso6",
+    "paso6",
+    "",
+    "10",
+    "8ddb5afc465444428876af5ba306a8c9",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso6\", \"reference_tag\": {\"name\": \"paso5\"}}"
+   ],
+   [
+    "cf920a64d10d4d05811ecc6f098aa2ff",
+    "98",
+    "paso7",
+    "paso7",
+    "",
+    "10",
+    "63d7348ab0314a7085591505ff372b9e",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso7\", \"reference_tag\": {\"name\": \"paso6\"}}"
+   ],
+   [
+    "b24ca0169f3d41378efe53c2697a5aa1",
+    "98",
+    "paso8",
+    "paso8",
+    "",
+    "10",
+    "cf920a64d10d4d05811ecc6f098aa2ff",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso8\", \"reference_tag\": {\"name\": \"paso7\"}}"
+   ],
+   [
+    "305ecaa2db2b4ba2b4eecf25339f7a66",
+    "98",
+    "paso9",
+    "paso9",
+    "",
+    "10",
+    "b24ca0169f3d41378efe53c2697a5aa1",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso9\", \"reference_tag\": {\"name\": \"paso8\"}}"
+   ],
+   [
+    "a3986e9bc6d34f5b8077ef57040d12a7",
+    "98",
+    "paso10",
+    "paso10",
+    "",
+    "10",
+    "305ecaa2db2b4ba2b4eecf25339f7a66",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso10\", \"reference_tag\": {\"name\": \"paso9\"}}"
+   ],
+   [
+    "84c76c794a7f4d0a8fd84256c244c780",
+    "98",
+    "paso11",
+    "paso11",
+    "",
+    "10",
+    "a3986e9bc6d34f5b8077ef57040d12a7",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso11\", \"reference_tag\": {\"name\": \"paso10\"}}"
+   ],
+   [
+    "ada2a67ba21149d7aeb2e813d58a797b",
+    "98",
+    "paso12",
+    "paso12",
+    "",
+    "10",
+    "84c76c794a7f4d0a8fd84256c244c780",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso12\", \"reference_tag\": {\"name\": \"paso11\"}}"
+   ],
+   [
+    "8de97c0b992941f7a307a290810ccfc6",
+    "98",
+    "paso13",
+    "paso13",
+    "",
+    "10",
+    "ada2a67ba21149d7aeb2e813d58a797b",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso13\", \"reference_tag\": {\"name\": \"paso12\"}}"
+   ],
+   [
+    "a692b5fb6e0744e0bb4c089ff46966af",
+    "98",
+    "paso14",
+    "paso14",
+    "",
+    "10",
+    "8de97c0b992941f7a307a290810ccfc6",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso14\", \"reference_tag\": {\"name\": \"paso13\"}}"
+   ],
+   [
+    "bf6b7769416a47c6a243c63d61cac79c",
+    "98",
+    "paso15",
+    "paso15",
+    "",
+    "10",
+    "a692b5fb6e0744e0bb4c089ff46966af",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso15\", \"reference_tag\": {\"name\": \"paso14\"}}"
+   ],
+   [
+    "1b0f9ff969804475ad46ab6f4d1fa23c",
+    "98",
+    "paso16",
+    "paso16",
+    "",
+    "10",
+    "bf6b7769416a47c6a243c63d61cac79c",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso16\", \"reference_tag\": {\"name\": \"paso15\"}}"
+   ],
+   [
+    "0726fa91ab9746b7a328494d45bfa2e2",
+    "98",
+    "paso17",
+    "paso17",
+    "",
+    "10",
+    "1b0f9ff969804475ad46ab6f4d1fa23c",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso17\", \"reference_tag\": {\"name\": \"paso16\"}}"
+   ],
+   [
+    "03118cd34b2f43e390f7cdfe3c733b69",
+    "98",
+    "paso18",
+    "paso18",
+    "",
+    "10",
+    "0726fa91ab9746b7a328494d45bfa2e2",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso18\", \"reference_tag\": {\"name\": \"paso17\"}}"
+   ],
+   [
+    "20dc5b36e28b46ebb8e2f0816193c2cb",
+    "98",
+    "paso19",
+    "paso19",
+    "",
+    "10",
+    "03118cd34b2f43e390f7cdfe3c733b69",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso19\", \"reference_tag\": {\"name\": \"paso18\"}}"
+   ],
+   [
+    "e7781859dd0b4d86bb071783fef01035",
+    "98",
+    "paso20",
+    "paso20",
+    "",
+    "10",
+    "20dc5b36e28b46ebb8e2f0816193c2cb",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso20\", \"reference_tag\": {\"name\": \"paso19\"}}"
+   ],
+   [
+    "03f845ac7d1e4e989150ba4bbcb47109",
+    "98",
+    "paso21",
+    "paso21",
+    "",
+    "10",
+    "e7781859dd0b4d86bb071783fef01035",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso21\", \"reference_tag\": {\"name\": \"paso20\"}}"
+   ],
+   [
+    "f4db8d2db7074c9a859bca13e547db82",
+    "98",
+    "paso22",
+    "paso22",
+    "",
+    "10",
+    "03f845ac7d1e4e989150ba4bbcb47109",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso22\", \"reference_tag\": {\"name\": \"paso21\"}}"
+   ],
+   [
+    "6cf97997067f4ac4864cd809cc3fe10f",
+    "98",
+    "paso23",
+    "paso23",
+    "",
+    "10",
+    "f4db8d2db7074c9a859bca13e547db82",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso23\", \"reference_tag\": {\"name\": \"paso22\"}}"
+   ],
+   [
+    "bb2e8825d29f492ebf32a55f487100a0",
+    "98",
+    "paso24",
+    "paso24",
+    "",
+    "10",
+    "6cf97997067f4ac4864cd809cc3fe10f",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso24\", \"reference_tag\": {\"name\": \"paso23\"}}"
+   ],
+   [
+    "302f1a0b92df461ab4ff86c8cf0a17af",
+    "98",
+    "paso25",
+    "paso25",
+    "",
+    "10",
+    "bb2e8825d29f492ebf32a55f487100a0",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso25\", \"reference_tag\": {\"name\": \"paso24\"}}"
+   ],
+   [
+    "9e038d2f735f479e994718eee6985bbb",
+    "98",
+    "paso26",
+    "paso26",
+    "",
+    "10",
+    "302f1a0b92df461ab4ff86c8cf0a17af",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso26\", \"reference_tag\": {\"name\": \"paso25\"}}"
+   ],
+   [
+    "78d1f9c39d5f46d39e99db145fb62f77",
+    "98",
+    "paso27",
+    "paso27",
+    "",
+    "10",
+    "9e038d2f735f479e994718eee6985bbb",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso27\", \"reference_tag\": {\"name\": \"paso26\"}}"
+   ],
+   [
+    "fa2cd6d1f11b4f7ca2563351afcddabe",
+    "98",
+    "paso28",
+    "paso28",
+    "",
+    "10",
+    "78d1f9c39d5f46d39e99db145fb62f77",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso28\", \"reference_tag\": {\"name\": \"paso27\"}}"
+   ],
+   [
+    "36db497e1d384cdcb447238ff1ff0244",
+    "98",
+    "paso29",
+    "paso29",
+    "",
+    "10",
+    "fa2cd6d1f11b4f7ca2563351afcddabe",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso29\", \"reference_tag\": {\"name\": \"paso28\"}}"
+   ],
+   [
+    "e8e786f33a014ffa981b6d22f35768b4",
+    "98",
+    "paso30",
+    "paso30",
+    "",
+    "10",
+    "36db497e1d384cdcb447238ff1ff0244",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso30\", \"reference_tag\": {\"name\": \"paso29\"}}"
+   ],
+   [
+    "9affcfc9efd242fc894be0207f9bd119",
+    "98",
+    "paso31",
+    "paso31",
+    "",
+    "10",
+    "e8e786f33a014ffa981b6d22f35768b4",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso31\", \"reference_tag\": {\"name\": \"paso30\"}}"
+   ],
+   [
+    "490a24e241f2473c9bcd294ea4f33256",
+    "98",
+    "paso32",
+    "paso32",
+    "",
+    "10",
+    "9affcfc9efd242fc894be0207f9bd119",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso32\", \"reference_tag\": {\"name\": \"paso31\"}}"
+   ],
+   [
+    "ce2abec3b83441bb98dfd9238f117fa7",
+    "98",
+    "paso33",
+    "paso33",
+    "",
+    "10",
+    "490a24e241f2473c9bcd294ea4f33256",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso33\", \"reference_tag\": {\"name\": \"paso32\"}}"
+   ],
+   [
+    "90b695a6e005420c9921ecc9b93fa5af",
+    "98",
+    "paso34",
+    "paso34",
+    "",
+    "10",
+    "ce2abec3b83441bb98dfd9238f117fa7",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso34\", \"reference_tag\": {\"name\": \"paso33\"}}"
+   ],
+   [
+    "18e64e1c610647e79b14cd44fc88c5c5",
+    "98",
+    "paso35",
+    "paso35",
+    "",
+    "10",
+    "90b695a6e005420c9921ecc9b93fa5af",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso35\", \"reference_tag\": {\"name\": \"paso34\"}}"
+   ],
+   [
+    "71ef52a5d41f421899bd56f06ccc82cc",
+    "98",
+    "paso36",
+    "paso36",
+    "",
+    "10",
+    "18e64e1c610647e79b14cd44fc88c5c5",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso36\", \"reference_tag\": {\"name\": \"paso35\"}}"
+   ],
+   [
+    "39cbd0133393479abb14f7933d9d68f0",
+    "98",
+    "paso37",
+    "paso37",
+    "",
+    "10",
+    "71ef52a5d41f421899bd56f06ccc82cc",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso37\", \"reference_tag\": {\"name\": \"paso36\"}}"
+   ],
+   [
+    "dd68e9feccc74cb6b46529e045dce36f",
+    "98",
+    "paso38",
+    "paso38",
+    "",
+    "10",
+    "39cbd0133393479abb14f7933d9d68f0",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso38\", \"reference_tag\": {\"name\": \"paso37\"}}"
+   ],
+   [
+    "7d67d56eddd548bb9012a8a4858256c5",
+    "98",
+    "paso39",
+    "paso39",
+    "",
+    "10",
+    "dd68e9feccc74cb6b46529e045dce36f",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso39\", \"reference_tag\": {\"name\": \"paso38\"}}"
+   ],
+   [
+    "e50c43fa7e25409a8cd297110ba25bdb",
+    "98",
+    "paso40",
+    "paso40",
+    "",
+    "10",
+    "7d67d56eddd548bb9012a8a4858256c5",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso40\", \"reference_tag\": {\"name\": \"paso39\"}}"
+   ],
+   [
+    "58b8eac222ea4bf3a6ed9a9f2f2b0d0b",
+    "98",
+    "paso41",
+    "paso41",
+    "",
+    "10",
+    "e50c43fa7e25409a8cd297110ba25bdb",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso41\", \"reference_tag\": {\"name\": \"paso40\"}}"
+   ],
+   [
+    "5777acb31806467ebe77b495a713e5b3",
+    "98",
+    "paso42",
+    "paso42",
+    "",
+    "10",
+    "58b8eac222ea4bf3a6ed9a9f2f2b0d0b",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso42\", \"reference_tag\": {\"name\": \"paso41\"}}"
+   ],
+   [
+    "06b66612949d4dc09389328eebad8959",
+    "98",
+    "paso43",
+    "paso43",
+    "",
+    "10",
+    "5777acb31806467ebe77b495a713e5b3",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso43\", \"reference_tag\": {\"name\": \"paso42\"}}"
+   ],
+   [
+    "7cb673cf184843ef942061584180858b",
+    "98",
+    "paso44",
+    "paso44",
+    "",
+    "10",
+    "06b66612949d4dc09389328eebad8959",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso44\", \"reference_tag\": {\"name\": \"paso43\"}}"
+   ],
+   [
+    "931692ff15634042af4dfc4a689a7c47",
+    "98",
+    "paso45",
+    "paso45",
+    "",
+    "10",
+    "7cb673cf184843ef942061584180858b",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso45\", \"reference_tag\": {\"name\": \"paso44\"}}"
+   ],
+   [
+    "2588321f480d4587bfeb3b8ff1a14c23",
+    "98",
+    "paso46",
+    "paso46",
+    "",
+    "10",
+    "931692ff15634042af4dfc4a689a7c47",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso46\", \"reference_tag\": {\"name\": \"paso45\"}}"
+   ],
+   [
+    "9f07326bb292450d89c94cef91bd1005",
+    "98",
+    "paso47",
+    "paso47",
+    "",
+    "10",
+    "2588321f480d4587bfeb3b8ff1a14c23",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso47\", \"reference_tag\": {\"name\": \"paso46\"}}"
+   ],
+   [
+    "0dceb669009a4cdcaca4b8769b565fbd",
+    "98",
+    "paso48",
+    "paso48",
+    "",
+    "10",
+    "9f07326bb292450d89c94cef91bd1005",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso48\", \"reference_tag\": {\"name\": \"paso47\"}}"
+   ],
+   [
+    "8f2eddf8c6084121b79bd41ac7ebf9db",
+    "98",
+    "paso49",
+    "paso49",
+    "",
+    "10",
+    "0dceb669009a4cdcaca4b8769b565fbd",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    null,
+    "{\"name\": \"paso49\", \"reference_tag\": {\"name\": \"paso48\"}}"
+   ]
+  ],
+  "tegc_days": [
+   [
+    "1",
+    "10",
+    "2026-01-20",
+    30,
+    19
+   ]
+  ],
+  "tegc_log": [
+   [
+    1,
+    "1",
+    "10",
+    -19,
+    "ajuste",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    2,
+    "1",
+    "10",
+    200,
+    "ingreso",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    3,
+    "1",
+    "10",
+    -12,
+    "tienda",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    4,
+    "1",
+    "10",
+    -80,
+    "pago a 11",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    5,
+    "1",
+    "11",
+    80,
+    "pago de 10",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    6,
+    "1",
+    "10",
+    3,
+    "transacción",
+    "2026-01-20T03:04:05.000001+00:00"
+   ],
+   [
+    7,
+    "1",
+    "10",
+    -1,
+    "pago",
+    "2026-01-20T03:04:05.000001+00:00"
+   ]
+  ],
+  "tegc_points": [
+   [
+    "1",
+    "10",
+    110,
+    222,
+    0,
+    0,
+    "2026-01-20",
+    2,
+    0,
+    "Rey",
+    3.5
+   ],
+   [
+    "1",
+    "11",
+    80,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    "",
+    0.0
+   ]
+  ],
+  "uwu_locks": [
+   [
+    "1",
+    "11",
+    "1",
+    "2026-01-20T03:04:05.000001+00:00",
+    null,
+    "mock",
+    1
+   ]
+  ]
+ }
+}

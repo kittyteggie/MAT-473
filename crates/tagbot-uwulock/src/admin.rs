@@ -204,3 +204,49 @@ pub async fn locks(ctx: Context) -> Result {
     };
     reply(&ctx, e).await
 }
+
+pub async fn channels(ctx: Context) -> Result {
+    let Some(g) = ctx.guild_id() else {
+        return Ok(());
+    };
+    let state = app(&ctx)?;
+    if !state.is_bot_admin(ctx.user_id())? {
+        return Ok(());
+    }
+    let name = ctx.command.as_ref().ok_or(Error::Input)?.meta.name.as_str();
+    let numbers = name == "uwudetext";
+    let service = cog(&ctx)?.clone();
+    let Some(c) = id(&ctx.args["channel"]["id"]) else {
+        let channels = if numbers {
+            service.numbers.of(g)
+        } else {
+            service.delisted.of(g)
+        };
+        let mut e = notice(&if channels.is_empty() {
+            "Ningún canal.".into()
+        } else {
+            let lines = channels.iter().map(|c| format!("<#{c}>"));
+            lines.take(50).collect::<Vec<_>>().join("\n")
+        });
+        e["title"] = json!(format!("{name} ({})", channels.len()));
+        return reply(&ctx, e).await;
+    };
+    let store = state.store.clone();
+    let added = tokio::task::spawn_blocking(move || {
+        let list = if numbers {
+            &service.numbers
+        } else {
+            &service.delisted
+        };
+        list.toggle(&store, g, c)
+    })
+    .await??;
+    tracing::info!("{name} en {c} de {g} por {}: {added}", ctx.user_id());
+    let detail = match (numbers, added) {
+        (false, true) => format!("El uwulock no se aplica en <#{c}>."),
+        (false, false) => format!("El uwulock vuelve a aplicarse en <#{c}>."),
+        (true, true) => format!("Los números del 1 al 500 no se tocan en <#{c}>."),
+        (true, false) => format!("El uwulock vuelve a cambiar los números en <#{c}>."),
+    };
+    reply(&ctx, success(name, &detail)).await
+}

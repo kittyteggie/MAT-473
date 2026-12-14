@@ -1449,6 +1449,50 @@
     "params": []
   },
   {
+    "name": "uwudelist",
+    "aliases": [],
+    "cog": "UwuLock",
+    "topic": "",
+    "hidden": true,
+    "signature": "[canal]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "channel",
+        "kind": "Channel",
+        "optional": true,
+        "default": null
+      }
+    ]
+  },
+  {
+    "name": "uwudetext",
+    "aliases": [],
+    "cog": "UwuLock",
+    "topic": "",
+    "hidden": true,
+    "signature": "[canal]",
+    "description": "",
+    "help": null,
+    "guild_only": false,
+    "manage_guild": false,
+    "cooldown": null,
+    "dynamic": false,
+    "params": [
+      {
+        "name": "channel",
+        "kind": "Channel",
+        "optional": true,
+        "default": null
+      }
+    ]
+  },
+  {
     "name": "uwuunlock",
     "aliases": [
       "uwunlock",

@@ -1,6 +1,7 @@
 //! uwulock.py y uwumedia.py: instalación, reacciones y nombres de hilo.
 mod admin;
 mod audit;
+mod channels;
 mod events;
 mod links;
 mod media;
@@ -40,6 +41,8 @@ struct Cog {
     media: media::Media,
     events: events::Events,
     threads: Mutex<HashMap<u64, (String, tokio::time::Instant)>>,
+    delisted: channels::Channels,
+    numbers: channels::Channels,
     me: AtomicU64,
 }
 fn cog(ctx: &Context) -> Result<&Arc<Cog>> {
@@ -53,6 +56,8 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
         media: Default::default(),
         events: Default::default(),
         threads: Default::default(),
+        delisted: channels::Channels::load(&state.store, "uwu_delist")?,
+        numbers: channels::Channels::load(&state.store, "uwu_detext")?,
         me: AtomicU64::new(0),
     });
     b.state::<Arc<dyn Sealer>>(service.clone());
@@ -70,12 +75,18 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
         b.command(Command::port(name, admin::change)?)
     }
     b.command(Command::port("uwulocks", admin::locks)?);
+    for name in ["uwudelist", "uwudetext"] {
+        b.command(Command::port(name, admin::channels)?)
+    }
     for (event, edit) in [("MESSAGE_CREATE", false), ("MESSAGE_UPDATE", true)] {
         let service = service.clone();
         b.listen_reserved(
             event,
             move |bot, m| {
-                if id(&m["guild_id"]).is_some() {
+                if let Some(g) = id(&m["guild_id"]) {
+                    if service.excluded(bot, g, id(&m["channel_id"])?) {
+                        return None;
+                    }
                     return service.admit(m, edit, false).map(|ticket| (ticket, None));
                 }
                 // El gateway ya completa los campos ausentes. En un evento
@@ -83,7 +94,11 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
                 if service.app.locks.is_empty() {
                     return None;
                 }
-                let g = bot.cache().channel_guild(id(&m["channel_id"])?)?;
+                let c = id(&m["channel_id"])?;
+                let g = bot.cache().channel_guild(c)?;
+                if service.excluded(bot, g, c) {
+                    return None;
+                }
                 let mut full = m.clone();
                 full["guild_id"] = json!(g.to_string());
                 service
@@ -130,6 +145,11 @@ pub fn install(b: &mut Builder, state: &Arc<App>) -> Result {
     Ok(())
 }
 async fn reaction(ctx: Context) -> Result {
+    if let Some(g) = ctx.guild_id()
+        && cog(&ctx)?.excluded(&ctx.bot, g, ctx.channel_id())
+    {
+        return Ok(());
+    }
     static LETTERS: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r"^[🇦-🇿🅰🅱🅾🅿Ⓜℹ🆎🔠-🔤]\uFE0F?$").expect("patrón fijo"));
     let e = &ctx.raw["emoji"];
@@ -173,6 +193,9 @@ async fn thread(ctx: Context) -> Result {
         return Ok(());
     };
     let service = cog(&ctx)?;
+    if service.excluded(&ctx.bot, g, t) {
+        return Ok(());
+    }
     if ctx.before.as_ref().is_some_and(|v| v["name"] == name)
         || service
             .threads

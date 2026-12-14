@@ -12,6 +12,20 @@ impl<C: Access> Store<C> {
         .unwrap_or_else(|| default.into()))
     }
 
+    /// El mismo ajuste en todos los servidores que lo tienen.
+    pub fn setting_everywhere(&self, key: &str) -> StoreResult<Vec<(u64, String)>> {
+        let found: Vec<(String, String)> = rows(
+            &*self.connection()?,
+            "SELECT guild_id, value FROM guild_settings WHERE key=?",
+            [key],
+            |r| Ok((r.get(0)?, r.get(1)?)),
+        )?;
+        Ok(found
+            .into_iter()
+            .filter_map(|(guild, value)| Some((guild.parse().ok()?, value)))
+            .collect())
+    }
+
     pub fn set_setting(&self, guild_id: u64, key: &str, value: &str) -> StoreResult<()> {
         self.write(
             "INSERT INTO guild_settings (guild_id, key, value) VALUES (?,?,?)

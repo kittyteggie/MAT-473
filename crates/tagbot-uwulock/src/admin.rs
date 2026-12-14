@@ -204,3 +204,46 @@ pub async fn locks(ctx: Context) -> Result {
     };
     reply(&ctx, e).await
 }
+
+pub async fn delist(ctx: Context) -> Result {
+    let Some(guild) = ctx.guild_id() else {
+        return Ok(());
+    };
+    let state = app(&ctx)?.clone();
+    if !state.is_bot_admin(ctx.user_id())? {
+        return Ok(());
+    }
+    let channel = &ctx.args["channel"];
+    let channel_id = id(&channel["id"]).ok_or(Error::Input)?;
+    let service = cog(&ctx)?.clone();
+    let store = state.store.clone();
+    let added = tokio::task::spawn_blocking(move || -> tagbot_core::StoreResult<bool> {
+        let mut excluded = service.excluded.write();
+        let raw = store.setting(guild, "uwu_delist", "")?;
+        let mut channels = raw
+            .split(',')
+            .filter_map(|s| s.parse::<u64>().ok())
+            .collect::<std::collections::HashSet<_>>();
+        if !channels.insert(channel_id) {
+            excluded.insert(guild, channels);
+            return Ok(false);
+        }
+        let mut ordered = channels.iter().copied().collect::<Vec<_>>();
+        ordered.sort_unstable();
+        let value = ordered.iter().map(u64::to_string).collect::<Vec<_>>().join(",");
+        store.set_setting(guild, "uwu_delist", &value)?;
+        excluded.insert(guild, channels);
+        Ok(true)
+    })
+    .await??;
+    let channel_name = s(&channel["name"]);
+    let message = if added {
+        success(
+            "uwudelist",
+            &format!("El uwulock no se aplicará en <#{channel_id}> ({channel_name})."),
+        )
+    } else {
+        notice(&format!("<#{channel_id}> ya estaba en la lista de uwudelist."))
+    };
+    reply(&ctx, message).await
+}

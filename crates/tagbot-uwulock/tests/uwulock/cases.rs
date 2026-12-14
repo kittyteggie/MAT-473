@@ -99,6 +99,7 @@ async fn test_commands_are_hidden_prefix_commands() {
         "uwulock",
         "uwuunlock",
         "uwulocks",
+        "uwudelist",
         "unlock",
         "uwunlock",
         "unuwu",
@@ -106,6 +107,21 @@ async fn test_commands_are_hidden_prefix_commands() {
         assert!(r.bot.get_command(name).unwrap().meta.hidden)
     }
     assert!(r.bot.slash_json().is_empty());
+}
+
+#[tokio::test]
+async fn uwudelist_excludes_channel_and_persists() {
+    let r = Rig::new().await;
+    r.app.put_lock(200, USER, OWNER, None, "uwu", false).unwrap();
+    let mut command = msg(900, ",uwudelist general");
+    command["author"] = user(OWNER, "owner");
+    let calls = r.send(command).await;
+    assert_eq!(embed(&calls)["title"], "✅ uwudelist");
+    assert_eq!(r.app.store.setting(200, "uwu_delist", "").unwrap(), "300");
+
+    let calls = r.send(msg(901, "mensaje normal")).await;
+    assert!(!deleted(&calls, 901));
+    assert!(posts(&calls).is_empty());
 }
 #[tokio::test]
 async fn test_edited_messages() {
